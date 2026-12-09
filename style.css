@@ -40,11 +40,15 @@
 .feedback-note{font-size:11px;color:#aab5cc}
 
 /* Expandable answer key in the all-questions catalog */
-.catalog-question{display:block;padding:14px 16px;border:1px solid var(--line,rgba(255,255,255,.1));border-radius:14px;margin:9px 0;background:var(--panel,rgba(255,255,255,.025))}
-.catalog-question summary{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:start;cursor:pointer;list-style:none}
+.catalog-question{display:block;width:100%;min-width:0;padding:14px 16px;border:1px solid #28334c;border-radius:14px;margin:9px 0;background:#111a2b;}
+.catalog-question summary{display:grid;grid-template-columns:28px 48px minmax(0,1fr);gap:10px;align-items:start;cursor:pointer;list-style:none;width:100%;min-width:0;}
 .catalog-question summary::-webkit-details-marker{display:none}
-.catalog-question summary::after{content:'＋';grid-column:1;grid-row:1;color:var(--accent,#9b8cff);font-size:18px}
-.catalog-question[open] summary::after{content:'−'}
-.catalog-answer{margin:14px 0 0 64px;padding:14px;border-radius:10px;background:rgba(139,124,246,.09);line-height:1.6}
+.catalog-toggle{display:grid;place-items:center;width:26px;height:26px;border-radius:8px;color:#c4baff;background:#252f49;font-size:17px;font-weight:800;line-height:1;}
+.catalog-question[open] .catalog-toggle{color:#fff;background:#6e60cf}
+.catalog-question summary>.catalog-toggle{grid-column:1;grid-row:1}
+.catalog-question summary>b{grid-column:2;grid-row:1;color:#a99cff;min-width:0;padding-top:3px;}
+.catalog-question-body{grid-column:3;grid-row:1;min-width:0;overflow-wrap:anywhere;}
+.catalog-question-text{white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;line-height:1.55;margin:7px 0 10px;color:#eef2ff;}
+.catalog-answer{width:auto;max-width:100%;min-width:0;margin:14px 0 0 40px;padding:14px;border-radius:10px;background:rgba(139,124,246,.09);line-height:1.6;overflow-wrap:anywhere;}
 .catalog-answer p{margin:6px 0 10px}
-@media(max-width:520px){.catalog-question summary{grid-template-columns:38px 1fr}.catalog-answer{margin-left:0}}
+@media(max-width:520px){.catalog-question{padding:12px}.catalog-question summary{grid-template-columns:26px 42px minmax(0,1fr);gap:8px}.catalog-answer{margin-left:0;padding:12px}}
