@@ -1,0 +1,4286 @@
+[
+  {
+    "id": 1,
+    "choices": [
+      "3 2",
+      "4 1",
+      "4 2",
+      "3 1"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 2,
+    "choices": [
+      "set",
+      "list",
+      "dict",
+      "tuple"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 3,
+    "choices": [
+      "yth",
+      "ython",
+      "th",
+      "Pyth"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 4,
+    "choices": [
+      "False",
+      "1",
+      "0",
+      "True"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 5,
+    "choices": [
+      "2",
+      "5",
+      "1",
+      "4"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 6,
+    "choices": [
+      "3",
+      "4",
+      "2",
+      "6"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 7,
+    "choices": [
+      "Параллелограмм",
+      "Эллипс",
+      "Ромб",
+      "Дискреттілік"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 8,
+    "choices": [
+      "Ромб",
+      "Дискреттілік",
+      "Тіктөртбұрыш",
+      "Циклдік алгоритм"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 9,
+    "choices": [
+      "Циклдік алгоритм",
+      "Жалпылық",
+      "Сызықтық алгоритм",
+      "Сызықтық іздеу"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 10,
+    "choices": [
+      "5",
+      "3",
+      "6",
+      "4"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 11,
+    "choices": [
+      "Массив сұрыпталған болуы керек",
+      "Сызықтық алгоритм",
+      "Таңдау арқылы сұрыптау",
+      "O(n)"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 12,
+    "choices": [
+      "Циклдік алгоритм",
+      "O(n)",
+      "O(n²)",
+      "Дискреттілік"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 13,
+    "choices": [
+      "7",
+      "6",
+      "9",
+      "4"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 14,
+    "choices": [
+      "from random import randint",
+      "import random",
+      "import randint from random",
+      "random.randint"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 15,
+    "choices": [
+      "write()",
+      "IndexError",
+      "pickle.load()",
+      "r"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 16,
+    "choices": [
+      "10",
+      "11",
+      "13",
+      "12"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 17,
+    "choices": [
+      "__init__",
+      "read()",
+      "KeyError",
+      "ValueError"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 18,
+    "choices": [
+      "append()",
+      "Берілген шартқа сай элементтерді сүзеді",
+      "pass",
+      "pickle.load()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 19,
+    "choices": [
+      "from random import randint",
+      "json.dumps()",
+      "Файлға жазады, dumps жол қайтарады",
+      "json.dump()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 20,
+    "choices": [
+      "Байттар түрінде",
+      "zip()",
+      "O(1)",
+      "pickle.load()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 21,
+    "choices": [
+      "DELETE",
+      "CROSS JOIN",
+      "FULL JOIN",
+      "UPDATE"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 22,
+    "choices": [
+      "6",
+      "7",
+      "9",
+      "5"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 23,
+    "choices": [
+      "SELECT group, COUNT(*) FROM students GROUP BY group",
+      "UNIQUE",
+      "MAX()",
+      "DELETE"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 24,
+    "choices": [
+      "FOREIGN KEY",
+      "Топтаудан кейін топтарға шарт қою үшін",
+      "LEFT JOIN",
+      "%s"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 25,
+    "choices": [
+      "LIMIT",
+      "GROUP BY",
+      "?",
+      "OFFSET"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 26,
+    "choices": [
+      "ROLLBACK",
+      "COUNT(*)",
+      "Өзгерістер сақталмайды, rollback болады",
+      "COMMIT"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 27,
+    "choices": [
+      "None",
+      "json.dumps()",
+      "import random",
+      "from random import randint"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 28,
+    "choices": [
+      "ORDER BY",
+      "UPDATE",
+      "AVG()",
+      "LEFT JOIN"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 29,
+    "choices": [
+      "QLineEdit",
+      "QTextEdit",
+      "update()",
+      "QApplication объектісі"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 30,
+    "choices": [
+      "QListWidget",
+      "close()",
+      "QMessageBox.warning()",
+      "Оқиғалар циклі іске қосылмайды, терезе жауап бермейді"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 31,
+    "choices": [
+      "move()",
+      "QMessageBox.warning()",
+      "QPlainTextEdit",
+      ".ui"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 32,
+    "choices": [
+      "btn.clicked.connect(on_click)",
+      "quit()",
+      "QRadioButton",
+      "QDialog"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 33,
+    "choices": [
+      "Сигналға қосылған функция немесе әдіс",
+      "clicked",
+      "QPushButton",
+      "quit()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 34,
+    "choices": [
+      "exec_()",
+      "setText()",
+      "QHBoxLayout",
+      "currentText()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 35,
+    "choices": [
+      "QRadioButton",
+      "clicked",
+      "text()",
+      "QListWidget"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 36,
+    "choices": [
+      "repaint()",
+      "QApplication",
+      "QTextEdit",
+      "QCheckBox"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 37,
+    "choices": [
+      "QListWidget",
+      "currentText()",
+      "QMessageBox.information",
+      "close()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 38,
+    "choices": [
+      "QCheckBox",
+      "setGeometry(x, y, width, height)",
+      "currentText()",
+      "QMainWindow"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 39,
+    "choices": [
+      "QLineEdit",
+      "QTableWidget",
+      "deleteLater()",
+      "textChanged"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 40,
+    "choices": [
+      "setText()",
+      "setGeometry()",
+      "deleteLater()",
+      "text()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 41,
+    "choices": [
+      "558",
+      "554",
+      "556",
+      "555"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 42,
+    "choices": [
+      "yield",
+      "TypeError",
+      "set",
+      "float"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 43,
+    "choices": [
+      "2 5",
+      "3 5",
+      "2 4",
+      "1 5"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 44,
+    "choices": [
+      "json.dumps()",
+      "pass",
+      "lstrip()",
+      "KeyError"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 45,
+    "choices": [
+      "7",
+      "8",
+      "11",
+      "9"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 46,
+    "choices": [
+      "7",
+      "6",
+      "4",
+      "5"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 47,
+    "choices": [
+      "Параллелограмм",
+      "Тіктөртбұрыш",
+      "Эллипс",
+      "Массив сұрыпталған болуы керек"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 48,
+    "choices": [
+      "O(n)",
+      "Ромб",
+      "Нәтижелілік",
+      "O(n log n)"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 49,
+    "choices": [
+      "Екілік іздеу",
+      "Нәтижелілік",
+      "Ромб",
+      "Тармақталған алгоритм"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 50,
+    "choices": [
+      "13",
+      "9",
+      "12",
+      "10"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 51,
+    "choices": [
+      "11",
+      "14",
+      "10",
+      "12"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 52,
+    "choices": [
+      "15 6",
+      "15 5",
+      "15 7",
+      "16 6"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 53,
+    "choices": [
+      "json.loads()",
+      "[1, 4, 9, 16]",
+      "list",
+      "float"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 54,
+    "choices": [
+      "import random",
+      "from random import *",
+      "import datetime as dt",
+      "import randint from random"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 55,
+    "choices": [
+      "a",
+      "finally",
+      "sort()",
+      "IndexError"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 56,
+    "choices": [
+      "1",
+      "5",
+      "4",
+      "3"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 57,
+    "choices": [
+      "json.loads()",
+      "tuple",
+      "Итерация элементтерін жинақтап, бір мәнге келтіреді",
+      "from random import randint"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 58,
+    "choices": [
+      "IndexError",
+      "json.loads()",
+      "ValueError",
+      "append()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 59,
+    "choices": [
+      "list",
+      "try/except",
+      "csv.writer(f)",
+      "tuple"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 60,
+    "choices": [
+      "DROP TABLE",
+      "SUM()",
+      "AVG()",
+      "LIMIT"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 61,
+    "choices": [
+      "15",
+      "17",
+      "16",
+      "14"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 62,
+    "choices": [
+      "COUNT(*)",
+      "LIMIT",
+      "SELECT DISTINCT city FROM clients;",
+      "?"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 63,
+    "choices": [
+      "COUNT(*)",
+      ":name",
+      "WHERE",
+      "TRUNCATE TABLE"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 64,
+    "choices": [
+      "UPDATE",
+      "INNER JOIN",
+      "PRIMARY KEY",
+      "sqlite3.connect()"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 65,
+    "choices": [
+      "SUM()",
+      "NOT NULL",
+      "SQL инъекциясының алдын алу және мәндерді қауіпсіз беру",
+      "INSERT"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 66,
+    "choices": [
+      "fetchall()",
+      "break",
+      "json.loads()",
+      "random.randint()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 67,
+    "choices": [
+      "enumerate()",
+      "NOT NULL",
+      "zip()",
+      "pickle.load()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 68,
+    "choices": [
+      "clicked",
+      "QMainWindow",
+      "repaint()",
+      "QPlainTextEdit"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 69,
+    "choices": [
+      "show()",
+      "resize()",
+      "repaint()",
+      "PyQt5.QtWidgets"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 70,
+    "choices": [
+      "QListWidget",
+      "QDialog",
+      "quit()",
+      "uic.loadUi(\"form.ui\", self)"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 71,
+    "choices": [
+      "resize()",
+      "QDialog",
+      "clicked",
+      "QRadioButton"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 72,
+    "choices": [
+      "w.show() шақырылмаған",
+      "show()",
+      "QMessageBox.warning()",
+      "QGridLayout"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 73,
+    "choices": [
+      "read()",
+      "TypeError",
+      "edit.textChanged.connect(on_text)",
+      "None"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 74,
+    "choices": [
+      "QHBoxLayout",
+      "QWidget",
+      "Қосымшаны басқарады және оқиғалар циклін қамтамасыз етеді",
+      "close()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 75,
+    "choices": [
+      "deleteLater()",
+      "QMainWindow",
+      "QVBoxLayout",
+      "QComboBox"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 76,
+    "choices": [
+      "move()",
+      "QFormLayout",
+      "close()",
+      "currentIndex()"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 77,
+    "choices": [
+      "QTextEdit",
+      "QTableWidget",
+      "move()",
+      "QGridLayout"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 78,
+    "choices": [
+      "QMessageBox.warning()",
+      "setGeometry()",
+      "currentText()",
+      "setFixedSize()"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 79,
+    "choices": [
+      "QRadioButton",
+      "QMainWindow",
+      "QComboBox",
+      "app.quit()"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 80,
+    "choices": [
+      "513",
+      "512",
+      "510",
+      "515"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 81,
+    "choices": [
+      "True",
+      "1",
+      "False",
+      "0"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 82,
+    "choices": [
+      "3",
+      "2",
+      "1",
+      "5"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 83,
+    "choices": [
+      "fdb",
+      "ValueError",
+      "return",
+      "write()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 84,
+    "choices": [
+      "remove()",
+      "TypeError",
+      "from random import randint",
+      "return"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 85,
+    "choices": [
+      "11",
+      "15",
+      "13",
+      "12"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 86,
+    "choices": [
+      "O(n log n)",
+      "O(log n)",
+      "Дискреттілік",
+      "Терминатор"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 87,
+    "choices": [
+      "Тіктөртбұрыш",
+      "O(n log n)",
+      "O(n)",
+      "Жалпылық"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 88,
+    "choices": [
+      "Нәтижелілік",
+      "Жалпылық",
+      "Циклдік алгоритм",
+      "O(1)"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 89,
+    "choices": [
+      "119",
+      "123",
+      "122",
+      "120"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 90,
+    "choices": [
+      "2",
+      "4",
+      "1",
+      "5"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 91,
+    "choices": [
+      "Сызықтық іздеу",
+      "O(n²)",
+      "O(n log n)",
+      "Массив сұрыпталған болуы керек"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 92,
+    "choices": [
+      "4",
+      "2",
+      "6",
+      "3"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 93,
+    "choices": [
+      "3",
+      "7",
+      "5",
+      "4.0"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 94,
+    "choices": [
+      "pickle.load()",
+      "list",
+      "len()",
+      "readline()"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 95,
+    "choices": [
+      "int",
+      "cd",
+      "O(n)",
+      "O(log n)"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 96,
+    "choices": [
+      "pickle.load()",
+      "O(n)",
+      "Мурзик",
+      "json.dumps()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 97,
+    "choices": [
+      "self параметрі бар әдіс",
+      "json.dumps()",
+      "break",
+      "pass"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 98,
+    "choices": [
+      "bool",
+      "remove()",
+      "pickle.dump()",
+      "pickle"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 99,
+    "choices": [
+      "[1, 2]",
+      "read()",
+      "json.load()",
+      "int"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 100,
+    "choices": [
+      "price BETWEEN 100 AND 500",
+      "sorted()",
+      "O(log n)",
+      "range()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 101,
+    "choices": [
+      "DROP TABLE",
+      "COMMIT",
+      "IS NULL",
+      "COUNT(*)"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 102,
+    "choices": [
+      "FULL JOIN",
+      "UPDATE",
+      "ORDER BY ... DESC",
+      "CROSS JOIN"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 103,
+    "choices": [
+      "HAVING",
+      "FOREIGN KEY",
+      "TRUNCATE TABLE",
+      "COUNT(*)"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 104,
+    "choices": [
+      "UNIQUE",
+      "COUNT(*)",
+      "psycopg2",
+      "FULL JOIN"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 105,
+    "choices": [
+      "TRUNCATE TABLE",
+      "RIGHT JOIN",
+      "COMMIT",
+      "[]"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 106,
+    "choices": [
+      "cursor.rowcount",
+      "UNIQUE",
+      "MIN()",
+      "LIKE"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 107,
+    "choices": [
+      "TypeError",
+      "dict",
+      "pass",
+      "Транзакцияны кері қайтару"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 108,
+    "choices": [
+      "setText()",
+      "QPushButton",
+      "textChanged",
+      "QWidget"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 109,
+    "choices": [
+      "continue",
+      "Оқиғалар циклін іске қосып, аяқталған соң процесті exit кодымен аяқтайды",
+      "yield",
+      "dict"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 110,
+    "choices": [
+      "append()",
+      "extend()",
+      "pickle.load()",
+      "pyuic5"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 111,
+    "choices": [
+      "clicked",
+      "setText()",
+      "setGeometry()",
+      "text()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 112,
+    "choices": [
+      "windowTitle()",
+      "QFormLayout",
+      "QCheckBox",
+      "QTableWidget"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 113,
+    "choices": [
+      "QComboBox",
+      "textChanged",
+      "setText()",
+      "A содан кейін B"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 114,
+    "choices": [
+      "quit()",
+      "textChanged",
+      "setText()",
+      "addWidget()"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 115,
+    "choices": [
+      "QDialog",
+      "QPlainTextEdit",
+      "setLayout()",
+      "QComboBox"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 116,
+    "choices": [
+      "QMainWindow",
+      "QSpinBox",
+      "setGeometry()",
+      "QMessageBox.warning()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 117,
+    "choices": [
+      "clicked",
+      "resize()",
+      "setEnabled(False)",
+      "QLabel"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 118,
+    "choices": [
+      "keyPressEvent()",
+      "QMessageBox.information()",
+      "setText()",
+      "repaint()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 119,
+    "choices": [
+      "close()",
+      "Қайта салуды жоспарлайды",
+      "QPushButton",
+      "QPlainTextEdit"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 120,
+    "choices": [
+      "8",
+      "11",
+      "10",
+      "9"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 121,
+    "choices": [
+      "float",
+      "lambda",
+      "return",
+      "O(n)"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 122,
+    "choices": [
+      "set",
+      "readline()",
+      "continue",
+      "TypeError"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 123,
+    "choices": [
+      "2 3",
+      "3 3",
+      "2 2",
+      "1 2"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 124,
+    "choices": [
+      "{2, 3}",
+      "O(n)",
+      "dict",
+      "tuple"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 125,
+    "choices": [
+      "1",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 126,
+    "choices": [
+      "Циклдік алгоритм",
+      "Нәтижелілік",
+      "Процесс блогы",
+      "O(log n)"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 127,
+    "choices": [
+      "Түсініктілік",
+      "Эллипс",
+      "Детерминизм",
+      "Сызықтық алгоритм"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 128,
+    "choices": [
+      "yield",
+      "Рекурсия",
+      "random.randint()",
+      "json.dump()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 129,
+    "choices": [
+      "11",
+      "10",
+      "13",
+      "9"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 130,
+    "choices": [
+      "9",
+      "7",
+      "6",
+      "4"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 131,
+    "choices": [
+      "O(n)",
+      "Түсініктілік",
+      "Циклдік алгоритм",
+      "O(n²)"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 132,
+    "choices": [
+      "pop()",
+      "try/except",
+      "[1, 2]",
+      "O(1)"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 133,
+    "choices": [
+      "17",
+      "18",
+      "15",
+      "16"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 134,
+    "choices": [
+      "append()",
+      "datetime.now()",
+      "O(n²)",
+      "with open()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 135,
+    "choices": [
+      "6",
+      "2",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 136,
+    "choices": [
+      "append()",
+      "TypeError",
+      "finally",
+      "random.randint()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 137,
+    "choices": [
+      "import random",
+      "append()",
+      "isinstance()",
+      "readline()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 138,
+    "choices": [
+      "DictReader",
+      "range()",
+      "bool",
+      "with open()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 139,
+    "choices": [
+      "{\"ok\": true}",
+      "dict",
+      "int",
+      "read()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 140,
+    "choices": [
+      "try/except",
+      "ORDER BY price DESC LIMIT 5",
+      "O(n²)",
+      "remove()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 141,
+    "choices": [
+      "SUM()",
+      "Жалақыны 10%-ға арттырады",
+      "LIMIT",
+      "NOT NULL"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 142,
+    "choices": [
+      "MIN()",
+      "ORDER BY",
+      "DISTINCT",
+      "HAVING"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 143,
+    "choices": [
+      "COUNT(*)",
+      "Барлық жолдарды жояды",
+      "DELETE",
+      "MIN()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 144,
+    "choices": [
+      "SELECT",
+      "%s",
+      "IS NULL",
+      "DISTINCT"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 145,
+    "choices": [
+      "FOREIGN KEY",
+      "TRUNCATE TABLE",
+      "Соңғы енгізілген жолдың rowid мәнін",
+      "CROSS JOIN"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 146,
+    "choices": [
+      "UNIQUE",
+      "RIGHT JOIN",
+      "connection.cursor()",
+      "?"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 147,
+    "choices": [
+      "Көптен көпке (many-to-many)",
+      "AVG()",
+      "FOREIGN KEY",
+      "UPDATE"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 148,
+    "choices": [
+      "move(x, y)",
+      "QLabel",
+      "QFormLayout",
+      "setGeometry()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 149,
+    "choices": [
+      "QVBoxLayout",
+      "QMainWindow",
+      "QLabel",
+      "QHBoxLayout"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 150,
+    "choices": [
+      "QLabel",
+      "QLabel.setPixmap(QPixmap(\"a.png\"))",
+      "quit()",
+      "QVBoxLayout"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 151,
+    "choices": [
+      "deleteLater()",
+      "quit()",
+      "QMessageBox.information()",
+      "Сигнал мен слоттарды байланыстыру механизмі"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 152,
+    "choices": [
+      "stateChanged(int)",
+      "update()",
+      "QListWidget",
+      "close()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 153,
+    "choices": [
+      "isChecked()",
+      "deleteLater()",
+      "show()",
+      "resize()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 154,
+    "choices": [
+      "quit()",
+      "QVBoxLayout",
+      "QPlainTextEdit",
+      "QListWidget"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 155,
+    "choices": [
+      "quit()",
+      "setGeometry()",
+      "update()",
+      "setCentralWidget()"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 156,
+    "choices": [
+      "QMessageBox.Yes",
+      "resize()",
+      "QApplication",
+      "QMessageBox.warning()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 157,
+    "choices": [
+      "toPlainText()",
+      "QMessageBox.warning()",
+      "show()",
+      "QMainWindow"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 158,
+    "choices": [
+      "QGridLayout",
+      "QPlainTextEdit",
+      "clear()",
+      "QComboBox"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 159,
+    "choices": [
+      "QHBoxLayout",
+      "text()",
+      "QTableWidget",
+      "Виджет жасырылады"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 160,
+    "choices": [
+      "18",
+      "16",
+      "15",
+      "17"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 161,
+    "choices": [
+      "10.5",
+      "11.5",
+      "12.5",
+      "15.5"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 162,
+    "choices": [
+      "11",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 163,
+    "choices": [
+      "MIN()",
+      "a-b-c",
+      "LIMIT",
+      "HAVING"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 164,
+    "choices": [
+      "0",
+      "1",
+      "-1",
+      "3"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 165,
+    "choices": [
+      "5",
+      "4",
+      "2",
+      "3"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 166,
+    "choices": [
+      "O(n log n)",
+      "O(n)",
+      "Циклдік алгоритм",
+      "алдын ала анықталған процесс блогы"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 167,
+    "choices": [
+      "Эллипс",
+      "Массив сұрыпталмаған болуы керек",
+      "Көпіршікпен сұрыптау",
+      "нәтижелілік"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 168,
+    "choices": [
+      "Тіктөртбұрыш",
+      "Нұсқа A",
+      "Ромб",
+      "Көпіршікпен сұрыптау"
+    ],
+    "correctIndex": null,
+    "scoringStatus": "needs_review",
+    "generated": true
+  },
+  {
+    "id": 169,
+    "choices": [
+      "80",
+      "81",
+      "83",
+      "79"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 170,
+    "choices": [
+      "4",
+      "3",
+      "1",
+      "0"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 171,
+    "choices": [
+      "Тармақталған алгоритм",
+      "o(log n)",
+      "Эллипс",
+      "Циклдік алгоритм"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 172,
+    "choices": [
+      "6",
+      "9",
+      "8",
+      "11"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 173,
+    "choices": [
+      "13",
+      "12",
+      "10",
+      "11"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 174,
+    "choices": [
+      "DROP TABLE",
+      "SUM()",
+      "os.path",
+      "LIMIT"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 175,
+    "choices": [
+      "rb",
+      "map()",
+      "pass",
+      "int"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 176,
+    "choices": [
+      "super().method()",
+      "json.dump()",
+      "with open()",
+      "O(log n)"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 177,
+    "choices": [
+      "6",
+      "5",
+      "3",
+      "1"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 178,
+    "choices": [
+      "bool",
+      "from random import randint",
+      "random.randint()",
+      "объектіні сериализациялап файлға жазады"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 179,
+    "choices": [
+      "str",
+      "insert()",
+      "list",
+      "pickle.load()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 180,
+    "choices": [
+      "len()",
+      "O(log n)",
+      "course = 2 OR grade = 5",
+      "write()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 181,
+    "choices": [
+      "10",
+      "11",
+      "15",
+      "12"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 182,
+    "choices": [
+      "break",
+      "None",
+      "bool",
+      "email IS NULL"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 183,
+    "choices": [
+      "WHERE",
+      "әр жолды бірегей анықтау",
+      "CROSS JOIN",
+      "COMMIT"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 184,
+    "choices": [
+      "қате шығады",
+      "import random",
+      "readline()",
+      "enumerate()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 185,
+    "choices": [
+      "UNIQUE",
+      "DISTINCT",
+      "cursor.execute(\"INSERT INTO t (a, b) VALUES (?, ?)\", (a, b))",
+      "GROUP BY"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 186,
+    "choices": [
+      "COMMIT",
+      "FOREIGN KEY",
+      "LIKE",
+      "екі жолдан тұратын тізім"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 187,
+    "choices": [
+      "O(n²)",
+      "tuple",
+      "lambda",
+      "rollback()"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 188,
+    "choices": [
+      "close()",
+      "Әлем",
+      "setText()",
+      "text()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 189,
+    "choices": [
+      "QLineEdit",
+      "QRadioButton",
+      "quit()",
+      "QTextEdit"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 190,
+    "choices": [
+      "QRadioButton",
+      "exec_()",
+      "QHBoxLayout",
+      "setMinimumSize(300, 200)"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 191,
+    "choices": [
+      "resize()",
+      "valueChanged",
+      "QCheckBox",
+      "QWidget"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 192,
+    "choices": [
+      "QMessageBox.warning()",
+      "QFormLayout",
+      "setStyleSheet(\"color: red;\")",
+      "QMessageBox.information()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 193,
+    "choices": [
+      "runtimeerror",
+      "QTextEdit",
+      "exec_()",
+      "clicked"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 194,
+    "choices": [
+      "sorted()",
+      "bool",
+      "QFileDialog.getOpenFileName()",
+      "json.dumps()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 195,
+    "choices": [
+      "(text, ok)",
+      "O(1)",
+      "continue",
+      "O(n)"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 196,
+    "choices": [
+      "setWindowIcon(QIcon(\"i.png\"))",
+      "text()",
+      "QMessageBox.information()",
+      "repaint()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 197,
+    "choices": [
+      "WHERE",
+      "QTableWidget",
+      "DELETE",
+      "BETWEEN"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 198,
+    "choices": [
+      "list",
+      "ValueError",
+      "combo.addItem(\"Python\")",
+      "remove()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 199,
+    "choices": [
+      "терезені жабады",
+      "QWidget",
+      "QMainWindow",
+      "QHBoxLayout"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 200,
+    "choices": [
+      "13",
+      "12",
+      "11",
+      "10"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 201,
+    "choices": [
+      "3 3",
+      "3 4",
+      "2 4",
+      "4 4"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 202,
+    "choices": [
+      "4",
+      "7",
+      "5",
+      "6"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 203,
+    "choices": [
+      "Hello",
+      "list",
+      "O(n²)",
+      "from random import randint"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 204,
+    "choices": [
+      "return",
+      "O(n²)",
+      "B",
+      "list"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 205,
+    "choices": [
+      "[2, 6]",
+      "sort()",
+      "O(n)",
+      "None"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 206,
+    "choices": [
+      "Байланыстырғыш",
+      "Сызықтық алгоритм",
+      "Тіктөртбұрыш",
+      "O(n log n)"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 207,
+    "choices": [
+      "O(n)",
+      "Дискреттілік",
+      "O(log n)",
+      "Түсініктілік"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 208,
+    "choices": [
+      "Көпіршікпен сұрыптау",
+      "Алдын ала шартты цикл",
+      "Таңдау арқылы сұрыптау",
+      "O(n)"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 209,
+    "choices": [
+      "O(log n)",
+      "a=8, b=5",
+      "Дискреттілік",
+      "Массив сұрыпталмаған болуы керек"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 210,
+    "choices": [
+      "5",
+      "4",
+      "6",
+      "9"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 211,
+    "choices": [
+      "Ромб",
+      "Тармақталған алгоритм",
+      "Таңдау арқылы сұрыптау",
+      "Параллелограмм"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 212,
+    "choices": [
+      "14",
+      "13",
+      "12",
+      "11"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 213,
+    "choices": [
+      "24",
+      "22",
+      "27",
+      "26"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 214,
+    "choices": [
+      "int",
+      "choice()",
+      "json.load()",
+      "random.randint()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 215,
+    "choices": [
+      "try/except",
+      "Файл көрсеткішін файлдың басына қайтарады",
+      "tuple",
+      "remove()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 216,
+    "choices": [
+      "enumerate()",
+      "{'name': 'Рекс'}",
+      "random.randint()",
+      "O(1)"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 217,
+    "choices": [
+      "filter()",
+      "O(log n)",
+      "Мұрагерлік",
+      "json.dumps()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 218,
+    "choices": [
+      "54",
+      "49",
+      "51",
+      "53"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 219,
+    "choices": [
+      "len()",
+      "newline=''",
+      "import random",
+      "range()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 220,
+    "choices": [
+      "WHERE",
+      "HAVING COUNT(*) > 20",
+      "BETWEEN",
+      "?"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 221,
+    "choices": [
+      "0",
+      "2",
+      "4",
+      "3"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 222,
+    "choices": [
+      "with open()",
+      "O(1)",
+      "LIKE 'Ас%'",
+      "map()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 223,
+    "choices": [
+      "FULL JOIN",
+      "Біртұтас логикалық операциялар жиынтығы",
+      "UPDATE",
+      "INSERT"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 224,
+    "choices": [
+      "SQLite",
+      "COUNT(*)",
+      "WHERE",
+      "FULL JOIN"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 225,
+    "choices": [
+      "LIMIT",
+      "Сәтті аяқталса commit жасайды, қате болса rollback жасайды",
+      "COUNT(*)",
+      "RIGHT JOIN"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 226,
+    "choices": [
+      "MAX()",
+      "CROSS JOIN",
+      "description",
+      "IS NULL"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 227,
+    "choices": [
+      "COMMIT",
+      "Бірден көпке",
+      "FOREIGN KEY",
+      "UPDATE"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 228,
+    "choices": [
+      "hide()",
+      "clicked",
+      "QVBoxLayout",
+      "quit()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 229,
+    "choices": [
+      "close()",
+      "QHBoxLayout",
+      "QWidget",
+      "QPushButton(\"Сақтау\", win)"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 230,
+    "choices": [
+      "move()",
+      "QMainWindow",
+      "setAlignment(Qt.AlignCenter)",
+      "QHBoxLayout"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 231,
+    "choices": [
+      "QApplication",
+      "resize(400, 300)",
+      "QComboBox",
+      "QGridLayout"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 232,
+    "choices": [
+      "QMessageBox.warning()",
+      "frameGeometry().topLeft()",
+      "QApplication",
+      "QPushButton"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 233,
+    "choices": [
+      "QMainWindow",
+      "update()",
+      "setIcon(QIcon(...))",
+      "repaint()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 234,
+    "choices": [
+      "Параллелограмм",
+      "O(log n)",
+      "O(n)",
+      "QApplication"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 235,
+    "choices": [
+      "quit()",
+      "repaint()",
+      "QMainWindow",
+      "QVBoxLayout"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 236,
+    "choices": [
+      "mouseDoubleClickEvent()",
+      "QMainWindow",
+      "QTextEdit",
+      "QWidget"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 237,
+    "choices": [
+      "QCalendarWidget",
+      "QHBoxLayout",
+      "QMessageBox.warning()",
+      "update()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 238,
+    "choices": [
+      "deleteLater()",
+      "QDialog",
+      "currentText()",
+      "update()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 239,
+    "choices": [
+      "move()",
+      "QComboBox",
+      "QDialog",
+      "setToolTip(\"...\")"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 240,
+    "choices": [
+      "1",
+      "0",
+      "-1",
+      "3"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 241,
+    "choices": [
+      "range()",
+      "extend()",
+      "map()",
+      "True False"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 242,
+    "choices": [
+      "5",
+      "4",
+      "6",
+      "2"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 243,
+    "choices": [
+      "set",
+      "pickle.dump()",
+      "None",
+      "ValueError"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 244,
+    "choices": [
+      "2 -4",
+      "O(n)",
+      "pop()",
+      "map()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 245,
+    "choices": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 246,
+    "choices": [
+      "Массив сұрыпталмаған болуы керек",
+      "Тармақталған алгоритм",
+      "ISO 5807",
+      "Түсініктілік"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 247,
+    "choices": [
+      "Нәтижелілік",
+      "Ромб",
+      "O(1)",
+      "Таңдау арқылы сұрыптау"
+    ],
+    "correctIndex": null,
+    "scoringStatus": "needs_review",
+    "generated": true
+  },
+  {
+    "id": 248,
+    "choices": [
+      "Постшартты цикл",
+      "O(n log n)",
+      "Тармақталған алгоритм",
+      "Сызықтық алгоритм"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 249,
+    "choices": [
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 250,
+    "choices": [
+      "Жалпылық",
+      "Анықтылық",
+      "Таңдау арқылы сұрыптау",
+      "n-1"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 251,
+    "choices": [
+      "O(1)",
+      "Көпіршікпен сұрыптау",
+      "O(n)",
+      "Евклид алгоритмі"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 252,
+    "choices": [
+      "random.randint()",
+      "yield",
+      "enumerate()",
+      "(2, 3)"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 253,
+    "choices": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 254,
+    "choices": [
+      "continue",
+      "str",
+      "time.sleep()",
+      "enumerate()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 255,
+    "choices": [
+      "None",
+      "x",
+      "bool",
+      "json.dump()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 256,
+    "choices": [
+      "sort()",
+      "enumerate()",
+      "zip()",
+      "B"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 257,
+    "choices": [
+      "int",
+      "pop()",
+      "__del__()",
+      "pass"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 258,
+    "choices": [
+      "Объект",
+      "int",
+      "None",
+      "remove()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 259,
+    "choices": [
+      "csv.reader(f, delimiter=';')",
+      "append()",
+      "read()",
+      "json.dumps()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 260,
+    "choices": [
+      "UNIQUE",
+      "SELECT manager_id, SUM(amount) FROM sales GROUP BY manager_id;",
+      "LEFT JOIN",
+      "CROSS JOIN"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 261,
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "4"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 262,
+    "choices": [
+      "MIN()",
+      "DELETE жолдарды жояды, DROP TABLE кестені жояды",
+      "?",
+      "DROP TABLE"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 263,
+    "choices": [
+      "import random",
+      "O(log n)",
+      "remove()",
+      "age IN (18, 20, 22)"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 264,
+    "choices": [
+      "OFFSET",
+      "SUM()",
+      "executemany()",
+      "INNER JOIN"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 265,
+    "choices": [
+      "AVG()",
+      "MAX()",
+      "sqlite3.connect('shop.db')",
+      "FOREIGN KEY"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 266,
+    "choices": [
+      "json.dumps()",
+      "from random import randint",
+      "Сұраныстарды жылдамдату",
+      "O(n²)"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 267,
+    "choices": [
+      "RIGHT JOIN",
+      "SUM()",
+      "DECIMAL",
+      "LEFT JOIN"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 268,
+    "choices": [
+      "repaint()",
+      "clicked",
+      "move()",
+      "menuBar().addMenu('Файл')"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 269,
+    "choices": [
+      "update()",
+      "QHBoxLayout",
+      "setGeometry()",
+      "statusBar().showMessage('Дайын', 3000)"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 270,
+    "choices": [
+      "QTimer",
+      "QMainWindow",
+      "deleteLater()",
+      "QTextEdit"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 271,
+    "choices": [
+      "timer.start(1000)",
+      "pass",
+      "zip()",
+      "with open()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 272,
+    "choices": [
+      "exec_()",
+      "mouseMoveEvent()",
+      "textChanged",
+      "QTableWidget"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 273,
+    "choices": [
+      "QPushButton",
+      "takeAt(0) циклін пайдалану",
+      "QCheckBox",
+      "QMessageBox.warning()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 274,
+    "choices": [
+      "update()",
+      "QHBoxLayout",
+      "timeout()",
+      "QDialog"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 275,
+    "choices": [
+      "QMainWindow",
+      "update()",
+      "setStyleSheet('background-color: yellow;')",
+      "QPushButton"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 276,
+    "choices": [
+      "QRadioButton",
+      "textChanged",
+      "QCheckBox",
+      "QHBoxLayout"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 277,
+    "choices": [
+      "QCheckBox",
+      "QMainWindow",
+      "currentText()",
+      "QListWidget"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 278,
+    "choices": [
+      "QRadioButton",
+      "QMessageBox.information()",
+      "frameGeometry().moveCenter(screen.availableGeometry().center())",
+      "QMainWindow"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 279,
+    "choices": [
+      "setWindowModality(Qt.ApplicationModal)",
+      "QDialog",
+      "QMessageBox.information()",
+      "currentText()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 280,
+    "choices": [
+      "13",
+      "12",
+      "15",
+      "10"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 281,
+    "choices": [
+      "False False True",
+      "json.dumps()",
+      "read()",
+      "zip()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 282,
+    "choices": [
+      "1",
+      "0",
+      "True",
+      "False"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 283,
+    "choices": [
+      "3 11",
+      "4 11",
+      "2 10",
+      "3 10"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 284,
+    "choices": [
+      "5",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 285,
+    "choices": [
+      "1027",
+      "1024",
+      "1023",
+      "1025"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 286,
+    "choices": [
+      "3",
+      "2",
+      "0",
+      "4"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 287,
+    "choices": [
+      "Нәтижелілік",
+      "O(1)",
+      "Псевдокод",
+      "Түсініктілік"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 288,
+    "choices": [
+      "Цикл",
+      "O(n²)",
+      "Циклдік алгоритм",
+      "Көпіршікпен сұрыптау"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 289,
+    "choices": [
+      "55",
+      "57",
+      "56",
+      "54"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 290,
+    "choices": [
+      "52",
+      "53",
+      "48",
+      "50"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 291,
+    "choices": [
+      "O(log n)",
+      "Жылдам сұрыптау",
+      "Массив сұрыпталмаған болуы керек",
+      "Түсініктілік"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 292,
+    "choices": [
+      "5",
+      "2",
+      "3",
+      "0"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 293,
+    "choices": [
+      "tuple",
+      "pass",
+      "cba",
+      "len()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 294,
+    "choices": [
+      "from random import randint",
+      "closed",
+      "import random",
+      "O(1)"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 295,
+    "choices": [
+      "type(obj).__name__",
+      "sort()",
+      "pop()",
+      "append()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 296,
+    "choices": [
+      "2",
+      "5",
+      "0",
+      "1"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 297,
+    "choices": [
+      "O(1)",
+      "pop()",
+      "O(n²)",
+      "Полиморфизм"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 298,
+    "choices": [
+      "set",
+      "try/except",
+      "with open()",
+      "JSON жолын Python объектісіне түрлендіреді"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 299,
+    "choices": [
+      "read()",
+      "O(1)",
+      "range()",
+      "bytes"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 300,
+    "choices": [
+      "salary > (SELECT AVG(salary) FROM employees)",
+      "pickle.dump()",
+      "ValueError",
+      "pop()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 301,
+    "choices": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 302,
+    "choices": [
+      "UNIQUE",
+      "?",
+      "Клиент жолы сақталады, тапсырыс бағандары NULL болады",
+      "MAX()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 303,
+    "choices": [
+      "pickle.dump()",
+      "LIMIT 10 OFFSET 10",
+      "float",
+      "enumerate()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 304,
+    "choices": [
+      "FULL JOIN",
+      "WHERE",
+      "%s",
+      "Берілген мәндер жиынына сәйкестігін тексереді"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 305,
+    "choices": [
+      "DISTINCT",
+      "psycopg2.connect",
+      "RIGHT JOIN",
+      "IN"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 306,
+    "choices": [
+      "GROUP BY",
+      "SQL-инъекция",
+      "LEFT JOIN",
+      "UPDATE"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 307,
+    "choices": [
+      "LEFT JOIN",
+      "FOREIGN KEY",
+      "Барлық операция орындалады немесе ешқайсысы орындалмайды",
+      "DROP TABLE"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 308,
+    "choices": [
+      "QGridLayout",
+      "currentText()",
+      "QFormLayout",
+      "QVBoxLayout"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 309,
+    "choices": [
+      "write()",
+      "pickle.dump()",
+      "setEchoMode(QLineEdit.Password)",
+      "append()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 310,
+    "choices": [
+      "update()",
+      "QTextEdit",
+      "hide()",
+      "move()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 311,
+    "choices": [
+      "setStyleSheet()",
+      "QComboBox",
+      "QPushButton",
+      "QApplication"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 312,
+    "choices": [
+      "QVBoxLayout",
+      "QPushButton",
+      "QGridLayout",
+      "size()"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 313,
+    "choices": [
+      "QRadioButton",
+      "quit()",
+      "closeEvent(self, event)",
+      "QLineEdit"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 314,
+    "choices": [
+      "currentIndexChanged",
+      "QApplication",
+      "QHBoxLayout",
+      "text()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 315,
+    "choices": [
+      "move()",
+      "exec_()",
+      "update()",
+      "addItem(\"Мәтін\")"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 316,
+    "choices": [
+      "QLineEdit",
+      "setText()",
+      "clear()",
+      "quit()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 317,
+    "choices": [
+      "currentItem().text()",
+      "QCheckBox",
+      "QPushButton",
+      "QTableWidget"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 318,
+    "choices": [
+      "QCheckBox",
+      "QRadioButton",
+      "setCheckable(True)",
+      "QPushButton"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 319,
+    "choices": [
+      "QComboBox",
+      "quit()",
+      "QApplication.quit()",
+      "QRadioButton"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 320,
+    "choices": [
+      "6",
+      "8",
+      "5",
+      "7"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 321,
+    "choices": [
+      "dict",
+      "extend()",
+      "append()",
+      "True False"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 322,
+    "choices": [
+      "4",
+      "5",
+      "2",
+      "3"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 323,
+    "choices": [
+      "pass",
+      "float",
+      "json.dumps()",
+      "abcabcd"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 324,
+    "choices": [
+      "IndexError",
+      "10 [20, 30]",
+      "json.dump()",
+      "bool"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 325,
+    "choices": [
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 326,
+    "choices": [
+      "Ағын сызықтары",
+      "Сызықтық алгоритм",
+      "O(1)",
+      "Параллелограмм"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 327,
+    "choices": [
+      "INNER JOIN",
+      "IN",
+      "DROP TABLE",
+      "Трассировка кестесі"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 328,
+    "choices": [
+      "Дискреттілік",
+      "Циклдік алгоритм",
+      "Тармақталу",
+      "Тармақталған алгоритм"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 329,
+    "choices": [
+      "7",
+      "9",
+      "10",
+      "11"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 330,
+    "choices": [
+      "26",
+      "23",
+      "22",
+      "24"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 331,
+    "choices": [
+      "list",
+      "[5, 8, 10]",
+      "pass",
+      "map()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 332,
+    "choices": [
+      "import random",
+      "filter()",
+      "break",
+      "os.listdir()"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 333,
+    "choices": [
+      "json.loads()",
+      "O(log n)",
+      "''",
+      "TypeError"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 334,
+    "choices": [
+      "bool",
+      "pass",
+      "yield",
+      "__str__()"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 335,
+    "choices": [
+      "1 5",
+      "1 4",
+      "0 5",
+      "2 6"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 336,
+    "choices": [
+      "json.dump(data, f, indent=4)",
+      "json.load()",
+      "with open()",
+      "IndexError"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 337,
+    "choices": [
+      "Баған атаулары бар тақырып жолын жазады",
+      "remove()",
+      "zip()",
+      "readline()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 338,
+    "choices": [
+      "TRUNCATE TABLE",
+      "HAVING",
+      "Ең жоғары mark мәні бар студенттердің аттарын",
+      "GROUP BY"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 339,
+    "choices": [
+      "pickle.load()",
+      "Кез келген бір таңба",
+      "None",
+      "enumerate()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 340,
+    "choices": [
+      "FOREIGN KEY",
+      "HAVING",
+      "TRUNCATE TABLE",
+      "Екі кестедегі сәйкес және сәйкес емес жолдардың бәрін қайтарады"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 341,
+    "choices": [
+      "MIN()",
+      "UNIQUE",
+      "HAVING",
+      "UNKNOWN"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 342,
+    "choices": [
+      "UNIQUE",
+      "LIKE",
+      "Нәтижені ең көбі 3 жолмен шектейді",
+      "AVG()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 343,
+    "choices": [
+      "ROLLBACK",
+      "conn.commit()",
+      ":name",
+      "IS NULL"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 344,
+    "choices": [
+      "QProgressBar",
+      "QPlainTextEdit",
+      "text()",
+      "move()"
+    ],
+    "correctIndex": 0,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 345,
+    "choices": [
+      "QTextEdit",
+      "QTableWidget",
+      "grid.addWidget(btn, 1, 0)",
+      "QDialog"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 346,
+    "choices": [
+      "str",
+      "x, y, ені, биіктігі",
+      "readline()",
+      "return"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 347,
+    "choices": [
+      "QRadioButton",
+      "QTextEdit",
+      "showFullScreen()",
+      "currentText()"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 348,
+    "choices": [
+      "textChanged",
+      "exec_()",
+      "QVBoxLayout",
+      "setFont(QFont('Arial', 14))"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 349,
+    "choices": [
+      "QTableWidget",
+      "text()",
+      "setText()",
+      "QMessageBox.information()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 350,
+    "choices": [
+      "repaint()",
+      "1 B",
+      "QGridLayout",
+      "QFormLayout"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 351,
+    "choices": [
+      "exec_()",
+      "QRadioButton",
+      "QListWidget",
+      "close() терезені жабу оқиғасын іске қосады, hide() тек жасырады"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 352,
+    "choices": [
+      "enumerate()",
+      "repaint() дереу қайта сызады, update() кейінге жоспарлайды",
+      "read()",
+      "with open()"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 353,
+    "choices": [
+      "QVBoxLayout",
+      "clicked",
+      "QMainWindow",
+      "move(100, 100)"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 354,
+    "choices": [
+      "move()",
+      "raise_()",
+      "QLabel",
+      "QDialog"
+    ],
+    "correctIndex": 1,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 355,
+    "choices": [
+      "QTableWidget",
+      "text()",
+      "QMessageBox.question()",
+      "QLabel"
+    ],
+    "correctIndex": 2,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 356,
+    "choices": [
+      "QApplication",
+      "text()",
+      "resize()",
+      "layout()"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  },
+  {
+    "id": 357,
+    "choices": [
+      "3",
+      "-1",
+      "-2",
+      "0"
+    ],
+    "correctIndex": 3,
+    "scoringStatus": "verified",
+    "generated": true
+  }
+]
