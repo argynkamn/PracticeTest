@@ -35,3 +35,11 @@ A Vite production build and full browser end-to-end test were not completed in t
 - Replaced the prior heuristic answer choices with subject-matter answers and concise explanations.
 - All 40 entries are marked as model-suggested, not teacher-confirmed.
 - Note: questions/options originate from the supplied KM01 document; the document does not provide an official answer key.
+
+
+## Variant 3 answer-key audit (v42)
+- Rechecked all 40 questions against the original KM01 Word document and each A–E option.
+- Replaced the previous automatically guessed key for variant 3 with a manually reasoned key and question-specific explanations.
+- Variant 3 is still a model-prepared study key, not an instructor-approved official answer key.
+- Variants 1 and 2 retain the corrections from earlier versions; variants 4–9 still require audit.
+- JavaScript syntax, JSON integrity, and archive integrity checks are performed for this release; a full Vite browser deployment test is not claimed.
