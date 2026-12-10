@@ -28,3 +28,10 @@ A Vite production build and full browser end-to-end test were not completed in t
 - Reopened the original KM01 DOCX and compared variant 1 with the generated key.
 - Corrected 10 mismatches in variant 1: Q2 D, Q9 C, Q17 C, Q19 D, Q22 D, Q23 B, Q30 B, Q32 B, Q33 E, Q37 E.
 - These are independently reasoned study suggestions, not a teacher-provided official key. Remaining variants still require audit.
+
+
+## Variant 2 answer-key review (v41)
+- Reviewed all 40 questions and their A–E choices in variant 2.
+- Replaced the prior heuristic answer choices with subject-matter answers and concise explanations.
+- All 40 entries are marked as model-suggested, not teacher-confirmed.
+- Note: questions/options originate from the supplied KM01 document; the document does not provide an official answer key.
