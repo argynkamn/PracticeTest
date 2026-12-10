@@ -198,3 +198,8 @@
 На главной странице доступны два отдельных модуля. КМ02 сохраняет прежний банк и режимы. Для КМ01 добавлен отдельный экран с 9 вариантами по 40 вопросов; формулировки и варианты A–E извлечены из файла «Емтихан КМ01 2026-2027 +.docx».
 
 **Важно:** в исходном документе КМ01 правильные ответы не отмечены. Поэтому модуль КМ01 пока сохраняет выбранные варианты и показывает их в итоговом обзоре, но не выставляет оценку и не обозначает правильные ответы. Для автоматической проверки нужен утверждённый ключ ответов.
+
+
+## Vite multi-page build
+
+The production build includes both `index.html` (module selector / KM02) and `km01.html` (KM01). `vite.config.js` declares both HTML entry points so Vercel emits both pages into `dist`. Styles are imported from the respective JavaScript entry modules.
