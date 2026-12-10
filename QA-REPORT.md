@@ -22,3 +22,9 @@ A Vite production build and full browser end-to-end test were not completed in t
 - Added per-question answer confirmation and immediate explanation for all 360 questions.
 - Candidate key count: 360; higher-confidence suggestions: 119; review-required: 241.
 - Keys are model-generated from the supplied A–E choices, not official teacher answers. Low-confidence items are explicitly flagged and excluded from the score.
+
+
+## KM01 answer-key audit (v40)
+- Reopened the original KM01 DOCX and compared variant 1 with the generated key.
+- Corrected 10 mismatches in variant 1: Q2 D, Q9 C, Q17 C, Q19 D, Q22 D, Q23 B, Q30 B, Q32 B, Q33 E, Q37 E.
+- These are independently reasoned study suggestions, not a teacher-provided official key. Remaining variants still require audit.
