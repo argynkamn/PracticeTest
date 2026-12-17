@@ -4,7 +4,7 @@
     "choices": [
       "3 2",
       "4 1",
-      "4 2",
+      "2 1",
       "3 1"
     ],
     "correctIndex": 3,
@@ -14,9 +14,9 @@
   {
     "id": 2,
     "choices": [
-      "set",
       "list",
-      "dict",
+      "set",
+      "bytearray",
       "tuple"
     ],
     "correctIndex": 3,
@@ -27,8 +27,8 @@
     "id": 3,
     "choices": [
       "yth",
-      "ython",
-      "th",
+      "hty",
+      "thx",
       "Pyth"
     ],
     "correctIndex": 0,
@@ -51,9 +51,9 @@
     "id": 5,
     "choices": [
       "2",
-      "5",
       "1",
-      "4"
+      "4",
+      "0"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -75,9 +75,9 @@
     "id": 7,
     "choices": [
       "Параллелограмм",
-      "Эллипс",
+      "Тіктөртбұрыш",
       "Ромб",
-      "Дискреттілік"
+      "Эллипс"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -86,10 +86,10 @@
   {
     "id": 8,
     "choices": [
-      "Ромб",
+      "Нәтижелілік",
       "Дискреттілік",
-      "Тіктөртбұрыш",
-      "Циклдік алгоритм"
+      "Анықтылық",
+      "Шектеулілік"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -99,9 +99,9 @@
     "id": 9,
     "choices": [
       "Циклдік алгоритм",
-      "Жалпылық",
+      "Тармақталған алгоритм",
       "Сызықтық алгоритм",
-      "Сызықтық іздеу"
+      "Рекурсивті алгоритм"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -123,9 +123,9 @@
     "id": 11,
     "choices": [
       "Массив сұрыпталған болуы керек",
-      "Сызықтық алгоритм",
-      "Таңдау арқылы сұрыптау",
-      "O(n)"
+      "Массив элементтері бірегей болуы керек",
+      "Массив кері ретпен сұрыпталуы керек",
+      "Іздеу тек байланысқан тізімде орындалады"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -134,10 +134,10 @@
   {
     "id": 12,
     "choices": [
-      "Циклдік алгоритм",
+      "Дискреттілік",
       "O(n)",
-      "O(n²)",
-      "Дискреттілік"
+      "Анықтылық",
+      "Жалпылық"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -148,8 +148,8 @@
     "choices": [
       "7",
       "6",
-      "9",
-      "4"
+      "4",
+      "5"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -159,9 +159,9 @@
     "id": 14,
     "choices": [
       "from random import randint",
-      "import random",
-      "import randint from random",
-      "random.randint"
+      "from random import choice",
+      "from random import randrange",
+      "from random import sample"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -170,10 +170,10 @@
   {
     "id": 15,
     "choices": [
-      "write()",
-      "IndexError",
-      "pickle.load()",
-      "r"
+      "'w'",
+      "'a'",
+      "'x'",
+      "'r'"
     ],
     "correctIndex": 3,
     "scoringStatus": "verified",
@@ -184,8 +184,8 @@
     "choices": [
       "10",
       "11",
-      "13",
-      "12"
+      "12",
+      "8"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -194,10 +194,10 @@
   {
     "id": 17,
     "choices": [
-      "__init__",
-      "read()",
-      "KeyError",
-      "ValueError"
+      "__init__()",
+      "__new__()",
+      "__str__()",
+      "__del__()"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -218,10 +218,10 @@
   {
     "id": 19,
     "choices": [
-      "from random import randint",
-      "json.dumps()",
+      "json.load() файлдан JSON оқиды",
+      "json.loads() жолды Python объектісіне айналдырады",
       "Файлға жазады, dumps жол қайтарады",
-      "json.dump()"
+      "pickle.dump() объектіні файлға сериализациялайды"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -231,9 +231,9 @@
     "id": 20,
     "choices": [
       "Байттар түрінде",
-      "zip()",
-      "O(1)",
-      "pickle.load()"
+      "JSON мәтіндік форматы",
+      "CSV кестелік мәтіндік форматы",
+      "XML белгілеу мәтіндік форматы"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -243,9 +243,9 @@
     "id": 21,
     "choices": [
       "DELETE",
-      "CROSS JOIN",
-      "FULL JOIN",
-      "UPDATE"
+      "SELECT",
+      "UPDATE",
+      "DROP TABLE"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -266,10 +266,10 @@
   {
     "id": 23,
     "choices": [
-      "SELECT group, COUNT(*) FROM students GROUP BY group",
-      "UNIQUE",
-      "MAX()",
-      "DELETE"
+      "SELECT \"group\", COUNT(*) FROM students GROUP BY \"group\";",
+      "SELECT \"group\", COUNT(*) FROM students WHERE \"group\";",
+      "SELECT \"group\", SUM(id) FROM students GROUP BY \"group\";",
+      "SELECT \"group\", COUNT(*) FROM students ORDER BY \"group\";"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -278,19 +278,19 @@
   {
     "id": 24,
     "choices": [
-      "FOREIGN KEY",
-      "Топтаудан кейін топтарға шарт қою үшін",
-      "LEFT JOIN",
-      "%s"
+      "GROUP BY арқылы құрылған топтарды шарт бойынша сүзу үшін",
+      "WHERE арқылы жеке жолдарды топтауға дейін сүзу үшін",
+      "ORDER BY арқылы нәтиже жолдарын реттеу үшін",
+      "DISTINCT арқылы қайталанатын жолдарды алып тастау үшін"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 25,
     "choices": [
-      "? ",
+      "?",
       ":name",
       "%s",
       "%(name)s"
@@ -302,10 +302,10 @@
   {
     "id": 26,
     "choices": [
-      "ROLLBACK",
-      "COUNT(*)",
+      "rollback()",
+      "close()",
       "Өзгерістер сақталмайды, rollback болады",
-      "COMMIT"
+      "execute()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -315,9 +315,9 @@
     "id": 27,
     "choices": [
       "None",
-      "json.dumps()",
-      "import random",
-      "from random import randint"
+      "fetchall()",
+      "fetchmany(n)",
+      "execute()"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -326,9 +326,9 @@
   {
     "id": 28,
     "choices": [
-      "ORDER BY",
-      "UPDATE",
-      "AVG()",
+      "INNER JOIN",
+      "RIGHT JOIN",
+      "FULL OUTER JOIN",
       "LEFT JOIN"
     ],
     "correctIndex": 3,
@@ -338,9 +338,9 @@
   {
     "id": 29,
     "choices": [
-      "QLineEdit",
-      "QTextEdit",
-      "update()",
+      "QWidget",
+      "QDialog",
+      "QFrame",
       "QApplication объектісі"
     ],
     "correctIndex": 3,
@@ -350,9 +350,9 @@
   {
     "id": 30,
     "choices": [
-      "QListWidget",
-      "close()",
-      "QMessageBox.warning()",
+      "QWidget объектісі",
+      "QMainWindow объектісі",
+      "QDialog объектісі",
       "Оқиғалар циклі іске қосылмайды, терезе жауап бермейді"
     ],
     "correctIndex": 3,
@@ -362,9 +362,9 @@
   {
     "id": 31,
     "choices": [
-      "move()",
-      "QMessageBox.warning()",
-      "QPlainTextEdit",
+      ".py",
+      ".qss",
+      ".qrc",
       ".ui"
     ],
     "correctIndex": 3,
@@ -375,9 +375,9 @@
     "id": 32,
     "choices": [
       "btn.clicked.connect(on_click)",
-      "quit()",
-      "QRadioButton",
-      "QDialog"
+      "btn.pressed.connect(on_click)",
+      "btn.released.connect(on_click)",
+      "btn.toggled.connect(on_click)"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -387,9 +387,9 @@
     "id": 33,
     "choices": [
       "Сигналға қосылған функция немесе әдіс",
-      "clicked",
-      "QPushButton",
-      "quit()"
+      "Сигнал шығаратын оқиға",
+      "Виджеттің визуалды қасиеті",
+      "Орналастыру менеджерінің түрі"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -398,10 +398,10 @@
   {
     "id": 34,
     "choices": [
-      "exec_()",
-      "setText()",
+      "QVBoxLayout",
+      "QGridLayout",
       "QHBoxLayout",
-      "currentText()"
+      "QFormLayout"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -410,10 +410,10 @@
   {
     "id": 35,
     "choices": [
-      "QRadioButton",
-      "clicked",
+      "setText()",
+      "clear()",
       "text()",
-      "QListWidget"
+      "toPlainText()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -422,10 +422,10 @@
   {
     "id": 36,
     "choices": [
-      "repaint()",
-      "QApplication",
+      "QPlainTextEdit",
+      "QLineEdit",
       "QTextEdit",
-      "QCheckBox"
+      "QTextBrowser"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -434,10 +434,10 @@
   {
     "id": 37,
     "choices": [
-      "QListWidget",
-      "currentText()",
+      "QMessageBox.warning()",
+      "QMessageBox.question()",
       "QMessageBox.information",
-      "close()"
+      "QMessageBox.critical()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -446,10 +446,10 @@
   {
     "id": 38,
     "choices": [
-      "QCheckBox",
+      "move(x, y)",
       "setGeometry(x, y, width, height)",
-      "currentText()",
-      "QMainWindow"
+      "resize(w, h)",
+      "setMinimumSize(w, h)"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -458,9 +458,9 @@
   {
     "id": 39,
     "choices": [
-      "QLineEdit",
-      "QTableWidget",
-      "deleteLater()",
+      "textEdited",
+      "editingFinished",
+      "returnPressed",
       "textChanged"
     ],
     "correctIndex": 3,
@@ -470,10 +470,10 @@
   {
     "id": 40,
     "choices": [
-      "setText()",
-      "setGeometry()",
+      "show()",
+      "update()",
       "deleteLater()",
-      "text()"
+      "setParent()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -482,9 +482,9 @@
   {
     "id": 41,
     "choices": [
-      "558",
       "554",
       "556",
+      "553",
       "555"
     ],
     "correctIndex": 3,
@@ -508,8 +508,8 @@
     "choices": [
       "2 5",
       "3 5",
-      "2 4",
-      "1 5"
+      "1 5",
+      "2 6"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -518,10 +518,10 @@
   {
     "id": 44,
     "choices": [
-      "json.dumps()",
-      "pass",
+      "rstrip()",
+      "strip()",
       "lstrip()",
-      "KeyError"
+      "replace()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -542,10 +542,10 @@
   {
     "id": 46,
     "choices": [
-      "7",
       "6",
+      "5",
       "4",
-      "5"
+      "2"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -566,10 +566,10 @@
   {
     "id": 48,
     "choices": [
-      "O(n)",
-      "Ромб",
-      "Нәтижелілік",
-      "O(n log n)"
+      "Дискреттілік",
+      "Анықтылық",
+      "Шектеулілік",
+      "Жалпылық"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -578,9 +578,9 @@
   {
     "id": 49,
     "choices": [
-      "Екілік іздеу",
-      "Нәтижелілік",
-      "Ромб",
+      "Сызықтық алгоритм",
+      "Циклдік алгоритм",
+      "Рекурсивті алгоритм",
       "Тармақталған алгоритм"
     ],
     "correctIndex": 3,
@@ -590,9 +590,9 @@
   {
     "id": 50,
     "choices": [
-      "13",
-      "9",
-      "12",
+      "Массив элементтері бірегей болуы керек",
+      "Массив кері ретпен сұрыпталуы керек",
+      "Іздеу тек байланысқан тізімде орындалады",
       "10"
     ],
     "correctIndex": 3,
@@ -615,9 +615,9 @@
     "id": 52,
     "choices": [
       "15 6",
-      "15 5",
       "15 7",
-      "16 6"
+      "16 6",
+      "14 6"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -626,10 +626,10 @@
   {
     "id": 53,
     "choices": [
-      "json.loads()",
+      "[]",
       "[1, 4, 9, 16]",
-      "list",
-      "float"
+      "[1, 2]",
+      "[2, 4, 6]"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -638,10 +638,10 @@
   {
     "id": 54,
     "choices": [
-      "import random",
-      "from random import *",
+      "from datetime import datetime",
+      "import datetime",
       "import datetime as dt",
-      "import randint from random"
+      "from datetime import date"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -674,10 +674,10 @@
   {
     "id": 57,
     "choices": [
-      "json.loads()",
-      "tuple",
+      "map() әр элементті түрлендіреді",
+      "filter() шартқа сай элементтерді қалдырады",
       "Итерация элементтерін жинақтап, бір мәнге келтіреді",
-      "from random import randint"
+      "sum() сандық мәндерді қосады"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -686,10 +686,10 @@
   {
     "id": 58,
     "choices": [
-      "IndexError",
+      "json.load() файлдан JSON оқиды",
       "json.loads()",
-      "ValueError",
-      "append()"
+      "json.dumps() Python объектісін JSON-жолға айналдырады",
+      "json.dump() объектіні файлға жазады"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -698,10 +698,10 @@
   {
     "id": 59,
     "choices": [
-      "list",
-      "try/except",
+      "csv.reader(f)",
+      "csv.DictWriter(f, fieldnames=fields)",
       "csv.writer(f)",
-      "tuple"
+      "csv.writer(open(\"file.csv\", \"w\"))"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -734,48 +734,48 @@
   {
     "id": 62,
     "choices": [
-      "COUNT(*)",
-      "LIMIT",
       "SELECT DISTINCT city FROM clients;",
-      "?"
+      "SELECT city FROM clients;",
+      "SELECT city FROM clients ORDER BY city;",
+      "SELECT UNIQUE city FROM clients;"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 63,
     "choices": [
-      "COUNT(*)",
-      ":name",
       "WHERE",
-      "TRUNCATE TABLE"
+      "FROM",
+      "GROUP BY",
+      "SELECT"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 64,
     "choices": [
-      "UPDATE",
-      "INNER JOIN",
-      "PRIMARY KEY",
-      "sqlite3.connect()"
+      "sqlite3.connect()",
+      "sqlite3.cursor()",
+      "sqlite3.execute()",
+      "sqlite3.commit()"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 65,
     "choices": [
-      "SUM()",
-      "NOT NULL",
-      "SQL инъекциясының алдын алу және мәндерді қауіпсіз беру",
-      "INSERT"
+      "SQL инъекциясының алдын алып, мәндерді қауіпсіз беру үшін",
+      "Сұранысты автоматты түрде сұрыптау үшін",
+      "Кесте құрылымын автоматты өзгерту үшін",
+      "Деректер қорымен байланысты автоматты жабу үшін"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
@@ -783,9 +783,9 @@
     "id": 66,
     "choices": [
       "fetchall()",
-      "break",
-      "json.loads()",
-      "random.randint()"
+      "fetchone() бір жолды қайтарады",
+      "fetchmany(n) бірнеше жолды қайтарады",
+      "execute() сұранысты орындайды"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -794,45 +794,45 @@
   {
     "id": 67,
     "choices": [
-      "enumerate()",
       "NOT NULL",
-      "zip()",
-      "pickle.load()"
+      "UNIQUE",
+      "CHECK",
+      "DEFAULT"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 68,
     "choices": [
-      "clicked",
       "QMainWindow",
-      "repaint()",
-      "QPlainTextEdit"
+      "QWidget",
+      "QDialog",
+      "QFrame"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 69,
     "choices": [
-      "show()",
-      "resize()",
-      "repaint()",
-      "PyQt5.QtWidgets"
+      "PyQt5.QtWidgets",
+      "PyQt5.QtCore",
+      "PyQt5.QtGui",
+      "PyQt5.QtNetwork"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 70,
     "choices": [
-      "QListWidget",
-      "QDialog",
-      "quit()",
+      "uic.loadUiType(\"form.ui\")",
+      "QUiLoader().load(\"form.ui\")",
+      "uic.compileUi(\"form.ui\", file)",
       "uic.loadUi(\"form.ui\", self)"
     ],
     "correctIndex": 3,
@@ -842,10 +842,10 @@
   {
     "id": 71,
     "choices": [
-      "resize()",
-      "QDialog",
+      "pressed",
+      "released",
       "clicked",
-      "QRadioButton"
+      "toggled"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -855,9 +855,9 @@
     "id": 72,
     "choices": [
       "w.show() шақырылмаған",
-      "show()",
-      "QMessageBox.warning()",
-      "QGridLayout"
+      "move(x, y)",
+      "resize(w, h)",
+      "setMinimumSize(w, h)"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -878,10 +878,10 @@
   {
     "id": 74,
     "choices": [
-      "QHBoxLayout",
-      "QWidget",
+      "Виджеттерді экранға орналастырады",
+      "Тек терезенің өлшемін басқарады",
       "Қосымшаны басқарады және оқиғалар циклін қамтамасыз етеді",
-      "close()"
+      "Сигналдар мен слоттарды автоматты байланыстырады"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -890,9 +890,9 @@
   {
     "id": 75,
     "choices": [
-      "deleteLater()",
-      "QMainWindow",
-      "QVBoxLayout",
+      "QListWidget",
+      "QRadioButton",
+      "QSpinBox",
       "QComboBox"
     ],
     "correctIndex": 3,
@@ -902,10 +902,10 @@
   {
     "id": 76,
     "choices": [
-      "move()",
-      "QFormLayout",
-      "close()",
-      "currentIndex()"
+      "currentIndex()",
+      "currentText()",
+      "itemText(index)",
+      "setCurrentIndex(index)"
     ],
     "correctIndex": 3,
     "scoringStatus": "verified",
@@ -914,9 +914,9 @@
   {
     "id": 77,
     "choices": [
-      "QTextEdit",
-      "QTableWidget",
-      "move()",
+      "QHBoxLayout",
+      "QVBoxLayout",
+      "QFormLayout",
       "QGridLayout"
     ],
     "correctIndex": 3,
@@ -926,9 +926,9 @@
   {
     "id": 78,
     "choices": [
-      "QMessageBox.warning()",
-      "setGeometry()",
-      "currentText()",
+      "move(x, y)",
+      "resize(w, h)",
+      "setMinimumSize(w, h)",
       "setFixedSize()"
     ],
     "correctIndex": 3,
@@ -938,12 +938,12 @@
   {
     "id": 79,
     "choices": [
-      "QRadioButton",
-      "QMainWindow",
-      "QComboBox",
-      "app.quit()"
+      "app.quit()",
+      "app.start()",
+      "window.close()",
+      "app.show()"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
@@ -953,7 +953,7 @@
       "513",
       "512",
       "510",
-      "515"
+      "511"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -987,9 +987,9 @@
     "id": 83,
     "choices": [
       "fdb",
-      "ValueError",
-      "return",
-      "write()"
+      "bdf",
+      "fbc",
+      "fdbx"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -999,9 +999,9 @@
     "id": 84,
     "choices": [
       "remove()",
-      "TypeError",
-      "from random import randint",
-      "return"
+      "pop(index)",
+      "clear()",
+      "del list[index]"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1011,8 +1011,8 @@
     "id": 85,
     "choices": [
       "11",
-      "15",
       "13",
+      "10",
       "12"
     ],
     "correctIndex": 3,
@@ -1022,9 +1022,9 @@
   {
     "id": 86,
     "choices": [
-      "O(n log n)",
-      "O(log n)",
       "Дискреттілік",
+      "Анықтылық",
+      "Жалпылық",
       "Терминатор"
     ],
     "correctIndex": 3,
@@ -1034,9 +1034,9 @@
   {
     "id": 87,
     "choices": [
+      "Дискреттілік",
+      "Анықтылық",
       "Тіктөртбұрыш",
-      "O(n log n)",
-      "O(n)",
       "Жалпылық"
     ],
     "correctIndex": 3,
@@ -1046,10 +1046,10 @@
   {
     "id": 88,
     "choices": [
-      "Нәтижелілік",
-      "Жалпылық",
+      "Дискреттілік",
+      "Анықтылық",
       "Циклдік алгоритм",
-      "O(1)"
+      "Жалпылық"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -1083,9 +1083,9 @@
     "id": 91,
     "choices": [
       "Сызықтық іздеу",
-      "O(n²)",
-      "O(n log n)",
-      "Массив сұрыпталған болуы керек"
+      "Дискреттілік",
+      "Анықтылық",
+      "Жалпылық"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1096,7 +1096,7 @@
     "choices": [
       "4",
       "2",
-      "6",
+      "1",
       "3"
     ],
     "correctIndex": 3,
@@ -1107,8 +1107,8 @@
     "id": 93,
     "choices": [
       "3",
-      "7",
       "5",
+      "2",
       "4.0"
     ],
     "correctIndex": 3,
@@ -1118,9 +1118,9 @@
   {
     "id": 94,
     "choices": [
-      "pickle.load()",
-      "list",
-      "len()",
+      "read()",
+      "write()",
+      "seek()",
       "readline()"
     ],
     "correctIndex": 3,
@@ -1130,10 +1130,10 @@
   {
     "id": 95,
     "choices": [
-      "int",
+      "dc",
       "cd",
-      "O(n)",
-      "O(log n)"
+      "ab",
+      "cdx"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -1142,10 +1142,10 @@
   {
     "id": 96,
     "choices": [
-      "pickle.load()",
-      "O(n)",
+      "кизруМ",
+      "Барсик",
       "Мурзик",
-      "json.dumps()"
+      "Мурзикx"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -1155,9 +1155,9 @@
     "id": 97,
     "choices": [
       "self параметрі бар әдіс",
-      "json.dumps()",
-      "break",
-      "pass"
+      "@staticmethod",
+      "@classmethod",
+      "def method(cls):"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1166,9 +1166,9 @@
   {
     "id": 98,
     "choices": [
-      "bool",
-      "remove()",
-      "pickle.dump()",
+      "import random",
+      "from random import choice",
+      "import datetime",
       "pickle"
     ],
     "correctIndex": 3,
@@ -1179,9 +1179,9 @@
     "id": 99,
     "choices": [
       "[1, 2]",
-      "read()",
-      "json.load()",
-      "int"
+      "None",
+      "True",
+      "False"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1191,9 +1191,9 @@
     "id": 100,
     "choices": [
       "price BETWEEN 100 AND 500",
-      "sorted()",
-      "O(log n)",
-      "range()"
+      "price >= 100 AND price < 500",
+      "price IN (100, 500)",
+      "price > 100 AND price < 500"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1202,10 +1202,10 @@
   {
     "id": 101,
     "choices": [
-      "DROP TABLE",
-      "COMMIT",
-      "IS NULL",
-      "COUNT(*)"
+      "amount мәні 1000-нан төмен тапсырыстар тізімін",
+      "orders кестесіндегі барлық тапсырыстың жалпы сомасын",
+      "amount мәні 1000-нан жоғары тапсырыстардың өзін",
+      "amount мәні 1000-нан жоғары тапсырыстар санын"
     ],
     "correctIndex": 3,
     "scoringStatus": "verified",
@@ -1214,45 +1214,45 @@
   {
     "id": 102,
     "choices": [
-      "FULL JOIN",
-      "UPDATE",
-      "ORDER BY ... DESC",
-      "CROSS JOIN"
+      "ORDER BY column DESC",
+      "ORDER BY column ASC",
+      "GROUP BY column DESC",
+      "WHERE column DESC"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 103,
     "choices": [
-      "HAVING",
       "FOREIGN KEY",
-      "TRUNCATE TABLE",
-      "COUNT(*)"
+      "PRIMARY KEY",
+      "UNIQUE",
+      "CHECK"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 104,
     "choices": [
-      "UNIQUE",
-      "COUNT(*)",
       "psycopg2",
-      "FULL JOIN"
+      "sqlite3",
+      "mysql.connector",
+      " sqlalchemy"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 105,
     "choices": [
-      "TRUNCATE TABLE",
-      "RIGHT JOIN",
-      "COMMIT",
+      "fetchone()",
+      "fetchmany(n)",
+      "execute()",
       "[]"
     ],
     "correctIndex": 3,
@@ -1263,9 +1263,9 @@
     "id": 106,
     "choices": [
       "cursor.rowcount",
-      "UNIQUE",
-      "MIN()",
-      "LIKE"
+      "cursor.lastrowid",
+      "cursor.description",
+      "connection.total_changes"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1274,9 +1274,9 @@
   {
     "id": 107,
     "choices": [
-      "TypeError",
-      "dict",
-      "pass",
+      "COMMIT",
+      "SAVEPOINT",
+      "BEGIN",
       "Транзакцияны кері қайтару"
     ],
     "correctIndex": 3,
@@ -1286,9 +1286,9 @@
   {
     "id": 108,
     "choices": [
-      "setText()",
-      "QPushButton",
-      "textChanged",
+      "QMainWindow",
+      "QDialog",
+      "QFrame",
       "QWidget"
     ],
     "correctIndex": 3,
@@ -1310,9 +1310,9 @@
   {
     "id": 110,
     "choices": [
-      "append()",
-      "extend()",
-      "pickle.load()",
+      "read()",
+      "write()",
+      "seek()",
       "pyuic5"
     ],
     "correctIndex": 3,
@@ -1334,10 +1334,10 @@
   {
     "id": 112,
     "choices": [
-      "windowTitle()",
-      "QFormLayout",
-      "QCheckBox",
-      "QTableWidget"
+      "setWindowTitle(\"Менің терезем\")",
+      "windowTitle(\"Менің терезем\")",
+      "setTitle(\"Менің терезем\")",
+      "setCaption(\"Менің терезем\")"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1346,9 +1346,9 @@
   {
     "id": 113,
     "choices": [
-      "QComboBox",
-      "textChanged",
-      "setText()",
+      "A және B",
+      "B содан кейін A",
+      "Ештеңе шығарылмайды",
       "A содан кейін B"
     ],
     "correctIndex": 3,
@@ -1370,10 +1370,10 @@
   {
     "id": 115,
     "choices": [
-      "QDialog",
-      "QPlainTextEdit",
+      "addWidget()",
+      "addLayout()",
       "setLayout()",
-      "QComboBox"
+      "layout()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -1382,10 +1382,10 @@
   {
     "id": 116,
     "choices": [
-      "QMainWindow",
+      "QDoubleSpinBox",
       "QSpinBox",
-      "setGeometry()",
-      "QMessageBox.warning()"
+      "QSlider",
+      "QDial"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -1394,10 +1394,10 @@
   {
     "id": 117,
     "choices": [
-      "clicked",
-      "resize()",
+      "setText()",
+      "setIcon()",
       "setEnabled(False)",
-      "QLabel"
+      "setEnabled()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -1407,9 +1407,9 @@
     "id": 118,
     "choices": [
       "keyPressEvent()",
-      "QMessageBox.information()",
-      "setText()",
-      "repaint()"
+      "keyReleaseEvent()",
+      "mousePressEvent()",
+      "eventFilter()"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1418,10 +1418,10 @@
   {
     "id": 119,
     "choices": [
-      "close()",
+      "Виджетті дереу қайта сызады",
       "Қайта салуды жоспарлайды",
-      "QPushButton",
-      "QPlainTextEdit"
+      "Виджетті жасырады",
+      "Виджеттің өлшемін өзгертеді"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -1443,9 +1443,9 @@
     "id": 121,
     "choices": [
       "float",
-      "lambda",
-      "return",
-      "O(n)"
+      "taolf",
+      "int",
+      "floatx"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1454,9 +1454,9 @@
   {
     "id": 122,
     "choices": [
-      "set",
-      "readline()",
-      "continue",
+      "rorrEepyT",
+      "ValueError",
+      "IndexError",
       "TypeError"
     ],
     "correctIndex": 3,
@@ -1467,9 +1467,9 @@
     "id": 123,
     "choices": [
       "2 3",
-      "3 3",
+      "1 2",
       "2 2",
-      "1 2"
+      "3 2"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -1479,9 +1479,9 @@
     "id": 124,
     "choices": [
       "{2, 3}",
-      "O(n)",
-      "dict",
-      "tuple"
+      "{}",
+      "{1, 2}",
+      "{2, 4}"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1502,10 +1502,10 @@
   {
     "id": 126,
     "choices": [
-      "Циклдік алгоритм",
-      "Нәтижелілік",
+      "Дискреттілік",
+      "Анықтылық",
       "Процесс блогы",
-      "O(log n)"
+      "Жалпылық"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -1526,10 +1526,10 @@
   {
     "id": 128,
     "choices": [
-      "yield",
+      "Итерация",
       "Рекурсия",
-      "random.randint()",
-      "json.dump()"
+      "Циклдік шақыру",
+      "Полиморфизм"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -1562,9 +1562,9 @@
   {
     "id": 131,
     "choices": [
-      "O(n)",
-      "Түсініктілік",
-      "Циклдік алгоритм",
+      "Дискреттілік",
+      "Анықтылық",
+      "Жалпылық",
       "O(n²)"
     ],
     "correctIndex": 3,
@@ -1574,10 +1574,10 @@
   {
     "id": 132,
     "choices": [
-      "pop()",
-      "try/except",
+      "[]",
+      "[2, 4, 6]",
       "[1, 2]",
-      "O(1)"
+      "pop()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -1598,10 +1598,10 @@
   {
     "id": 134,
     "choices": [
-      "append()",
+      "datetime.date.today()",
       "datetime.now()",
-      "O(n²)",
-      "with open()"
+      "datetime.datetime.now()",
+      "time.time()"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -1610,9 +1610,9 @@
   {
     "id": 135,
     "choices": [
-      "6",
       "2",
       "1",
+      "4",
       "3"
     ],
     "correctIndex": 3,
@@ -1622,10 +1622,10 @@
   {
     "id": 136,
     "choices": [
-      "append()",
+      "AttributeError",
       "TypeError",
-      "finally",
-      "random.randint()"
+      "ValueError",
+      "NameError"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -1634,10 +1634,10 @@
   {
     "id": 137,
     "choices": [
-      "import random",
-      "append()",
+      "type(obj) is A",
+      "issubclass(type(obj), A)",
       "isinstance()",
-      "readline()"
+      "type(obj).__name__ == \"A\""
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -1670,10 +1670,10 @@
   {
     "id": 140,
     "choices": [
-      "try/except",
+      "ORDER BY price ASC LIMIT 5",
       "ORDER BY price DESC LIMIT 5",
-      "O(n²)",
-      "remove()"
+      "ORDER BY price DESC",
+      "MAX(price) LIMIT 5"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -1706,46 +1706,46 @@
   {
     "id": 143,
     "choices": [
-      "COUNT(*)",
       "Барлық жолдарды жояды",
-      "DELETE",
-      "MIN()"
+      "Тек бірінші жолды жояды",
+      "Кестенің құрылымын жояды",
+      "Сұраныс синтаксис қатесін береді"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 144,
     "choices": [
-      "SELECT",
       "%s",
-      "IS NULL",
-      "DISTINCT"
+      "?",
+      " :name",
+      "%(name)s"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 145,
     "choices": [
-      "FOREIGN KEY",
-      "TRUNCATE TABLE",
       "Соңғы енгізілген жолдың rowid мәнін",
-      "CROSS JOIN"
+      "Өзгертілген барлық жолдардың санын",
+      "Сұраныстың орындалу уақытын",
+      "Кестедегі жолдардың жалпы санын"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 146,
     "choices": [
-      "UNIQUE",
-      "RIGHT JOIN",
+      "conn.rollback()",
+      "conn.close()",
       "connection.cursor()",
-      "?"
+      "conn.execute()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -1755,9 +1755,9 @@
     "id": 147,
     "choices": [
       "Көптен көпке (many-to-many)",
-      "AVG()",
-      "FOREIGN KEY",
-      "UPDATE"
+      "conn.rollback()",
+      "conn.close()",
+      "conn.execute()"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1767,9 +1767,9 @@
     "id": 148,
     "choices": [
       "move(x, y)",
-      "QLabel",
-      "QFormLayout",
-      "setGeometry()"
+      "addWidget()",
+      "setLayout()",
+      "takeAt()"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1778,10 +1778,10 @@
   {
     "id": 149,
     "choices": [
-      "QVBoxLayout",
-      "QMainWindow",
+      "QTextEdit",
+      "QLineEdit",
       "QLabel",
-      "QHBoxLayout"
+      "QTextBrowser"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -1790,21 +1790,21 @@
   {
     "id": 150,
     "choices": [
-      "QLabel",
-      "QLabel.setPixmap(QPixmap(\"a.png\"))",
-      "quit()",
-      "QVBoxLayout"
+      "label.setPixmap(QPixmap(\"a.png\"))",
+      "label.setText(\"a.png\")",
+      "label.setIcon(QIcon(\"a.png\"))",
+      "label.setStyleSheet(\"a.png\")"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 151,
     "choices": [
-      "deleteLater()",
-      "quit()",
-      "QMessageBox.information()",
+      "Виджеттерді орналастыру тәсілі",
+      "Терезелер арасындағы мұрагерлік механизмі",
+      "Оқиғаларды кезекпен өңдеу алгоритмі",
       "Сигнал мен слоттарды байланыстыру механизмі"
     ],
     "correctIndex": 3,
@@ -1815,9 +1815,9 @@
     "id": 152,
     "choices": [
       "stateChanged(int)",
-      "update()",
-      "QListWidget",
-      "close()"
+      "toggled",
+      "clicked",
+      "pressed"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1827,9 +1827,9 @@
     "id": 153,
     "choices": [
       "isChecked()",
-      "deleteLater()",
-      "show()",
-      "resize()"
+      "setChecked(True)",
+      "checkState()",
+      "toggle()"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1838,10 +1838,10 @@
   {
     "id": 154,
     "choices": [
-      "quit()",
+      "QHBoxLayout",
       "QVBoxLayout",
-      "QPlainTextEdit",
-      "QListWidget"
+      "QGridLayout",
+      "QFormLayout"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -1850,9 +1850,9 @@
   {
     "id": 155,
     "choices": [
-      "quit()",
-      "setGeometry()",
-      "update()",
+      "move(x, y)",
+      "resize(w, h)",
+      "setMinimumSize(w, h)",
       "setCentralWidget()"
     ],
     "correctIndex": 3,
@@ -1863,9 +1863,9 @@
     "id": 156,
     "choices": [
       "QMessageBox.Yes",
-      "resize()",
-      "QApplication",
-      "QMessageBox.warning()"
+      "QMessageBox.Ok",
+      "QMessageBox.Accepted",
+      "True"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1875,9 +1875,9 @@
     "id": 157,
     "choices": [
       "toPlainText()",
-      "QMessageBox.warning()",
-      "show()",
-      "QMainWindow"
+      "toHtml()",
+      "textCursor()",
+      "setPlainText()"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1886,22 +1886,22 @@
   {
     "id": 158,
     "choices": [
-      "QGridLayout",
-      "QPlainTextEdit",
       "clear()",
-      "QComboBox"
+      "setCursorPosition(0)",
+      "selectAll()",
+      "setPlaceholderText('')"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 159,
     "choices": [
-      "QHBoxLayout",
-      "text()",
-      "QTableWidget",
-      "Виджет жасырылады"
+      "Терезе жабылады және объект жойылады",
+      "Виджет жойылады",
+      "Виджеттің өлшемі өзгереді",
+      "Виджет экраннан жасырылады, бірақ объект сақталады"
     ],
     "correctIndex": 3,
     "scoringStatus": "verified",
@@ -1910,10 +1910,10 @@
   {
     "id": 160,
     "choices": [
-      "18",
       "16",
+      "17",
       "15",
-      "17"
+      "13"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -1925,7 +1925,7 @@
       "10.5",
       "11.5",
       "12.5",
-      "15.5"
+      "13.5"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -1934,9 +1934,9 @@
   {
     "id": 162,
     "choices": [
-      "11",
       "6",
       "7",
+      "9",
       "8"
     ],
     "correctIndex": 3,
@@ -1961,7 +1961,7 @@
       "0",
       "1",
       "-1",
-      "3"
+      "-2"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -1982,9 +1982,9 @@
   {
     "id": 166,
     "choices": [
-      "O(n log n)",
-      "O(n)",
-      "Циклдік алгоритм",
+      "Дискреттілік",
+      "Анықтылық",
+      "Жалпылық",
       "алдын ала анықталған процесс блогы"
     ],
     "correctIndex": 3,
@@ -2006,13 +2006,13 @@
   {
     "id": 168,
     "choices": [
-      "Тіктөртбұрыш",
-      "Нұсқа A",
       "Ромб",
-      "Көпіршікпен сұрыптау"
+      "Алтыбұрыш (дайындау блогы)",
+      "Тіктөртбұрыш",
+      "Параллелограмм"
     ],
-    "correctIndex": null,
-    "scoringStatus": "needs_review",
+    "correctIndex": 1,
+    "scoringStatus": "verified",
     "generated": true
   },
   {
@@ -2030,10 +2030,10 @@
   {
     "id": 170,
     "choices": [
-      "4",
-      "3",
+      "Массив элементтері бірегей болуы керек",
+      "Массив кері ретпен сұрыпталуы керек",
       "1",
-      "0"
+      "Іздеу тек байланысқан тізімде орындалады"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -2042,10 +2042,10 @@
   {
     "id": 171,
     "choices": [
-      "Тармақталған алгоритм",
+      "Массив элементтері бірегей болуы керек",
       "o(log n)",
-      "Эллипс",
-      "Циклдік алгоритм"
+      "Массив кері ретпен сұрыпталуы керек",
+      "Іздеу тек байланысқан тізімде орындалады"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -2057,7 +2057,7 @@
       "6",
       "9",
       "8",
-      "11"
+      "7"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -2066,10 +2066,10 @@
   {
     "id": 173,
     "choices": [
-      "13",
       "12",
+      "11",
       "10",
-      "11"
+      "8"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -2091,9 +2091,9 @@
     "id": 175,
     "choices": [
       "rb",
-      "map()",
-      "pass",
-      "int"
+      "\"r\"",
+      "\"wb\"",
+      "\"ab\""
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2103,9 +2103,9 @@
     "id": 176,
     "choices": [
       "super().method()",
-      "json.dump()",
-      "with open()",
-      "O(log n)"
+      "Parent.method()",
+      "self.method()",
+      "Child.method(self)"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2114,10 +2114,10 @@
   {
     "id": 177,
     "choices": [
-      "6",
       "5",
+      "1",
       "3",
-      "1"
+      "2"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -2126,9 +2126,9 @@
   {
     "id": 178,
     "choices": [
-      "bool",
-      "from random import randint",
-      "random.randint()",
+      "pickle.load(obj, f) объектіні файлдан оқиды",
+      "pickle.dumps(obj) байттарды қайтарады",
+      "json.dump(obj, f) JSON форматына жазады",
       "объектіні сериализациялап файлға жазады"
     ],
     "correctIndex": 3,
@@ -2138,10 +2138,10 @@
   {
     "id": 179,
     "choices": [
-      "str",
-      "insert()",
+      "tsil",
+      "tuple",
       "list",
-      "pickle.load()"
+      "listx"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -2150,10 +2150,10 @@
   {
     "id": 180,
     "choices": [
-      "len()",
-      "O(log n)",
+      "conn.rollback()",
+      "conn.close()",
       "course = 2 OR grade = 5",
-      "write()"
+      "conn.execute()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -2186,10 +2186,10 @@
   {
     "id": 183,
     "choices": [
-      "WHERE",
+      "Кестедегі жолдарды сұрыптау үшін",
       "әр жолды бірегей анықтау",
-      "CROSS JOIN",
-      "COMMIT"
+      "Басқа кестемен байланысты автоматты құру үшін",
+      "Бағандағы мәндерді бірдей ету үшін"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -2199,9 +2199,9 @@
     "id": 184,
     "choices": [
       "қате шығады",
-      "import random",
-      "readline()",
-      "enumerate()"
+      "INSERT орындалады, бірақ қайталанатын мән өткізіледі",
+      "Жаңа жол автоматты түрде жаңартылады",
+      "NULL мәні автоматты түрде жазылады"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2210,33 +2210,33 @@
   {
     "id": 185,
     "choices": [
-      "UNIQUE",
-      "DISTINCT",
       "cursor.execute(\"INSERT INTO t (a, b) VALUES (?, ?)\", (a, b))",
-      "GROUP BY"
+      "cursor.execute(\"INSERT INTO t VALUES (a, b)\")",
+      "cursor.executemany(\"INSERT INTO t VALUES (?, ?)\", (a, b))",
+      "cursor.execute(\"UPDATE t SET a=?, b=?\", (a, b))"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 186,
     "choices": [
-      "COMMIT",
-      "FOREIGN KEY",
-      "LIKE",
-      "екі жолдан тұратын тізім"
+      "Екі жолдан тұратын тізім",
+      "Бірінші жолды ғана",
+      "Барлық бес жолды",
+      "Екі жолдан тұратын кортеж"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 187,
     "choices": [
-      "O(n²)",
-      "tuple",
-      "lambda",
+      "conn.commit()",
+      "conn.close()",
+      "cursor.rollback()",
       "rollback()"
     ],
     "correctIndex": 3,
@@ -2246,10 +2246,10 @@
   {
     "id": 188,
     "choices": [
-      "close()",
+      "мелӘ",
       "Әлем",
-      "setText()",
-      "text()"
+      "Сәлем",
+      "әлемx"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -2259,9 +2259,9 @@
     "id": 189,
     "choices": [
       "QLineEdit",
-      "QRadioButton",
-      "quit()",
-      "QTextEdit"
+      "QWidget",
+      "QDialog",
+      "QFrame"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2270,9 +2270,9 @@
   {
     "id": 190,
     "choices": [
-      "QRadioButton",
-      "exec_()",
-      "QHBoxLayout",
+      "move(x, y)",
+      "resize(w, h)",
+      "setMinimumSize(w, h)",
       "setMinimumSize(300, 200)"
     ],
     "correctIndex": 3,
@@ -2282,10 +2282,10 @@
   {
     "id": 191,
     "choices": [
-      "resize()",
+      "sliderMoved",
       "valueChanged",
-      "QCheckBox",
-      "QWidget"
+      "sliderPressed",
+      "rangeChanged"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -2294,10 +2294,10 @@
   {
     "id": 192,
     "choices": [
-      "QMessageBox.warning()",
-      "QFormLayout",
+      "setText()",
+      "clear()",
       "setStyleSheet(\"color: red;\")",
-      "QMessageBox.information()"
+      "toPlainText()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -2306,10 +2306,10 @@
   {
     "id": 193,
     "choices": [
-      "runtimeerror",
-      "QTextEdit",
-      "exec_()",
-      "clicked"
+      "QApplication объектісін құру",
+      "QTimer объектісін іске қосу",
+      "QMainWindow мұрагерін анықтау",
+      "QWidget-ті файлға сақтау"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2318,10 +2318,10 @@
   {
     "id": 194,
     "choices": [
-      "sorted()",
-      "bool",
+      "read()",
+      "write()",
       "QFileDialog.getOpenFileName()",
-      "json.dumps()"
+      "seek()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -2331,9 +2331,9 @@
     "id": 195,
     "choices": [
       "(text, ok)",
-      "O(1)",
-      "continue",
-      "O(n)"
+      "Тек мәтіндік жол",
+      "QLineEdit объектісі",
+      "(бүтін сан, растау жалаушасы)"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2343,9 +2343,9 @@
     "id": 196,
     "choices": [
       "setWindowIcon(QIcon(\"i.png\"))",
-      "text()",
-      "QMessageBox.information()",
-      "repaint()"
+      "move(x, y)",
+      "resize(w, h)",
+      "setMinimumSize(w, h)"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2354,12 +2354,12 @@
   {
     "id": 197,
     "choices": [
-      "WHERE",
       "QTableWidget",
-      "DELETE",
-      "BETWEEN"
+      "QTableView",
+      "QTreeWidget",
+      "QLabel"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
@@ -2379,9 +2379,9 @@
     "id": 199,
     "choices": [
       "терезені жабады",
-      "QWidget",
-      "QMainWindow",
-      "QHBoxLayout"
+      "Терезені жасырады, бірақ жабу оқиғасын шақырмайды",
+      "Қосымшаның барлық терезесін жабады",
+      "Виджетті жадтан бірден жояды"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2402,10 +2402,10 @@
   {
     "id": 201,
     "choices": [
-      "3 3",
-      "3 4",
       "2 4",
-      "4 4"
+      "3 4",
+      "4 4",
+      "3 5"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -2415,9 +2415,9 @@
     "id": 202,
     "choices": [
       "4",
-      "7",
       "5",
-      "6"
+      "6",
+      "2"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2427,9 +2427,9 @@
     "id": 203,
     "choices": [
       "Hello",
-      "list",
-      "O(n²)",
-      "from random import randint"
+      "olleH",
+      "hillo",
+      "hellox"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2438,10 +2438,10 @@
   {
     "id": 204,
     "choices": [
-      "return",
-      "O(n²)",
+      "None",
+      "0",
       "B",
-      "list"
+      "TypeError"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -2451,9 +2451,9 @@
     "id": 205,
     "choices": [
       "[2, 6]",
-      "sort()",
-      "O(n)",
-      "None"
+      "[]",
+      "[1, 2]",
+      "[2, 4, 6]"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2463,9 +2463,9 @@
     "id": 206,
     "choices": [
       "Байланыстырғыш",
-      "Сызықтық алгоритм",
-      "Тіктөртбұрыш",
-      "O(n log n)"
+      "Дискреттілік",
+      "Анықтылық",
+      "Жалпылық"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2474,9 +2474,9 @@
   {
     "id": 207,
     "choices": [
-      "O(n)",
       "Дискреттілік",
-      "O(log n)",
+      "Анықтылық",
+      "Жалпылық",
       "Түсініктілік"
     ],
     "correctIndex": 3,
@@ -2486,10 +2486,10 @@
   {
     "id": 208,
     "choices": [
-      "Көпіршікпен сұрыптау",
+      "Дискреттілік",
       "Алдын ала шартты цикл",
-      "Таңдау арқылы сұрыптау",
-      "O(n)"
+      "Анықтылық",
+      "Жалпылық"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -2498,10 +2498,10 @@
   {
     "id": 209,
     "choices": [
-      "O(log n)",
-      "a=8, b=5",
       "Дискреттілік",
-      "Массив сұрыпталмаған болуы керек"
+      "a=8, b=5",
+      "Анықтылық",
+      "Жалпылық"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -2548,8 +2548,8 @@
     "choices": [
       "24",
       "22",
-      "27",
-      "26"
+      "26",
+      "23"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2558,22 +2558,22 @@
   {
     "id": 214,
     "choices": [
-      "int",
+      "random.choice()",
       "choice()",
-      "json.load()",
-      "random.randint()"
+      "random.shuffle()",
+      "random.sample()"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 215,
     "choices": [
-      "try/except",
+      "Файлды жабады",
       "Файл көрсеткішін файлдың басына қайтарады",
-      "tuple",
-      "remove()"
+      "Файлдың соңына өтеді",
+      "Файлды қайта ашады"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -2582,10 +2582,10 @@
   {
     "id": 216,
     "choices": [
-      "enumerate()",
+      "{}",
       "{'name': 'Рекс'}",
-      "random.randint()",
-      "O(1)"
+      "{1, 2}",
+      "{2, 4}"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -2594,10 +2594,10 @@
   {
     "id": 217,
     "choices": [
-      "filter()",
-      "O(log n)",
+      "Инкапсуляция",
+      "Полиморфизм",
       "Мұрагерлік",
-      "json.dumps()"
+      "Абстракция"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -2606,10 +2606,10 @@
   {
     "id": 218,
     "choices": [
-      "54",
       "49",
+      "53",
       "51",
-      "53"
+      "50"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -2618,10 +2618,10 @@
   {
     "id": 219,
     "choices": [
-      "len()",
+      "newline=\"\\n\"",
       "newline=''",
-      "import random",
-      "range()"
+      "encoding=\"utf-8\"",
+      "errors=\"ignore\""
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -2630,12 +2630,12 @@
   {
     "id": 220,
     "choices": [
-      "WHERE",
       "HAVING COUNT(*) > 20",
-      "BETWEEN",
-      "?"
+      "WHERE COUNT(*) > 20",
+      "GROUP BY COUNT(*) > 20",
+      "ORDER BY COUNT(*) > 20"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
@@ -2654,10 +2654,10 @@
   {
     "id": 222,
     "choices": [
-      "with open()",
-      "O(1)",
+      "name LIKE '%Ас'",
+      "name = 'Ас%'",
       "LIKE 'Ас%'",
-      "map()"
+      "name IN ('Ас%')"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -2666,12 +2666,12 @@
   {
     "id": 223,
     "choices": [
-      "FULL JOIN",
       "Біртұтас логикалық операциялар жиынтығы",
-      "UPDATE",
-      "INSERT"
+      "Бір SQL сұранысының атауы",
+      "Кестелер арасындағы сыртқы кілт",
+      "Деректер қорындағы индекс түрі"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
@@ -2679,9 +2679,9 @@
     "id": 224,
     "choices": [
       "SQLite",
-      "COUNT(*)",
-      "WHERE",
-      "FULL JOIN"
+      "PostgreSQL",
+      "MySQL Server",
+      "Oracle Database"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2690,22 +2690,22 @@
   {
     "id": 225,
     "choices": [
-      "LIMIT",
       "Сәтті аяқталса commit жасайды, қате болса rollback жасайды",
-      "COUNT(*)",
-      "RIGHT JOIN"
+      "Әр сұраныстан кейін байланысты жабады",
+      "Тек SELECT сұраныстарын орындауға мүмкіндік береді",
+      "Транзакцияны автоматты түрде бастамай, барлық өзгерісті болдырмайды"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 226,
     "choices": [
-      "MAX()",
-      "CROSS JOIN",
+      "conn.rollback()",
+      "conn.close()",
       "description",
-      "IS NULL"
+      "conn.execute()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -2714,12 +2714,12 @@
   {
     "id": 227,
     "choices": [
-      "COMMIT",
       "Бірден көпке",
-      "FOREIGN KEY",
-      "UPDATE"
+      "Бірден бірге",
+      "Көптен бірге",
+      "Көптен көпке"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
@@ -2727,9 +2727,9 @@
     "id": 228,
     "choices": [
       "hide()",
-      "clicked",
-      "QVBoxLayout",
-      "quit()"
+      "close()",
+      "setEnabled(False)",
+      "deleteLater()"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2738,9 +2738,9 @@
   {
     "id": 229,
     "choices": [
-      "close()",
-      "QHBoxLayout",
-      "QWidget",
+      "QPushButton(\"Сақтау\")",
+      "QLabel(\"Сақтау\", win)",
+      "QAction(\"Сақтау\", win)",
       "QPushButton(\"Сақтау\", win)"
     ],
     "correctIndex": 3,
@@ -2750,10 +2750,10 @@
   {
     "id": 230,
     "choices": [
-      "move()",
-      "QMainWindow",
+      "setText()",
+      "clear()",
       "setAlignment(Qt.AlignCenter)",
-      "QHBoxLayout"
+      "toPlainText()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -2762,10 +2762,10 @@
   {
     "id": 231,
     "choices": [
-      "QApplication",
+      "move(x, y)",
       "resize(400, 300)",
-      "QComboBox",
-      "QGridLayout"
+      "resize(w, h)",
+      "setMinimumSize(w, h)"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -2774,10 +2774,10 @@
   {
     "id": 232,
     "choices": [
-      "QMessageBox.warning()",
+      "move(x, y)",
       "frameGeometry().topLeft()",
-      "QApplication",
-      "QPushButton"
+      "resize(w, h)",
+      "setMinimumSize(w, h)"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -2786,10 +2786,10 @@
   {
     "id": 233,
     "choices": [
-      "QMainWindow",
-      "update()",
+      "setText()",
+      "setIcon()",
       "setIcon(QIcon(...))",
-      "repaint()"
+      "setEnabled()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -2798,9 +2798,9 @@
   {
     "id": 234,
     "choices": [
-      "Параллелограмм",
-      "O(log n)",
-      "O(n)",
+      "QWidget",
+      "QMainWindow",
+      "QDialog",
       "QApplication"
     ],
     "correctIndex": 3,
@@ -2810,12 +2810,12 @@
   {
     "id": 235,
     "choices": [
-      "quit()",
       "repaint()",
-      "QMainWindow",
-      "QVBoxLayout"
+      "update()",
+      "paintEvent()",
+      "refresh()"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
@@ -2823,9 +2823,9 @@
     "id": 236,
     "choices": [
       "mouseDoubleClickEvent()",
-      "QMainWindow",
-      "QTextEdit",
-      "QWidget"
+      "mousePressEvent()",
+      "mouseReleaseEvent()",
+      "mouseMoveEvent()"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2835,9 +2835,9 @@
     "id": 237,
     "choices": [
       "QCalendarWidget",
-      "QHBoxLayout",
-      "QMessageBox.warning()",
-      "update()"
+      "QDateEdit",
+      "QDateTimeEdit",
+      "QTimeEdit"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2847,9 +2847,9 @@
     "id": 238,
     "choices": [
       "deleteLater()",
-      "QDialog",
-      "currentText()",
-      "update()"
+      "close()",
+      "hide()",
+      "setParent(None)"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2858,9 +2858,9 @@
   {
     "id": 239,
     "choices": [
-      "move()",
-      "QComboBox",
-      "QDialog",
+      "setText()",
+      "setIcon()",
+      "setEnabled()",
       "setToolTip(\"...\")"
     ],
     "correctIndex": 3,
@@ -2882,9 +2882,9 @@
   {
     "id": 241,
     "choices": [
-      "range()",
-      "extend()",
-      "map()",
+      "None",
+      "0",
+      "TypeError",
       "True False"
     ],
     "correctIndex": 3,
@@ -2906,10 +2906,10 @@
   {
     "id": 243,
     "choices": [
-      "set",
-      "pickle.dump()",
+      "enoN",
+      "False",
       "None",
-      "ValueError"
+      "0"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -2919,9 +2919,9 @@
     "id": 244,
     "choices": [
       "2 -4",
-      "O(n)",
-      "pop()",
-      "map()"
+      "None",
+      "0",
+      "TypeError"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -2954,22 +2954,22 @@
   {
     "id": 247,
     "choices": [
-      "Нәтижелілік",
-      "Ромб",
-      "O(1)",
-      "Таңдау арқылы сұрыптау"
+      "Шектеулілік",
+      "Дискреттілік",
+      "Анықтылық",
+      "Жалпылық"
     ],
-    "correctIndex": null,
-    "scoringStatus": "needs_review",
+    "correctIndex": 0,
+    "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 248,
     "choices": [
       "Постшартты цикл",
-      "O(n log n)",
-      "Тармақталған алгоритм",
-      "Сызықтық алгоритм"
+      "Алдын ала шартты цикл",
+      "Параметрлі цикл",
+      "Тармақталған алгоритм"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -3002,9 +3002,9 @@
   {
     "id": 251,
     "choices": [
-      "O(1)",
-      "Көпіршікпен сұрыптау",
-      "O(n)",
+      "Дискреттілік",
+      "Анықтылық",
+      "Жалпылық",
       "Евклид алгоритмі"
     ],
     "correctIndex": 3,
@@ -3014,9 +3014,9 @@
   {
     "id": 252,
     "choices": [
-      "random.randint()",
-      "yield",
-      "enumerate()",
+      "(1, 2)",
+      "(2, 1)",
+      "()",
       "(2, 3)"
     ],
     "correctIndex": 3,
@@ -3050,10 +3050,10 @@
   {
     "id": 255,
     "choices": [
-      "None",
+      "\"w\"",
       "x",
-      "bool",
-      "json.dump()"
+      "\"a\"",
+      "\"r\""
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -3074,10 +3074,10 @@
   {
     "id": 257,
     "choices": [
-      "int",
-      "pop()",
+      "__init__()",
+      "__str__()",
       "__del__()",
-      "pass"
+      "__repr__()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -3099,9 +3099,9 @@
     "id": 259,
     "choices": [
       "csv.reader(f, delimiter=';')",
-      "append()",
-      "read()",
-      "json.dumps()"
+      "csv.reader(f, delimiter=',')",
+      "csv.DictReader(f, delimiter=';')",
+      "csv.writer(f, delimiter=';')"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -3110,12 +3110,12 @@
   {
     "id": 260,
     "choices": [
-      "UNIQUE",
       "SELECT manager_id, SUM(amount) FROM sales GROUP BY manager_id;",
-      "LEFT JOIN",
-      "CROSS JOIN"
+      "SELECT manager_id, COUNT(amount) FROM sales GROUP BY manager_id;",
+      "SELECT manager_id, SUM(amount) FROM sales ORDER BY manager_id;",
+      "SELECT manager_id, AVG(amount) FROM sales GROUP BY amount;"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
@@ -3134,21 +3134,21 @@
   {
     "id": 262,
     "choices": [
-      "MIN()",
       "DELETE жолдарды жояды, DROP TABLE кестені жояды",
-      "?",
-      "DROP TABLE"
+      "DELETE кестені жояды, DROP TABLE жолдарды жояды",
+      "DELETE тек құрылымды өзгертеді, DROP TABLE мәндерді өзгертеді",
+      "Екі команда да тек бір жолды жаңартады"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 263,
     "choices": [
-      "import random",
-      "O(log n)",
-      "remove()",
+      "age BETWEEN 18 AND 22",
+      "age = 18 OR age = 20",
+      "age IN (18, 20, 22, 24)",
       "age IN (18, 20, 22)"
     ],
     "correctIndex": 3,
@@ -3158,34 +3158,34 @@
   {
     "id": 264,
     "choices": [
-      "OFFSET",
-      "SUM()",
       "executemany()",
-      "INNER JOIN"
+      "execute()",
+      "fetchmany()",
+      "executescript()"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 265,
     "choices": [
-      "AVG()",
-      "MAX()",
       "sqlite3.connect('shop.db')",
-      "FOREIGN KEY"
+      "sqlite3.cursor('shop.db')",
+      "sqlite3.open('shop.db')",
+      "sqlite3.execute('shop.db')"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 266,
     "choices": [
-      "json.dumps()",
-      "from random import randint",
+      "Кестедегі барлық жолдарды шектеу үшін",
+      "Бағанға әдепкі мән орнату үшін",
       "Сұраныстарды жылдамдату",
-      "O(n²)"
+      "Сыртқы кілтті автоматты жасау үшін"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -3194,12 +3194,12 @@
   {
     "id": 267,
     "choices": [
-      "RIGHT JOIN",
-      "SUM()",
       "DECIMAL",
-      "LEFT JOIN"
+      "FLOAT",
+      "TEXT",
+      "BOOLEAN"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
@@ -3218,12 +3218,12 @@
   {
     "id": 269,
     "choices": [
-      "update()",
-      "QHBoxLayout",
-      "setGeometry()",
-      "statusBar().showMessage('Дайын', 3000)"
+      "statusBar().showMessage('Дайын', 3000)",
+      "statusBar().setText('Дайын', 3000)",
+      "statusBar().show('Дайын', 3000)",
+      "statusBar().setMessage('Дайын', 3000)"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
@@ -3231,9 +3231,9 @@
     "id": 270,
     "choices": [
       "QTimer",
-      "QMainWindow",
-      "deleteLater()",
-      "QTextEdit"
+      "QThread",
+      "QEventLoop",
+      "QElapsedTimer"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -3243,9 +3243,9 @@
     "id": 271,
     "choices": [
       "timer.start(1000)",
-      "pass",
-      "zip()",
-      "with open()"
+      "timer.singleShot(1000, callback)",
+      "timer.setInterval(1000)",
+      "timer.timeout.connect(callback)"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -3254,22 +3254,22 @@
   {
     "id": 272,
     "choices": [
-      "exec_()",
       "mouseMoveEvent()",
-      "textChanged",
-      "QTableWidget"
+      "mousePressEvent()",
+      "mouseReleaseEvent()",
+      "mouseDoubleClickEvent()"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 273,
     "choices": [
-      "QPushButton",
+      "layout.removeWidget(widget) циклін пайдалану",
       "takeAt(0) циклін пайдалану",
-      "QCheckBox",
-      "QMessageBox.warning()"
+      "layout.setParent(None) шақыру",
+      "layout.clear() шақыру"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -3278,10 +3278,10 @@
   {
     "id": 274,
     "choices": [
-      "update()",
-      "QHBoxLayout",
+      "started",
+      "finished",
       "timeout()",
-      "QDialog"
+      "destroyed"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -3290,12 +3290,12 @@
   {
     "id": 275,
     "choices": [
-      "QMainWindow",
-      "update()",
       "setStyleSheet('background-color: yellow;')",
-      "QPushButton"
+      "setPalette(QPalette().setColor(QPalette.Window, Qt.yellow))",
+      "setBackgroundRole(QPalette.Highlight)",
+      "setStyleSheet('color: yellow;')"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
@@ -3303,9 +3303,9 @@
     "id": 276,
     "choices": [
       "QRadioButton",
-      "textChanged",
       "QCheckBox",
-      "QHBoxLayout"
+      "QPushButton",
+      "QComboBox"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -3314,10 +3314,10 @@
   {
     "id": 277,
     "choices": [
-      "QCheckBox",
-      "QMainWindow",
+      "setText()",
+      "clear()",
       "currentText()",
-      "QListWidget"
+      "toPlainText()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -3326,10 +3326,10 @@
   {
     "id": 278,
     "choices": [
-      "QRadioButton",
-      "QMessageBox.information()",
+      "move(x, y)",
+      "resize(w, h)",
       "frameGeometry().moveCenter(screen.availableGeometry().center())",
-      "QMainWindow"
+      "setMinimumSize(w, h)"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -3339,9 +3339,9 @@
     "id": 279,
     "choices": [
       "setWindowModality(Qt.ApplicationModal)",
-      "QDialog",
-      "QMessageBox.information()",
-      "currentText()"
+      "move(x, y)",
+      "resize(w, h)",
+      "setMinimumSize(w, h)"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -3352,8 +3352,8 @@
     "choices": [
       "13",
       "12",
-      "15",
-      "10"
+      "10",
+      "11"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -3363,9 +3363,9 @@
     "id": 281,
     "choices": [
       "False False True",
-      "json.dumps()",
-      "read()",
-      "zip()"
+      "None",
+      "0",
+      "TypeError"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -3376,7 +3376,7 @@
     "choices": [
       "1",
       "0",
-      "True",
+      "None",
       "False"
     ],
     "correctIndex": 3,
@@ -3387,8 +3387,8 @@
     "id": 283,
     "choices": [
       "3 11",
-      "4 11",
       "2 10",
+      "4 10",
       "3 10"
     ],
     "correctIndex": 3,
@@ -3410,10 +3410,10 @@
   {
     "id": 285,
     "choices": [
-      "1027",
-      "1024",
       "1023",
-      "1025"
+      "1024",
+      "1025",
+      "1022"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -3424,8 +3424,8 @@
     "choices": [
       "3",
       "2",
-      "0",
-      "4"
+      "4",
+      "1"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -3434,10 +3434,10 @@
   {
     "id": 287,
     "choices": [
-      "Нәтижелілік",
-      "O(1)",
+      "Блок-схема",
+      "Бағдарламаның машиналық коды",
       "Псевдокод",
-      "Түсініктілік"
+      "Трассировка кестесі"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -3447,9 +3447,9 @@
     "id": 288,
     "choices": [
       "Цикл",
-      "O(n²)",
-      "Циклдік алгоритм",
-      "Көпіршікпен сұрыптау"
+      "Дискреттілік",
+      "Анықтылық",
+      "Жалпылық"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -3482,10 +3482,10 @@
   {
     "id": 291,
     "choices": [
-      "O(log n)",
+      "Дискреттілік",
       "Жылдам сұрыптау",
-      "Массив сұрыпталмаған болуы керек",
-      "Түсініктілік"
+      "Анықтылық",
+      "Жалпылық"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -3494,10 +3494,10 @@
   {
     "id": 292,
     "choices": [
-      "5",
-      "2",
       "3",
-      "0"
+      "2",
+      "0",
+      "1"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -3506,10 +3506,10 @@
   {
     "id": 293,
     "choices": [
-      "tuple",
-      "pass",
+      "abc",
+      "bac",
       "cba",
-      "len()"
+      "ab"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -3518,10 +3518,10 @@
   {
     "id": 294,
     "choices": [
-      "from random import randint",
+      "name",
       "closed",
-      "import random",
-      "O(1)"
+      "mode",
+      "readable()"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -3543,9 +3543,9 @@
     "id": 296,
     "choices": [
       "2",
-      "5",
       "0",
-      "1"
+      "1",
+      "3"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -3554,9 +3554,9 @@
   {
     "id": 297,
     "choices": [
-      "O(1)",
-      "pop()",
-      "O(n²)",
+      "Инкапсуляция",
+      "Мұрагерлік",
+      "Абстракция",
       "Полиморфизм"
     ],
     "correctIndex": 3,
@@ -3566,9 +3566,9 @@
   {
     "id": 298,
     "choices": [
-      "set",
-      "try/except",
-      "with open()",
+      "json.load() файлдан JSON оқиды",
+      "json.dumps() Python объектісін JSON-жолға айналдырады",
+      "json.dump() объектіні файлға жазады",
       "JSON жолын Python объектісіне түрлендіреді"
     ],
     "correctIndex": 3,
@@ -3578,9 +3578,9 @@
   {
     "id": 299,
     "choices": [
-      "read()",
-      "O(1)",
-      "range()",
+      "setyb",
+      "str",
+      "bytearray",
       "bytes"
     ],
     "correctIndex": 3,
@@ -3591,9 +3591,9 @@
     "id": 300,
     "choices": [
       "salary > (SELECT AVG(salary) FROM employees)",
-      "pickle.dump()",
-      "ValueError",
-      "pop()"
+      "salary >= (SELECT AVG(salary) FROM employees)",
+      "salary = (SELECT AVG(salary) FROM employees)",
+      "salary < (SELECT AVG(salary) FROM employees)"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -3614,22 +3614,22 @@
   {
     "id": 302,
     "choices": [
-      "UNIQUE",
-      "?",
       "Клиент жолы сақталады, тапсырыс бағандары NULL болады",
-      "MAX()"
+      "Тек тапсырысы бар клиенттер қайтарылады",
+      "Тапсырыс жолы сақталады, клиент бағандары NULL болады",
+      "Сәйкес емес екі жақтағы жолдар да міндетті түрде қайтарылады"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 303,
     "choices": [
-      "pickle.dump()",
+      "LIMIT 20 OFFSET 10",
       "LIMIT 10 OFFSET 10",
-      "float",
-      "enumerate()"
+      "LIMIT 10 OFFSET 20",
+      "OFFSET 10 LIMIT 20"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -3638,48 +3638,48 @@
   {
     "id": 304,
     "choices": [
-      "FULL JOIN",
-      "WHERE",
-      "%s",
-      "Берілген мәндер жиынына сәйкестігін тексереді"
+      "Берілген мәндер жиынына сәйкестігін тексереді",
+      "Мәннің көрсетілген аралықта екенін тексереді",
+      "Мәтіннің үлгіге сәйкестігін тексереді",
+      "Ішкі сұраныстың бос еместігін тексереді"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 305,
     "choices": [
-      "DISTINCT",
-      "psycopg2.connect",
-      "RIGHT JOIN",
-      "IN"
+      "psycopg2.connect()",
+      "sqlite3.connect()",
+      "psycopg2.cursor()",
+      "psycopg2.execute()"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 306,
     "choices": [
-      "GROUP BY",
-      "SQL-инъекция",
-      "LEFT JOIN",
-      "UPDATE"
+      "Пайдаланушы енгізген деректер арқылы сұранысқа зиянды SQL-код енгізу әрекеті",
+      "Деректер қорын резервтік көшіру тәсілі",
+      "Кестелерді біріктіру алгоритмі",
+      "Параметрленген сұраныстарды қауіпсіз қолдану әдісі"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 307,
     "choices": [
-      "LEFT JOIN",
-      "FOREIGN KEY",
       "Барлық операция орындалады немесе ешқайсысы орындалмайды",
-      "DROP TABLE"
+      "Транзакциядағы барлық сұраныс бір уақытта орындалады",
+      "Әр сұраныс жеке-жеке автоматты бекітіледі",
+      "Қате болса тек соңғы сұраныс кері қайтарылады"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
@@ -3687,9 +3687,9 @@
     "id": 308,
     "choices": [
       "QGridLayout",
-      "currentText()",
+      "QVBoxLayout",
       "QFormLayout",
-      "QVBoxLayout"
+      "QHBoxLayout"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -3698,10 +3698,10 @@
   {
     "id": 309,
     "choices": [
-      "write()",
-      "pickle.dump()",
+      "setEchoMode(QLineEdit.Normal)",
+      "setEchoMode(QLineEdit.NoEcho)",
       "setEchoMode(QLineEdit.Password)",
-      "append()"
+      "setInputMask(\"*\")"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -3710,10 +3710,10 @@
   {
     "id": 310,
     "choices": [
-      "update()",
-      "QTextEdit",
+      "move(x, y)",
+      "resize(w, h)",
       "hide()",
-      "move()"
+      "setMinimumSize(w, h)"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -3723,9 +3723,9 @@
     "id": 311,
     "choices": [
       "setStyleSheet()",
-      "QComboBox",
-      "QPushButton",
-      "QApplication"
+      "setText()",
+      "setIcon()",
+      "setEnabled()"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -3734,9 +3734,9 @@
   {
     "id": 312,
     "choices": [
-      "QVBoxLayout",
-      "QPushButton",
-      "QGridLayout",
+      "move(x, y)",
+      "resize(w, h)",
+      "setMinimumSize(w, h)",
       "size()"
     ],
     "correctIndex": 3,
@@ -3746,10 +3746,10 @@
   {
     "id": 313,
     "choices": [
-      "QRadioButton",
-      "quit()",
+      "move(x, y)",
+      "resize(w, h)",
       "closeEvent(self, event)",
-      "QLineEdit"
+      "setMinimumSize(w, h)"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -3759,9 +3759,9 @@
     "id": 314,
     "choices": [
       "currentIndexChanged",
-      "QApplication",
-      "QHBoxLayout",
-      "text()"
+      "currentTextChanged",
+      "activated",
+      "highlighted"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -3770,9 +3770,9 @@
   {
     "id": 315,
     "choices": [
-      "move()",
-      "exec_()",
-      "update()",
+      "setText()",
+      "clear()",
+      "toPlainText()",
       "addItem(\"Мәтін\")"
     ],
     "correctIndex": 3,
@@ -3782,12 +3782,12 @@
   {
     "id": 316,
     "choices": [
-      "QLineEdit",
-      "setText()",
       "clear()",
-      "quit()"
+      "takeItem()",
+      "removeItem()",
+      "deleteLater()"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
@@ -3795,9 +3795,9 @@
     "id": 317,
     "choices": [
       "currentItem().text()",
-      "QCheckBox",
-      "QPushButton",
-      "QTableWidget"
+      "setText()",
+      "clear()",
+      "toPlainText()"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -3806,10 +3806,10 @@
   {
     "id": 318,
     "choices": [
-      "QCheckBox",
-      "QRadioButton",
+      "setText()",
+      "setIcon()",
       "setCheckable(True)",
-      "QPushButton"
+      "setEnabled()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -3818,10 +3818,10 @@
   {
     "id": 319,
     "choices": [
-      "QComboBox",
-      "quit()",
+      "setText()",
+      "setIcon()",
       "QApplication.quit()",
-      "QRadioButton"
+      "setEnabled()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -3855,9 +3855,9 @@
     "id": 322,
     "choices": [
       "4",
-      "5",
+      "3",
       "2",
-      "3"
+      "0"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -3866,9 +3866,9 @@
   {
     "id": 323,
     "choices": [
-      "pass",
-      "float",
-      "json.dumps()",
+      "dcbacba",
+      "abcabce",
+      "abcdabcd",
       "abcabcd"
     ],
     "correctIndex": 3,
@@ -3878,10 +3878,10 @@
   {
     "id": 324,
     "choices": [
-      "IndexError",
+      "None",
       "10 [20, 30]",
-      "json.dump()",
-      "bool"
+      "0",
+      "TypeError"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -3903,9 +3903,9 @@
     "id": 326,
     "choices": [
       "Ағын сызықтары",
-      "Сызықтық алгоритм",
-      "O(1)",
-      "Параллелограмм"
+      "Дискреттілік",
+      "Анықтылық",
+      "Жалпылық"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -3914,12 +3914,12 @@
   {
     "id": 327,
     "choices": [
-      "INNER JOIN",
-      "IN",
-      "DROP TABLE",
-      "Трассировка кестесі"
+      "Трассировка кестесі",
+      "Блок-схема",
+      "Псевдокод",
+      "Деректер сөздігі"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
@@ -3928,8 +3928,8 @@
     "choices": [
       "Дискреттілік",
       "Циклдік алгоритм",
-      "Тармақталу",
-      "Тармақталған алгоритм"
+      "Тармақталу алгоритмі",
+      "Сызықтық алгоритм"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -3962,10 +3962,10 @@
   {
     "id": 331,
     "choices": [
-      "list",
+      "[]",
       "[5, 8, 10]",
-      "pass",
-      "map()"
+      "[1, 2]",
+      "[2, 4, 6]"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -3974,9 +3974,9 @@
   {
     "id": 332,
     "choices": [
-      "import random",
-      "filter()",
-      "break",
+      "os.mkdir()",
+      "os.remove()",
+      "os.getcwd()",
       "os.listdir()"
     ],
     "correctIndex": 3,
@@ -3986,8 +3986,8 @@
   {
     "id": 333,
     "choices": [
-      "json.loads()",
-      "O(log n)",
+      "None",
+      "0",
       "''",
       "TypeError"
     ],
@@ -3998,9 +3998,9 @@
   {
     "id": 334,
     "choices": [
-      "bool",
-      "pass",
-      "yield",
+      "__repr__()",
+      "__format__()",
+      "__bytes__()",
       "__str__()"
     ],
     "correctIndex": 3,
@@ -4011,9 +4011,9 @@
     "id": 335,
     "choices": [
       "1 5",
-      "1 4",
       "0 5",
-      "2 6"
+      "2 5",
+      "1 6"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -4023,9 +4023,9 @@
     "id": 336,
     "choices": [
       "json.dump(data, f, indent=4)",
-      "json.load()",
-      "with open()",
-      "IndexError"
+      "json.dumps(data, indent=4)",
+      "json.load(data, f)",
+      "json.loads(data, indent=4)"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -4046,22 +4046,22 @@
   {
     "id": 338,
     "choices": [
-      "TRUNCATE TABLE",
-      "HAVING",
       "Ең жоғары mark мәні бар студенттердің аттарын",
-      "GROUP BY"
+      "Орташа mark мәнінен жоғары студенттердің аттарын",
+      "Ең төмен mark мәні бар студенттердің аттарын",
+      "mark мәні қайталанбайтын студенттердің аттарын"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 339,
     "choices": [
-      "pickle.load()",
+      "%",
       "Кез келген бір таңба",
-      "None",
-      "enumerate()"
+      "[abc]",
+      "%_"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -4070,36 +4070,36 @@
   {
     "id": 340,
     "choices": [
-      "FOREIGN KEY",
-      "HAVING",
-      "TRUNCATE TABLE",
-      "Екі кестедегі сәйкес және сәйкес емес жолдардың бәрін қайтарады"
+      "Екі кестедегі сәйкес және сәйкес емес жолдардың бәрін қайтарады",
+      "Тек екі кестеде де сәйкес келетін жолдарды қайтарады",
+      "Сол жақ кестедегі барлық жолдарды және оң жақтағы сәйкестерді қайтарады",
+      "Оң жақ кестедегі барлық жолдарды және сол жақтағы сәйкестерді қайтарады"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 341,
     "choices": [
-      "MIN()",
-      "UNIQUE",
-      "HAVING",
-      "UNKNOWN"
+      "UNKNOWN",
+      "TRUE",
+      "FALSE",
+      "ERROR"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 342,
     "choices": [
-      "UNIQUE",
-      "LIKE",
       "Нәтижені ең көбі 3 жолмен шектейді",
-      "AVG()"
+      "Алғашқы 3 жолды өткізіп жібереді",
+      "Нәтижені дәл 3 жолға толықтырады",
+      "Сұранысты 3 рет қайталайды"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
@@ -4119,9 +4119,9 @@
     "id": 344,
     "choices": [
       "QProgressBar",
-      "QPlainTextEdit",
-      "text()",
-      "move()"
+      "QSlider",
+      "QSpinBox",
+      "QDial"
     ],
     "correctIndex": 0,
     "scoringStatus": "verified",
@@ -4130,10 +4130,10 @@
   {
     "id": 345,
     "choices": [
-      "QTextEdit",
-      "QTableWidget",
+      "setText()",
+      "setIcon()",
       "grid.addWidget(btn, 1, 0)",
-      "QDialog"
+      "setEnabled()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -4142,22 +4142,22 @@
   {
     "id": 346,
     "choices": [
-      "str",
       "x, y, ені, биіктігі",
-      "readline()",
-      "return"
+      "x, y, биіктігі, ені",
+      "ені, биіктігі, x, y",
+      "сол жақ, жоғарғы жақ, оң жақ, төменгі жақ"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 347,
     "choices": [
-      "QRadioButton",
-      "QTextEdit",
+      "move(x, y)",
+      "resize(w, h)",
       "showFullScreen()",
-      "currentText()"
+      "setMinimumSize(w, h)"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -4166,22 +4166,22 @@
   {
     "id": 348,
     "choices": [
-      "textChanged",
-      "exec_()",
-      "QVBoxLayout",
-      "setFont(QFont('Arial', 14))"
+      "setFont(QFont('Arial', 14))",
+      "setStyleSheet('font: 14 Arial;')",
+      "setTextFont('Arial', 14)",
+      "setFont('Arial', 14)"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 349,
     "choices": [
-      "QTableWidget",
-      "text()",
       "setText()",
-      "QMessageBox.information()"
+      "text()",
+      "clear()",
+      "toPlainText()"
     ],
     "correctIndex": 1,
     "scoringStatus": "verified",
@@ -4190,21 +4190,21 @@
   {
     "id": 350,
     "choices": [
-      "repaint()",
       "1 B",
-      "QGridLayout",
-      "QFormLayout"
+      "0 A",
+      "2 C",
+      "1 C"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 351,
     "choices": [
-      "exec_()",
-      "QRadioButton",
-      "QListWidget",
+      "move(x, y)",
+      "resize(w, h)",
+      "setMinimumSize(w, h)",
       "close() терезені жабу оқиғасын іске қосады, hide() тек жасырады"
     ],
     "correctIndex": 3,
@@ -4226,9 +4226,9 @@
   {
     "id": 353,
     "choices": [
-      "QVBoxLayout",
-      "clicked",
-      "QMainWindow",
+      "move(x, y)",
+      "resize(w, h)",
+      "setMinimumSize(w, h)",
       "move(100, 100)"
     ],
     "correctIndex": 3,
@@ -4238,22 +4238,22 @@
   {
     "id": 354,
     "choices": [
-      "move()",
       "raise_()",
-      "QLabel",
-      "QDialog"
+      "lower()",
+      "activateWindow()",
+      "setFocus()"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },
   {
     "id": 355,
     "choices": [
-      "QTableWidget",
-      "text()",
+      "QMessageBox.information()",
+      "QMessageBox.warning()",
       "QMessageBox.question()",
-      "QLabel"
+      "QMessageBox.critical()"
     ],
     "correctIndex": 2,
     "scoringStatus": "verified",
@@ -4262,9 +4262,9 @@
   {
     "id": 356,
     "choices": [
-      "QApplication",
-      "text()",
-      "resize()",
+      "addWidget()",
+      "setLayout()",
+      "takeAt()",
       "layout()"
     ],
     "correctIndex": 3,

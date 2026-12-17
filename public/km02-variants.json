@@ -41,7 +41,7 @@
           },
           {
             "letter": "B",
-            "text": "frozenset"
+            "text": "set"
           },
           {
             "letter": "C",
@@ -54,7 +54,7 @@
         ],
         "correct": "D",
         "status": "verified",
-        "explanation": ""
+        "explanation": "tuple өзгермейтін (immutable) тип. list, set және bytearray өзгертіледі."
       },
       {
         "number": 3,
@@ -72,11 +72,11 @@
           },
           {
             "letter": "C",
-            "text": "YTH"
+            "text": "thx"
           },
           {
             "letter": "D",
-            "text": "ythx"
+            "text": "Pyth"
           }
         ],
         "correct": "A",
@@ -486,7 +486,7 @@
         ],
         "correct": "B",
         "status": "verified",
-        "explanation": "filter() f функциясы True қайтаратын items элементтерін ғана қалдырады."
+        "explanation": "filter() берілген функция True қайтаратын элементтерді ғана қалдырады."
       },
       {
         "number": 19,
@@ -599,29 +599,29 @@
       {
         "number": 23,
         "sourceId": 23,
-        "text": "Қай сұраныс әр топтағы студенттер санын қайтарады?",
+        "text": "students кестесінде топ атауы \"group\" деп аталатын бағанда сақталған. Әр топтағы студенттер санын қай сұраныс дұрыс есептейді?",
         "topic": "SQL және деректер қоры",
         "options": [
           {
             "letter": "A",
-            "text": "SELECT group, COUNT(*) FROM students GROUP BY group"
+            "text": "SELECT \"group\", COUNT(*) FROM students GROUP BY \"group\";"
           },
           {
             "letter": "B",
-            "text": "SELECT group, COUNT(*) FROM students WHERE group"
+            "text": "SELECT \"group\", COUNT(*) FROM students WHERE \"group\";"
           },
           {
             "letter": "C",
-            "text": "SELECT group, SUM(id) FROM students GROUP BY group"
+            "text": "SELECT \"group\", SUM(id) FROM students GROUP BY \"group\";"
           },
           {
             "letter": "D",
-            "text": "SELECT group, COUNT(*) FROM students ORDER BY group"
+            "text": "SELECT \"group\", COUNT(*) FROM students ORDER BY \"group\";"
           }
         ],
         "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "group — SQL-де арнайы сөз, сондықтан баған атауы ретінде қос тырнақшаға алынады. GROUP BY топтар бойынша COUNT(*) есептейді."
       },
       {
         "number": 24,
@@ -646,9 +646,9 @@
             "text": "DISTINCT арқылы қайталанатын жолдарды алып тастау үшін"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "HAVING GROUP BY арқылы құрылған топтарға шарт қояды; WHERE жеке жолдарды топтауға дейін сүзеді."
       },
       {
         "number": 25,
@@ -1279,7 +1279,7 @@
       {
         "number": 8,
         "sourceId": 48,
-        "text": "Алгоритмнің шектеулі қадамдар санынан кейін аяқталатынын білдіретін қасиеті қалай аталады?",
+        "text": "Алгоритмнің шектеулі қадамнан кейін міндетті түрде аяқталуын білдіретін қасиет қалай аталады?",
         "topic": "Алгоритмдер",
         "options": [
           {
@@ -1292,7 +1292,7 @@
           },
           {
             "letter": "C",
-            "text": "Нәтижелілік"
+            "text": "Шектеулілік"
           },
           {
             "letter": "D",
@@ -1301,7 +1301,7 @@
         ],
         "correct": "C",
         "status": "verified",
-        "explanation": ""
+        "explanation": "Шектеулілік (аяқталу) алгоритмнің шектеулі қадам санынан кейін тоқтауын білдіреді."
       },
       {
         "number": 9,
@@ -1657,7 +1657,7 @@
       {
         "number": 22,
         "sourceId": 62,
-        "text": "Қай сұраныс clients кестесіндегі әр қаланы тек бір рет шығарады?",
+        "text": "Қай сұраныс clients кестесіндегі әр қаланы қайталанбайтын түрде шығарады?",
         "topic": "SQL және деректер қоры",
         "options": [
           {
@@ -1666,7 +1666,7 @@
           },
           {
             "letter": "B",
-            "text": "SELECT city FROM clients GROUP BY city ORDER BY city;"
+            "text": "SELECT city FROM clients;"
           },
           {
             "letter": "C",
@@ -1677,9 +1677,9 @@
             "text": "SELECT UNIQUE city FROM clients;"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "DISTINCT қайталанатын city мәндерін алып тастайды. Қалған сұраныстар қайталанатын мәндерді сақтай алады немесе PostgreSQL-де жарамсыз синтаксис."
       },
       {
         "number": 23,
@@ -1704,9 +1704,9 @@
             "text": "SELECT"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "Логикалық өңдеу реті бойынша FROM кейін WHERE, одан кейін GROUP BY орындалады."
       },
       {
         "number": 24,
@@ -1731,9 +1731,9 @@
             "text": "sqlite3.commit()"
           }
         ],
-        "correct": "D",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "sqlite3.connect() деректер қорымен байланысты ашады."
       },
       {
         "number": 25,
@@ -1758,9 +1758,9 @@
             "text": "Деректер қорымен байланысты автоматты жабу үшін"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "Параметрлерді бөлек беру SQL-инъекция қаупін азайтады және мәндерді қауіпсіз байланыстырады."
       },
       {
         "number": 26,
@@ -1812,9 +1812,9 @@
             "text": "DEFAULT"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "NOT NULL бағанға NULL мәнін енгізуге тыйым салады."
       },
       {
         "number": 28,
@@ -1839,9 +1839,9 @@
             "text": "QFrame"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "QMainWindow мәзір жолағы мен күй жолағы сияқты басты терезе құрылымдарын ұсынады."
       },
       {
         "number": 29,
@@ -1866,9 +1866,9 @@
             "text": "PyQt5.QtNetwork"
           }
         ],
-        "correct": "D",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "QPushButton, QLabel және QLineEdit — PyQt5.QtWidgets модуліндегі виджеттер."
       },
       {
         "number": 30,
@@ -2116,7 +2116,7 @@
       {
         "number": 39,
         "sourceId": 79,
-        "text": "PyQt5 қосымшасын өңдегіш кодынан қалай дұрыс аяқтауға болады?",
+        "text": "QApplication оқиғалар циклін бағдарламалық түрде тоқтататын әдіс қайсы?",
         "topic": "PyQt5",
         "options": [
           {
@@ -2125,7 +2125,7 @@
           },
           {
             "letter": "B",
-            "text": "app.exit()"
+            "text": "app.start()"
           },
           {
             "letter": "C",
@@ -2133,12 +2133,12 @@
           },
           {
             "letter": "D",
-            "text": "sys.exit(app.exec_())"
+            "text": "app.show()"
           }
         ],
-        "correct": "D",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "app.quit() QApplication оқиғалар циклінің аяқталуын сұрайды."
       },
       {
         "number": 40,
@@ -2242,7 +2242,7 @@
           },
           {
             "letter": "C",
-            "text": "FDB"
+            "text": "fbc"
           },
           {
             "letter": "D",
@@ -2566,7 +2566,7 @@
           },
           {
             "letter": "C",
-            "text": "CD"
+            "text": "ab"
           },
           {
             "letter": "D",
@@ -2589,7 +2589,7 @@
           },
           {
             "letter": "B",
-            "text": "МУРЗИК"
+            "text": "Барсик"
           },
           {
             "letter": "C",
@@ -2597,7 +2597,7 @@
           },
           {
             "letter": "D",
-            "text": "мурзикx"
+            "text": "Мурзикx"
           }
         ],
         "correct": "C",
@@ -2697,7 +2697,7 @@
           },
           {
             "letter": "B",
-            "text": "price >= 100 AND price <= 500"
+            "text": "price >= 100 AND price < 500"
           },
           {
             "letter": "C",
@@ -2710,34 +2710,34 @@
         ],
         "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "BETWEEN екі шекараны да қамтиды. B жоғарғы шекараны қоспайды."
       },
       {
         "number": 21,
         "sourceId": 101,
-        "text": "Сұраныс не қайтарады?\nSELECT COUNT(*) FROM orders WHERE amount > 1000;",
+        "text": "SELECT COUNT(*) FROM orders WHERE amount > 1000; сұранысы нені қайтарады?",
         "topic": "SQL және деректер қоры",
         "options": [
           {
             "letter": "A",
-            "text": "DROP TABLE"
+            "text": "amount мәні 1000-нан төмен тапсырыстар тізімін"
           },
           {
             "letter": "B",
-            "text": "COMMIT"
+            "text": "orders кестесіндегі барлық тапсырыстың жалпы сомасын"
           },
           {
             "letter": "C",
-            "text": "IS NULL"
+            "text": "amount мәні 1000-нан жоғары тапсырыстардың өзін"
           },
           {
             "letter": "D",
-            "text": "COUNT(*)"
+            "text": "amount мәні 1000-нан жоғары тапсырыстар санын"
           }
         ],
         "correct": "D",
         "status": "verified",
-        "explanation": ""
+        "explanation": "COUNT(*) WHERE шартына сәйкес келетін жолдардың санын есептейді."
       },
       {
         "number": 22,
@@ -2762,7 +2762,7 @@
             "text": "WHERE column DESC"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
         "explanation": ""
       },
@@ -2789,7 +2789,7 @@
             "text": "CHECK"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
         "explanation": ""
       },
@@ -2816,7 +2816,7 @@
             "text": " sqlalchemy"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
         "explanation": ""
       },
@@ -3012,29 +3012,29 @@
       {
         "number": 32,
         "sourceId": 112,
-        "text": "Қай әдіс терезенің тақырыбын береді?",
+        "text": "PyQt5-те терезенің тақырыбын қандай әдіспен орнатуға болады?",
         "topic": "PyQt5",
         "options": [
           {
             "letter": "A",
-            "text": "windowTitle()"
+            "text": "setWindowTitle(\"Менің терезем\")"
           },
           {
             "letter": "B",
-            "text": "move(x, y)"
+            "text": "windowTitle(\"Менің терезем\")"
           },
           {
             "letter": "C",
-            "text": "resize(w, h)"
+            "text": "setTitle(\"Менің терезем\")"
           },
           {
             "letter": "D",
-            "text": "setMinimumSize(w, h)"
+            "text": "setCaption(\"Менің терезем\")"
           }
         ],
         "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "setWindowTitle() терезенің тақырыбын орнатады. windowTitle() тақырыпты тек оқиды."
       },
       {
         "number": 33,
@@ -3273,7 +3273,7 @@
           },
           {
             "letter": "C",
-            "text": "FLOAT"
+            "text": "int"
           },
           {
             "letter": "D",
@@ -3296,11 +3296,11 @@
           },
           {
             "letter": "B",
-            "text": "TYPEERROR"
+            "text": "ValueError"
           },
           {
             "letter": "C",
-            "text": "typeerrorx"
+            "text": "IndexError"
           },
           {
             "letter": "D",
@@ -3611,7 +3611,7 @@
       {
         "number": 14,
         "sourceId": 134,
-        "text": "datetime модулі арқылы ағымдағы күн мен уақытты қалай алуға болады?",
+        "text": "from datetime import datetime импорты орындалған болса, ағымдағы күн мен уақытты қалай алуға болады?",
         "topic": "Python",
         "options": [
           {
@@ -3633,7 +3633,7 @@
         ],
         "correct": "B",
         "status": "verified",
-        "explanation": ""
+        "explanation": "datetime класын тікелей импорттағандықтан, ағымдағы уақыт datetime.now() арқылы алынады."
       },
       {
         "number": 15,
@@ -3670,7 +3670,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "rorrEepyT"
+            "text": "AttributeError"
           },
           {
             "letter": "B",
@@ -3678,11 +3678,11 @@
           },
           {
             "letter": "C",
-            "text": "TYPEERROR"
+            "text": "ValueError"
           },
           {
             "letter": "D",
-            "text": "typeerrorx"
+            "text": "NameError"
           }
         ],
         "correct": "B",
@@ -3874,14 +3874,14 @@
             "text": "Сұраныс синтаксис қатесін береді"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
         "explanation": ""
       },
       {
         "number": 24,
         "sourceId": 144,
-        "text": "psycopg2-мен жұмыс істегенде сұраныстардағы параметрлер қалай белгіленеді?",
+        "text": "psycopg2-де позициялық параметрді белгілеу үшін қандай placeholder қолданылады?",
         "topic": "SQL және деректер қоры",
         "options": [
           {
@@ -3901,9 +3901,9 @@
             "text": "%(name)s"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "psycopg2-де позициялық параметр %s арқылы беріледі; %(name)s — атаулы параметр."
       },
       {
         "number": 25,
@@ -3928,7 +3928,7 @@
             "text": "Кестедегі жолдардың жалпы санын"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
         "explanation": ""
       },
@@ -4063,7 +4063,7 @@
             "text": "label.setStyleSheet(\"a.png\")"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
         "explanation": ""
       },
@@ -4259,7 +4259,7 @@
       {
         "number": 38,
         "sourceId": 158,
-        "text": "Қай әдіс QLineEdit өрісінің мазмұнын тазартады?",
+        "text": "QLineEdit мәтін енгізу өрісіндегі мәтінді тазартатын әдіс қайсы?",
         "topic": "PyQt5",
         "options": [
           {
@@ -4268,7 +4268,7 @@
           },
           {
             "letter": "B",
-            "text": "setText(\"\")"
+            "text": "setCursorPosition(0)"
           },
           {
             "letter": "C",
@@ -4276,22 +4276,22 @@
           },
           {
             "letter": "D",
-            "text": "setPlaceholderText(\"\")"
+            "text": "setPlaceholderText('')"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "clear() енгізілген мәтінді өшіреді. setCursorPosition() тек курсор орнын өзгертеді."
       },
       {
         "number": 39,
         "sourceId": 159,
-        "text": "Көрініп тұрған терезеде w.hide() шақырылса не болады?",
+        "text": "Көрініп тұрған виджетке w.hide() шақырылса, не болады?",
         "topic": "PyQt5",
         "options": [
           {
             "letter": "A",
-            "text": "Терезе жабылады"
+            "text": "Терезе жабылады және объект жойылады"
           },
           {
             "letter": "B",
@@ -4299,16 +4299,16 @@
           },
           {
             "letter": "C",
-            "text": "Виджет экраннан уақытша алынады және объект сақталады"
+            "text": "Виджеттің өлшемі өзгереді"
           },
           {
             "letter": "D",
-            "text": "Виджет жасырылады"
+            "text": "Виджет экраннан жасырылады, бірақ объект сақталады"
           }
         ],
         "correct": "D",
         "status": "verified",
-        "explanation": ""
+        "explanation": "hide() виджетті жасырады, бірақ объектіні жоймайды. Оны кейін show() арқылы қайта көрсетуге болады."
       },
       {
         "number": 40,
@@ -4534,7 +4534,7 @@
       {
         "number": 8,
         "sourceId": 168,
-        "text": "ГОСТ 19.701-90 бойынша блок-схемада параметрлі циклдің (for) тақырыбы қай блокпен белгіленеді?",
+        "text": "ГОСТ 19.701-90 бойынша цикл параметрін инициализациялау (дайындау) қай блокпен белгіленеді?",
         "topic": "Алгоритмдер",
         "options": [
           {
@@ -4543,7 +4543,7 @@
           },
           {
             "letter": "B",
-            "text": "Алтыбұрыш"
+            "text": "Алтыбұрыш (дайындау блогы)"
           },
           {
             "letter": "C",
@@ -4555,8 +4555,8 @@
           }
         ],
         "correct": "B",
-        "status": "needs_review",
-        "explanation": ""
+        "status": "verified",
+        "explanation": "Шестиугольник ГОСТ-та «Подготовка» символы: цикл параметрін бастапқы орнату сияқты дайындау әрекеттеріне қолданылады."
       },
       {
         "number": 9,
@@ -4840,7 +4840,7 @@
           },
           {
             "letter": "B",
-            "text": "LIST"
+            "text": "tuple"
           },
           {
             "letter": "C",
@@ -5013,9 +5013,9 @@
             "text": "cursor.execute(\"UPDATE t SET a=?, b=?\", (a, b))"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "execute() бір параметр жиынын береді; executemany() бірнеше жолға арналған iterable күтеді."
       },
       {
         "number": 26,
@@ -5040,9 +5040,9 @@
             "text": "Екі жолдан тұратын кортеж"
           }
         ],
-        "correct": "D",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "fetchmany(2) нәтиже жиынынан ең көбі екі жолды Python тізімі түрінде қайтарады."
       },
       {
         "number": 27,
@@ -5087,7 +5087,7 @@
           },
           {
             "letter": "C",
-            "text": "ӘЛЕМ"
+            "text": "Сәлем"
           },
           {
             "letter": "D",
@@ -5209,29 +5209,29 @@
       {
         "number": 33,
         "sourceId": 193,
-        "text": "QApplication объектісін құрмай тұрып QWidget құрылса не болады?",
+        "text": "QWidget объектісін жасамас бұрын қандай әрекет міндетті түрде орындалуы керек?",
         "topic": "PyQt5",
         "options": [
           {
             "letter": "A",
-            "text": "RuntimeError"
+            "text": "QApplication объектісін құру"
           },
           {
             "letter": "B",
-            "text": "TypeError"
+            "text": "QTimer объектісін іске қосу"
           },
           {
             "letter": "C",
-            "text": "AttributeError"
+            "text": "QMainWindow мұрагерін анықтау"
           },
           {
             "letter": "D",
-            "text": "ImportError"
+            "text": "QWidget-ті файлға сақтау"
           }
         ],
         "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "Кез келген QWidget жасалмас бұрын QApplication объектісі құрылуы керек. Әйтпесе Qt қосымшасы қате аяқталуы мүмкін."
       },
       {
         "number": 34,
@@ -5317,7 +5317,7 @@
       {
         "number": 37,
         "sourceId": 197,
-        "text": "Қай виджет деректерді жолдар мен бағандардан тұратын кесте түрінде көрсетеді?",
+        "text": "Қай PyQt5 виджеті элементтерді ұяшықтары бар кесте түрінде өзі сақтап, көрсетуге арналған (item-based)?",
         "topic": "PyQt5",
         "options": [
           {
@@ -5326,7 +5326,7 @@
           },
           {
             "letter": "B",
-            "text": "QListWidget"
+            "text": "QTableView"
           },
           {
             "letter": "C",
@@ -5334,12 +5334,12 @@
           },
           {
             "letter": "D",
-            "text": "QTableView"
+            "text": "QLabel"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "QTableWidget — item-based кестелік виджет. QTableView әдетте model-view архитектурасымен қолданылады."
       },
       {
         "number": 38,
@@ -5497,7 +5497,7 @@
           },
           {
             "letter": "C",
-            "text": "HELLO"
+            "text": "hillo"
           },
           {
             "letter": "D",
@@ -5781,7 +5781,7 @@
       {
         "number": 14,
         "sourceId": 214,
-        "text": "random модулінің қай функциясы тізімнің бір кездейсоқ элементін қайтарады?",
+        "text": "import random командасы орындалған жағдайда тізімнің бір кездейсоқ элементін қай функция қайтарады?",
         "topic": "Python",
         "options": [
           {
@@ -5801,9 +5801,9 @@
             "text": "random.sample()"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "random модулі импортталған жағдайда random.choice(sequence) тізімнен бір кездейсоқ элемент қайтарады."
       },
       {
         "number": 15,
@@ -5963,9 +5963,9 @@
             "text": "ORDER BY COUNT(*) > 20"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "Агрегаттық COUNT(*) нәтижесіне шарт қою үшін GROUP BY-дан кейін HAVING қолданылады."
       },
       {
         "number": 21,
@@ -6044,9 +6044,9 @@
             "text": "Деректер қорындағы индекс түрі"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "Транзакция — біртұтас логикалық бірлік ретінде орындалатын операциялар жиынтығы."
       },
       {
         "number": 24,
@@ -6098,9 +6098,9 @@
             "text": "Транзакцияны автоматты түрде бастамай, барлық өзгерісті болдырмайды"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "sqlite3 connection context manager сәтті аяқталса commit, exception болса rollback жасайды; connection-ды жаппайды."
       },
       {
         "number": 26,
@@ -6152,14 +6152,14 @@
             "text": "Көптен көпке"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "Бір топта бірнеше студент, әр студент бір топта: бірден көпке (1:N)."
       },
       {
         "number": 28,
         "sourceId": 228,
-        "text": "Қай әдіс виджетті жоймай жасырады?",
+        "text": "Виджетті жоймай, тек жасыру үшін қай QWidget әдісін қолдануға болады?",
         "topic": "PyQt5",
         "options": [
           {
@@ -6172,16 +6172,16 @@
           },
           {
             "letter": "C",
-            "text": "setVisible(False)"
+            "text": "setEnabled(False)"
           },
           {
             "letter": "D",
-            "text": "showMinimized()"
+            "text": "deleteLater()"
           }
         ],
         "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "hide() виджетті жасырады. setEnabled(False) оны өшірмейді, тек белсенділігін шектейді."
       },
       {
         "number": 29,
@@ -6368,9 +6368,9 @@
             "text": "refresh()"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "repaint() виджетті дереу қайта салуды сұрайды; update() қайта салуды кейінге жоспарлайды."
       },
       {
         "number": 36,
@@ -6578,7 +6578,7 @@
           },
           {
             "letter": "B",
-            "text": "NONE"
+            "text": "False"
           },
           {
             "letter": "C",
@@ -6586,7 +6586,7 @@
           },
           {
             "letter": "D",
-            "text": "nonex"
+            "text": "0"
           }
         ],
         "correct": "C",
@@ -6677,12 +6677,12 @@
       {
         "number": 7,
         "sourceId": 247,
-        "text": "Кейбір деректерде алгоритм шексіз орындалса, оның қай қасиеті бұзылады?",
+        "text": "Алгоритмнің шексіз орындалуы оның қай қасиетінің бұзылғанын көрсетеді?",
         "topic": "Алгоритмдер",
         "options": [
           {
             "letter": "A",
-            "text": "Нәтижелілік"
+            "text": "Шектеулілік"
           },
           {
             "letter": "B",
@@ -6698,8 +6698,8 @@
           }
         ],
         "correct": "A",
-        "status": "needs_review",
-        "explanation": ""
+        "status": "verified",
+        "explanation": "Алгоритм шектеулі қадамнан кейін аяқталуы керек. Шексіз орындалу шектеулілік қасиетін бұзады."
       },
       {
         "number": 8,
@@ -7001,7 +7001,7 @@
       {
         "number": 19,
         "sourceId": 259,
-        "text": "Бөлгіші «;» болатын CSV-файлды оқу үшін объектіні қалай құруға болады?",
+        "text": "Бөлгіші «;» болатын CSV-файлды әр жолды тізім (list) түрінде оқу үшін қандай объект құрылады?",
         "topic": "Python",
         "options": [
           {
@@ -7010,20 +7010,20 @@
           },
           {
             "letter": "B",
-            "text": "csv.reader(f, delimiter=\",\")"
+            "text": "csv.reader(f, delimiter=',')"
           },
           {
             "letter": "C",
-            "text": "csv.DictReader(f, delimiter=\";\")"
+            "text": "csv.DictReader(f, delimiter=';')"
           },
           {
             "letter": "D",
-            "text": "csv.writer(f, delimiter=\";\")"
+            "text": "csv.writer(f, delimiter=';')"
           }
         ],
         "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "csv.reader әр жолды мәндер тізімі ретінде қайтарады. DictReader жолды сөздік ретінде береді."
       },
       {
         "number": 20,
@@ -7048,9 +7048,9 @@
             "text": "SELECT manager_id, AVG(amount) FROM sales GROUP BY amount;"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "SUM(amount) әр менеджердің сатылым сомасын есептейді; GROUP BY manager_id менеджер бойынша топтайды."
       },
       {
         "number": 21,
@@ -7102,9 +7102,9 @@
             "text": "Екі команда да тек бір жолды жаңартады"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "DELETE жолдарды жояды, ал DROP TABLE кестенің өзін (құрылымымен бірге) жояды."
       },
       {
         "number": 23,
@@ -7156,9 +7156,9 @@
             "text": "executescript()"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "executemany() бір SQL үлгісін rows ішіндегі бірнеше параметр жиынына қолданады."
       },
       {
         "number": 25,
@@ -7183,9 +7183,9 @@
             "text": "sqlite3.execute('shop.db')"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "sqlite3.connect() көрсетілген SQLite дерекқор файлын ашады немесе жасайды."
       },
       {
         "number": 26,
@@ -7237,9 +7237,9 @@
             "text": "BOOLEAN"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "DECIMAL/NUMERIC дәл ондық мәндерді сақтауға арналған."
       },
       {
         "number": 28,
@@ -7291,9 +7291,9 @@
             "text": "statusBar().setMessage('Дайын', 3000)"
           }
         ],
-        "correct": "D",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "QStatusBar.showMessage(text, timeout) хабарламаны көрсетілген миллисекунд бойы көрсетеді."
       },
       {
         "number": 30,
@@ -7352,7 +7352,7 @@
       {
         "number": 32,
         "sourceId": 272,
-        "text": "Виджеттің үстінде тышқан меңзерінің қозғалысын қадағалау үшін қай әдісті қайта анықтау керек?",
+        "text": "setMouseTracking(True) қосылғанда, виджет үстіндегі меңзер қозғалысын өңдеу үшін қай әдісті қайта анықтау керек?",
         "topic": "PyQt5",
         "options": [
           {
@@ -7372,9 +7372,9 @@
             "text": "mouseDoubleClickEvent()"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "setMouseTracking(True) қосылғанда, меңзер қозғалысы mouseMoveEvent() арқылы өңделеді."
       },
       {
         "number": 33,
@@ -7453,7 +7453,7 @@
             "text": "setStyleSheet('color: yellow;')"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
         "explanation": ""
       },
@@ -7933,7 +7933,7 @@
           },
           {
             "letter": "B",
-            "text": "CBA"
+            "text": "bac"
           },
           {
             "letter": "C",
@@ -7941,7 +7941,7 @@
           },
           {
             "letter": "D",
-            "text": "cbax"
+            "text": "ab"
           }
         ],
         "correct": "C",
@@ -8095,11 +8095,11 @@
           },
           {
             "letter": "B",
-            "text": "BYTES"
+            "text": "str"
           },
           {
             "letter": "C",
-            "text": "bytesx"
+            "text": "bytearray"
           },
           {
             "letter": "D",
@@ -8187,9 +8187,9 @@
             "text": "Сәйкес емес екі жақтағы жолдар да міндетті түрде қайтарылады"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "LEFT JOIN сол жақтағы клиент жолын сақтайды; сәйкес тапсырыс болмағандықтан оң жақ бағандар NULL болады."
       },
       {
         "number": 23,
@@ -8241,9 +8241,9 @@
             "text": "Ішкі сұраныстың бос еместігін тексереді"
           }
         ],
-        "correct": "D",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "IN мәннің берілген тізімде немесе ішкі сұраныс нәтижесінде бар-жоғын тексереді."
       },
       {
         "number": 25,
@@ -8268,9 +8268,9 @@
             "text": "psycopg2.execute()"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "PostgreSQL-ге psycopg2.connect() арқылы қосылуға болады."
       },
       {
         "number": 26,
@@ -8280,24 +8280,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "Параметрленген сұраныстарды айналып өту әрекеті"
+            "text": "Пайдаланушы енгізген деректер арқылы сұранысқа зиянды SQL-код енгізу әрекеті"
           },
           {
             "letter": "B",
-            "text": "SQL-инъекция"
-          },
-          {
-            "letter": "C",
             "text": "Деректер қорын резервтік көшіру тәсілі"
           },
           {
-            "letter": "D",
+            "letter": "C",
             "text": "Кестелерді біріктіру алгоритмі"
+          },
+          {
+            "letter": "D",
+            "text": "Параметрленген сұраныстарды қауіпсіз қолдану әдісі"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "SQL-инъекция — енгізу өрістері арқылы SQL сұранысына зиянды код енгізіп, сұраныстың бастапқы логикасын өзгерту әрекеті."
       },
       {
         "number": 27,
@@ -8322,9 +8322,9 @@
             "text": "Қате болса тек соңғы сұраныс кері қайтарылады"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "Атомарлық: транзакциядағы барлық операция бірге орындалады немесе қате кезінде бірге кері қайтарылады."
       },
       {
         "number": 28,
@@ -8565,9 +8565,9 @@
             "text": "deleteLater()"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "QListWidget.clear() барлық элементтерді жояды."
       },
       {
         "number": 37,
@@ -8748,11 +8748,11 @@
           },
           {
             "letter": "B",
-            "text": "ABCABCD"
+            "text": "abcabce"
           },
           {
             "letter": "C",
-            "text": "abcabcdx"
+            "text": "abcdabcd"
           },
           {
             "letter": "D",
@@ -8867,14 +8867,14 @@
             "text": "Деректер сөздігі"
           }
         ],
-        "correct": "D",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "Трассировка кестесі алгоритмді қолмен орындау кезінде айнымалылар мәндерінің қадамдық өзгерісін тіркейді."
       },
       {
         "number": 8,
         "sourceId": 328,
-        "text": "if … else операторы қандай алгоритмдік конструкцияға сәйкес келеді?",
+        "text": "if … else операторы алгоритмнің қай құрылымына жатады?",
         "topic": "Алгоритмдер",
         "options": [
           {
@@ -8887,16 +8887,16 @@
           },
           {
             "letter": "C",
-            "text": "Тармақталу"
+            "text": "Тармақталу алгоритмі"
           },
           {
             "letter": "D",
-            "text": "Тармақталған алгоритм"
+            "text": "Сызықтық алгоритм"
           }
         ],
         "correct": "C",
         "status": "verified",
-        "explanation": ""
+        "explanation": "if … else шартқа байланысты орындалу бағытын таңдайды, сондықтан тармақталу құрылымына жатады."
       },
       {
         "number": 9,
@@ -9164,9 +9164,9 @@
             "text": "mark мәні қайталанбайтын студенттердің аттарын"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "Ішкі сұраныс ең үлкен mark мәнін табады; сыртқы сұраныс сол бағаға ие студенттердің аттарын қайтарады."
       },
       {
         "number": 19,
@@ -9218,14 +9218,14 @@
             "text": "Оң жақ кестедегі барлық жолдарды және сол жақтағы сәйкестерді қайтарады"
           }
         ],
-        "correct": "D",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "FULL OUTER JOIN екі кестедегі сәйкес және сәйкес емес жолдардың барлығын сақтайды."
       },
       {
         "number": 21,
         "sourceId": 341,
-        "text": "WHERE шартындағы NULL = NULL салыстыруының нәтижесі қандай болады?",
+        "text": "SQL-де WHERE шартындағы NULL = NULL салыстыруының логикалық нәтижесі қандай?",
         "topic": "SQL және деректер қоры",
         "options": [
           {
@@ -9242,12 +9242,12 @@
           },
           {
             "letter": "D",
-            "text": "NULL"
+            "text": "ERROR"
           }
         ],
-        "correct": "D",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "SQL үш мәнді логикасында NULL = NULL нәтижесі UNKNOWN болады. NULL мәнін тексеру үшін IS NULL қолданылады."
       },
       {
         "number": 22,
@@ -9272,9 +9272,9 @@
             "text": "Сұранысты 3 рет қайталайды"
           }
         ],
-        "correct": "C",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "LIMIT 3 нәтиже жолдарының санын ең көбі үшке шектейді."
       },
       {
         "number": 23,
@@ -9380,9 +9380,9 @@
             "text": "сол жақ, жоғарғы жақ, оң жақ, төменгі жақ"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "setGeometry(x, y, width, height): x және y — орны, одан кейін ені мен биіктігі."
       },
       {
         "number": 27,
@@ -9434,9 +9434,9 @@
             "text": "setFont('Arial', 14)"
           }
         ],
-        "correct": "D",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "QFont объектісін құрып, setFont() әдісіне беру керек."
       },
       {
         "number": 29,
@@ -9488,9 +9488,9 @@
             "text": "1 C"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "QComboBox индексті нөлден санайды: екінші элементтің индексі 1, мәтіні B."
       },
       {
         "number": 31,
@@ -9596,9 +9596,9 @@
             "text": "setFocus()"
           }
         ],
-        "correct": "B",
+        "correct": "A",
         "status": "verified",
-        "explanation": ""
+        "explanation": "raise_() виджетті өз деңгейіндегі басқа виджеттердің үстіне шығарады."
       },
       {
         "number": 35,
@@ -9720,7 +9720,7 @@
           },
           {
             "letter": "B",
-            "text": "frozenset"
+            "text": "set"
           },
           {
             "letter": "C",
@@ -9733,7 +9733,7 @@
         ],
         "correct": "D",
         "status": "verified",
-        "explanation": ""
+        "explanation": "tuple өзгермейтін (immutable) тип. list, set және bytearray өзгертіледі."
       },
       {
         "number": 40,
@@ -9751,11 +9751,11 @@
           },
           {
             "letter": "C",
-            "text": "YTH"
+            "text": "thx"
           },
           {
             "letter": "D",
-            "text": "ythx"
+            "text": "Pyth"
           }
         ],
         "correct": "A",

@@ -5,7 +5,7 @@ const questions=JSON.parse(readFileSync(new URL('../public/questions.json',impor
 const keys=JSON.parse(readFileSync(new URL('../public/answer-key.json',import.meta.url),'utf8'));
 const options=JSON.parse(readFileSync(new URL('../public/choice-options.json',import.meta.url),'utf8'));
 const keyMap=new Map(keys.map(x=>[x.id,x]));
-test('every question has four distinct generated A-D options',()=>{
+test('every question has four distinct A-D options',()=>{
  assert.equal(options.length,questions.length);
  assert.deepEqual(options.map(x=>x.id).sort((a,b)=>a-b),questions.map(x=>x.id).sort((a,b)=>a-b));
  for(const item of options){assert.equal(item.choices.length,4,`question ${item.id}`);assert.equal(new Set(item.choices.map(x=>x.trim().toLocaleLowerCase())).size,4,`question ${item.id}`)}
@@ -16,6 +16,6 @@ test('only verified answer keys are automatically scored in choice mode',()=>{
 test('immutable-type question is scored from the generated A-D choices',()=>{
  const item=options.find(x=>x.id===2);const key=keyMap.get(2);assert.equal(item.correctIndex,3);assert.equal(item.choices[item.correctIndex],'tuple');assert.equal(key.status,'verified');assert.ok(key.accepted.includes('tuple'));
 });
-test('only genuinely ambiguous generated questions remain ungraded',()=>{
- const pending=options.filter(x=>x.scoringStatus!=='verified').map(x=>x.id).sort((a,b)=>a-b);assert.deepEqual(pending,[168,247]);
+test('all KM02 questions now have verified answer keys',()=>{
+ assert.deepEqual(options.filter(x=>x.scoringStatus!=='verified').map(x=>x.id),[]);
 });
