@@ -36,7 +36,7 @@ export function calculateResults(items, answers, answerKeys, mode = 'practice') 
   const answered = items.filter(question => String(answers[question.id] ?? '').trim()).length;
   const unanswered = items.length - answered;
   const assessed = items.length - ungraded;
-  const score = mode === 'exam' ? correct * 2.5 : assessed ? Math.round(correct / assessed * 100) : 0;
+  const score = ['exam', 'variant'].includes(mode) ? correct * 2.5 : assessed ? Math.round(correct / assessed * 100) : 0;
 
   return {
     correct, wrong, ungraded, answered, unanswered, assessed, score,

@@ -49,3 +49,12 @@ test('grade boundaries match the original grading scale', () => {
   assert.equal(gradeFor(50), 'D');
   assert.equal(gradeFor(24), 'F');
 });
+
+test('KM02 fixed variant uses exam scoring at 2.5 points per correct answer', () => {
+  const result = calculateResults(questions.slice(0, 4), {
+    1: 'answer-1', 2: 'answer-2', 3: 'wrong', 4: ''
+  }, keys.slice(0, 4), 'variant');
+  assert.equal(result.correct, 2);
+  assert.equal(result.wrong, 1);
+  assert.equal(result.score, 5);
+});

@@ -29,3 +29,17 @@ test('answer key statuses and accepted answers are structurally valid', () => {
     if (key.status === 'verified') assert.ok(key.accepted.length > 0, `Verified key ${key.id} has no accepted answer`);
   }
 });
+
+const variants = JSON.parse(readFileSync(new URL('../public/km02-variants.json', import.meta.url), 'utf8'));
+test('KM02 has nine ordered variants mapped to existing source questions', () => {
+  assert.equal(variants.length, 9);
+  assert.deepEqual(variants.map(v => v.variant), [1,2,3,4,5,6,7,8,9]);
+  const ids = variants.flatMap(v => v.questions.map(q => q.id));
+  assert.equal(ids.length, 357);
+  assert.equal(new Set(ids).size, 357);
+  assert.deepEqual(ids.sort((a,b)=>a-b), questions.map(q=>q.id).sort((a,b)=>a-b));
+  for (const variant of variants) {
+    assert.ok(variant.questions.length >= 38 && variant.questions.length <= 40);
+    assert.ok(variant.questions.every(q => Number.isInteger(q.number) && Number.isInteger(q.id)));
+  }
+});
