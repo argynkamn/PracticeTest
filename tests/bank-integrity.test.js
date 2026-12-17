@@ -31,15 +31,16 @@ test('answer key statuses and accepted answers are structurally valid', () => {
 });
 
 const variants = JSON.parse(readFileSync(new URL('../public/km02-variants.json', import.meta.url), 'utf8'));
-test('KM02 has nine ordered variants mapped to existing source questions', () => {
+test('KM02 has nine variants with exactly 40 questions each', () => {
   assert.equal(variants.length, 9);
   assert.deepEqual(variants.map(v => v.variant), [1,2,3,4,5,6,7,8,9]);
-  const ids = variants.flatMap(v => v.questions.map(q => q.id));
-  assert.equal(ids.length, 357);
+  assert.ok(variants.every(v => v.questions.length === 40));
+  const ids = variants.flatMap(v => v.questions.map(q => q.sourceId));
+  assert.equal(ids.length, 360);
   assert.equal(new Set(ids).size, 357);
-  assert.deepEqual(ids.sort((a,b)=>a-b), questions.map(q=>q.id).sort((a,b)=>a-b));
+  assert.deepEqual([...new Set(ids)].sort((a,b)=>a-b), questions.map(q=>q.id).sort((a,b)=>a-b));
+  assert.deepEqual(ids.slice(-3), [1,2,3]);
   for (const variant of variants) {
-    assert.ok(variant.questions.length >= 38 && variant.questions.length <= 40);
-    assert.ok(variant.questions.every(q => Number.isInteger(q.number) && Number.isInteger(q.id)));
+    assert.ok(variant.questions.every(q => Number.isInteger(q.number) && Number.isInteger(q.sourceId) && q.options.length === 4));
   }
 });
