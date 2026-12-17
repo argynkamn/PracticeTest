@@ -18,7 +18,7 @@
           },
           {
             "letter": "C",
-            "text": "4 2"
+            "text": "2 1"
           },
           {
             "letter": "D",
@@ -36,15 +36,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "set"
-          },
-          {
-            "letter": "B",
             "text": "list"
           },
           {
+            "letter": "B",
+            "text": "frozenset"
+          },
+          {
             "letter": "C",
-            "text": "dict"
+            "text": "bytearray"
           },
           {
             "letter": "D",
@@ -66,15 +66,15 @@
           },
           {
             "letter": "B",
-            "text": "ython"
+            "text": "hty"
           },
           {
             "letter": "C",
-            "text": "th"
+            "text": "YTH"
           },
           {
             "letter": "D",
-            "text": "Pyth"
+            "text": "ythx"
           }
         ],
         "correct": "A",
@@ -118,15 +118,15 @@
           },
           {
             "letter": "B",
-            "text": "5"
-          },
-          {
-            "letter": "C",
             "text": "1"
           },
           {
-            "letter": "D",
+            "letter": "C",
             "text": "4"
+          },
+          {
+            "letter": "D",
+            "text": "0"
           }
         ],
         "correct": "A",
@@ -166,11 +166,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "Параллелограмм"
+            "text": "Параллелограмм — енгізу/шығару блогы"
           },
           {
             "letter": "B",
-            "text": "Эллипс"
+            "text": "Тіктөртбұрыш — процесс блогы"
           },
           {
             "letter": "C",
@@ -178,7 +178,7 @@
           },
           {
             "letter": "D",
-            "text": "Дискреттілік"
+            "text": "Эллипс — бастау/аяқтау блогы"
           }
         ],
         "correct": "C",
@@ -192,7 +192,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "Ромб"
+            "text": "Нәтижелілік"
           },
           {
             "letter": "B",
@@ -200,11 +200,11 @@
           },
           {
             "letter": "C",
-            "text": "Тіктөртбұрыш"
+            "text": "Анықтылық"
           },
           {
             "letter": "D",
-            "text": "Циклдік алгоритм"
+            "text": "Шектеулілік"
           }
         ],
         "correct": "B",
@@ -222,7 +222,7 @@
           },
           {
             "letter": "B",
-            "text": "Жалпылық"
+            "text": "Тармақталған алгоритм"
           },
           {
             "letter": "C",
@@ -230,7 +230,7 @@
           },
           {
             "letter": "D",
-            "text": "Сызықтық іздеу"
+            "text": "Рекурсивті алгоритм"
           }
         ],
         "correct": "C",
@@ -274,15 +274,15 @@
           },
           {
             "letter": "B",
-            "text": "Сызықтық алгоритм"
+            "text": "Массив элементтері бірегей болуы керек"
           },
           {
             "letter": "C",
-            "text": "Таңдау арқылы сұрыптау"
+            "text": "Массив кері ретпен сұрыпталуы керек"
           },
           {
             "letter": "D",
-            "text": "O(n)"
+            "text": "Іздеу тек байланысқан тізімде орындалады"
           }
         ],
         "correct": "A",
@@ -296,7 +296,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "Циклдік алгоритм"
+            "text": "Дискреттілік"
           },
           {
             "letter": "B",
@@ -304,11 +304,11 @@
           },
           {
             "letter": "C",
-            "text": "O(n²)"
+            "text": "Анықтылық"
           },
           {
             "letter": "D",
-            "text": "Дискреттілік"
+            "text": "Жалпылық"
           }
         ],
         "correct": "B",
@@ -330,11 +330,11 @@
           },
           {
             "letter": "C",
-            "text": "9"
+            "text": "4"
           },
           {
             "letter": "D",
-            "text": "4"
+            "text": "5"
           }
         ],
         "correct": "B",
@@ -352,15 +352,15 @@
           },
           {
             "letter": "B",
-            "text": "import random"
+            "text": "from random import choice"
           },
           {
             "letter": "C",
-            "text": "import randint from random"
+            "text": "from random import randrange"
           },
           {
             "letter": "D",
-            "text": "random.randint"
+            "text": "from random import sample"
           }
         ],
         "correct": "A",
@@ -374,15 +374,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "write()"
+            "text": "'w' — файлды жазу үшін ашады"
           },
           {
             "letter": "B",
-            "text": "IndexError"
+            "text": "'a' — файл соңына қосып жазады"
           },
           {
             "letter": "C",
-            "text": "pickle.load()"
+            "text": "'x' — жаңа файл құрады"
           },
           {
             "letter": "D",
@@ -408,11 +408,11 @@
           },
           {
             "letter": "C",
-            "text": "13"
+            "text": "12"
           },
           {
             "letter": "D",
-            "text": "12"
+            "text": "8"
           }
         ],
         "correct": "A",
@@ -430,15 +430,15 @@
           },
           {
             "letter": "B",
-            "text": "read()"
+            "text": "__new__() — объектіні құру кезеңін басқарады"
           },
           {
             "letter": "C",
-            "text": "KeyError"
+            "text": "__str__() — объектінің мәтіндік көрінісін береді"
           },
           {
             "letter": "D",
-            "text": "ValueError"
+            "text": "__del__() — объект жойылғанда шақырылады"
           }
         ],
         "correct": "A",
@@ -452,7 +452,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "append()"
+            "text": "map(f, items) — әр элементті түрлендіреді"
           },
           {
             "letter": "B",
@@ -460,11 +460,11 @@
           },
           {
             "letter": "C",
-            "text": "pass"
+            "text": "reduce(f, items) — элементтерді бір мәнге жинақтайды"
           },
           {
             "letter": "D",
-            "text": "pickle.load()"
+            "text": "sorted(items) — элементтерді сұрыптайды"
           }
         ],
         "correct": "B",
@@ -478,11 +478,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "from random import randint"
+            "text": "json.load() файлдан JSON оқиды"
           },
           {
             "letter": "B",
-            "text": "json.dumps()"
+            "text": "json.loads() жолды Python объектісіне айналдырады"
           },
           {
             "letter": "C",
@@ -490,7 +490,7 @@
           },
           {
             "letter": "D",
-            "text": "json.dump()"
+            "text": "pickle.dump() объектіні файлға сериализациялайды"
           }
         ],
         "correct": "C",
@@ -508,15 +508,15 @@
           },
           {
             "letter": "B",
-            "text": "zip()"
+            "text": "JSON мәтіндік форматы"
           },
           {
             "letter": "C",
-            "text": "O(1)"
+            "text": "CSV кестелік мәтіндік форматы"
           },
           {
             "letter": "D",
-            "text": "pickle.load()"
+            "text": "XML белгілеу мәтіндік форматы"
           }
         ],
         "correct": "A",
@@ -534,15 +534,15 @@
           },
           {
             "letter": "B",
-            "text": "CROSS JOIN"
+            "text": "SELECT"
           },
           {
             "letter": "C",
-            "text": "FULL JOIN"
+            "text": "UPDATE"
           },
           {
             "letter": "D",
-            "text": "UPDATE"
+            "text": "DROP TABLE — кестенің өзін жояды"
           }
         ],
         "correct": "A",
@@ -608,7 +608,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "FOREIGN KEY"
+            "text": "SELECT"
           },
           {
             "letter": "B",
@@ -616,11 +616,11 @@
           },
           {
             "letter": "C",
-            "text": "LEFT JOIN"
+            "text": "UPDATE"
           },
           {
             "letter": "D",
-            "text": "%s"
+            "text": "DELETE"
           }
         ],
         "correct": "B",
@@ -634,11 +634,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "LIMIT"
+            "text": "SELECT"
           },
           {
             "letter": "B",
-            "text": "GROUP BY"
+            "text": "UPDATE"
           },
           {
             "letter": "C",
@@ -646,7 +646,7 @@
           },
           {
             "letter": "D",
-            "text": "OFFSET"
+            "text": "DELETE"
           }
         ],
         "correct": "C",
@@ -660,11 +660,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "ROLLBACK"
+            "text": "rollback() — транзакцияны кері қайтарады"
           },
           {
             "letter": "B",
-            "text": "COUNT(*)"
+            "text": "close() — байланысты жабады"
           },
           {
             "letter": "C",
@@ -672,7 +672,7 @@
           },
           {
             "letter": "D",
-            "text": "COMMIT"
+            "text": "execute() — сұранысты орындайды"
           }
         ],
         "correct": "C",
@@ -690,15 +690,15 @@
           },
           {
             "letter": "B",
-            "text": "json.dumps()"
+            "text": "fetchall() — қалған барлық жолды қайтарады"
           },
           {
             "letter": "C",
-            "text": "import random"
+            "text": "fetchmany(n) — көрсетілген санды жолды қайтарады"
           },
           {
             "letter": "D",
-            "text": "from random import randint"
+            "text": "execute() — SQL сұранысын орындайды"
           }
         ],
         "correct": "A",
@@ -712,15 +712,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "ORDER BY"
+            "text": "INNER JOIN"
           },
           {
             "letter": "B",
-            "text": "UPDATE"
+            "text": "RIGHT JOIN"
           },
           {
             "letter": "C",
-            "text": "AVG()"
+            "text": "FULL OUTER JOIN"
           },
           {
             "letter": "D",
@@ -738,15 +738,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "QLineEdit"
+            "text": "QWidget"
           },
           {
             "letter": "B",
-            "text": "QTextEdit"
+            "text": "QDialog"
           },
           {
             "letter": "C",
-            "text": "update()"
+            "text": "QFrame"
           },
           {
             "letter": "D",
@@ -764,15 +764,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "QListWidget"
+            "text": "QWidget объектісі"
           },
           {
             "letter": "B",
-            "text": "close()"
+            "text": "QMainWindow объектісі"
           },
           {
             "letter": "C",
-            "text": "QMessageBox.warning()"
+            "text": "QDialog объектісі"
           },
           {
             "letter": "D",
@@ -790,15 +790,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "move()"
+            "text": ".py — Python кодының файлы"
           },
           {
             "letter": "B",
-            "text": "QMessageBox.warning()"
+            "text": ".qss — интерфейс стилінің файлы"
           },
           {
             "letter": "C",
-            "text": "QPlainTextEdit"
+            "text": ".qrc — ресурстар тізімінің файлы"
           },
           {
             "letter": "D",
@@ -820,15 +820,15 @@
           },
           {
             "letter": "B",
-            "text": "quit()"
+            "text": "btn.pressed.connect(on_click)"
           },
           {
             "letter": "C",
-            "text": "QRadioButton"
+            "text": "btn.released.connect(on_click)"
           },
           {
             "letter": "D",
-            "text": "QDialog"
+            "text": "btn.toggled.connect(on_click)"
           }
         ],
         "correct": "A",
@@ -846,15 +846,15 @@
           },
           {
             "letter": "B",
-            "text": "clicked"
+            "text": "Сигнал шығаратын оқиға"
           },
           {
             "letter": "C",
-            "text": "QPushButton"
+            "text": "Виджеттің визуалды қасиеті"
           },
           {
             "letter": "D",
-            "text": "quit()"
+            "text": "Орналастыру менеджерінің түрі"
           }
         ],
         "correct": "A",
@@ -868,11 +868,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "exec_()"
+            "text": "QVBoxLayout"
           },
           {
             "letter": "B",
-            "text": "setText()"
+            "text": "QGridLayout"
           },
           {
             "letter": "C",
@@ -880,7 +880,7 @@
           },
           {
             "letter": "D",
-            "text": "currentText()"
+            "text": "QFormLayout"
           }
         ],
         "correct": "C",
@@ -894,11 +894,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QRadioButton"
+            "text": "setText()"
           },
           {
             "letter": "B",
-            "text": "clicked"
+            "text": "clear()"
           },
           {
             "letter": "C",
@@ -906,7 +906,7 @@
           },
           {
             "letter": "D",
-            "text": "QListWidget"
+            "text": "toPlainText()"
           }
         ],
         "correct": "C",
@@ -920,11 +920,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "repaint()"
+            "text": "QPlainTextEdit"
           },
           {
             "letter": "B",
-            "text": "QApplication"
+            "text": "QLineEdit"
           },
           {
             "letter": "C",
@@ -932,7 +932,7 @@
           },
           {
             "letter": "D",
-            "text": "QCheckBox"
+            "text": "QTextBrowser"
           }
         ],
         "correct": "C",
@@ -946,11 +946,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QListWidget"
+            "text": "QMessageBox.warning()"
           },
           {
             "letter": "B",
-            "text": "currentText()"
+            "text": "QMessageBox.question()"
           },
           {
             "letter": "C",
@@ -958,7 +958,7 @@
           },
           {
             "letter": "D",
-            "text": "close()"
+            "text": "QMessageBox.critical()"
           }
         ],
         "correct": "C",
@@ -972,7 +972,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "QCheckBox"
+            "text": "move(x, y)"
           },
           {
             "letter": "B",
@@ -980,11 +980,11 @@
           },
           {
             "letter": "C",
-            "text": "currentText()"
+            "text": "resize(w, h)"
           },
           {
             "letter": "D",
-            "text": "QMainWindow"
+            "text": "setMinimumSize(w, h)"
           }
         ],
         "correct": "B",
@@ -998,15 +998,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "QLineEdit"
+            "text": "textEdited"
           },
           {
             "letter": "B",
-            "text": "QTableWidget"
+            "text": "editingFinished"
           },
           {
             "letter": "C",
-            "text": "deleteLater()"
+            "text": "returnPressed"
           },
           {
             "letter": "D",
@@ -1024,11 +1024,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "setText()"
+            "text": "show()"
           },
           {
             "letter": "B",
-            "text": "setGeometry()"
+            "text": "update()"
           },
           {
             "letter": "C",
@@ -1036,7 +1036,7 @@
           },
           {
             "letter": "D",
-            "text": "text()"
+            "text": "setParent()"
           }
         ],
         "correct": "C",
@@ -1055,15 +1055,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "558"
-          },
-          {
-            "letter": "B",
             "text": "554"
           },
           {
-            "letter": "C",
+            "letter": "B",
             "text": "556"
+          },
+          {
+            "letter": "C",
+            "text": "553"
           },
           {
             "letter": "D",
@@ -1115,11 +1115,11 @@
           },
           {
             "letter": "C",
-            "text": "2 4"
+            "text": "1 5"
           },
           {
             "letter": "D",
-            "text": "1 5"
+            "text": "2 6"
           }
         ],
         "correct": "A",
@@ -1133,11 +1133,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "json.dumps()"
+            "text": "rstrip() — соңындағы бос орындарды жояды"
           },
           {
             "letter": "B",
-            "text": "pass"
+            "text": "strip() — екі шетіндегі бос орындарды жояды"
           },
           {
             "letter": "C",
@@ -1145,7 +1145,7 @@
           },
           {
             "letter": "D",
-            "text": "KeyError"
+            "text": "replace() — көрсетілген бөлікті алмастырады"
           }
         ],
         "correct": "C",
@@ -1185,11 +1185,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "7"
+            "text": "6"
           },
           {
             "letter": "B",
-            "text": "6"
+            "text": "5"
           },
           {
             "letter": "C",
@@ -1197,7 +1197,7 @@
           },
           {
             "letter": "D",
-            "text": "5"
+            "text": "2"
           }
         ],
         "correct": "C",
@@ -1237,11 +1237,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "O(n)"
+            "text": "Дискреттілік"
           },
           {
             "letter": "B",
-            "text": "Ромб"
+            "text": "Анықтылық"
           },
           {
             "letter": "C",
@@ -1249,7 +1249,7 @@
           },
           {
             "letter": "D",
-            "text": "O(n log n)"
+            "text": "Жалпылық"
           }
         ],
         "correct": "C",
@@ -1263,15 +1263,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "Екілік іздеу"
+            "text": "Сызықтық алгоритм"
           },
           {
             "letter": "B",
-            "text": "Нәтижелілік"
+            "text": "Циклдік алгоритм"
           },
           {
             "letter": "C",
-            "text": "Ромб"
+            "text": "Рекурсивті алгоритм"
           },
           {
             "letter": "D",
@@ -1289,15 +1289,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "13"
+            "text": "Массив элементтері бірегей болуы керек"
           },
           {
             "letter": "B",
-            "text": "9"
+            "text": "Массив кері ретпен сұрыпталуы керек"
           },
           {
             "letter": "C",
-            "text": "12"
+            "text": "Іздеу тек байланысқан тізімде орындалады"
           },
           {
             "letter": "D",
@@ -1345,15 +1345,15 @@
           },
           {
             "letter": "B",
-            "text": "15 5"
-          },
-          {
-            "letter": "C",
             "text": "15 7"
           },
           {
-            "letter": "D",
+            "letter": "C",
             "text": "16 6"
+          },
+          {
+            "letter": "D",
+            "text": "14 6"
           }
         ],
         "correct": "A",
@@ -1367,7 +1367,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "json.loads()"
+            "text": "[]"
           },
           {
             "letter": "B",
@@ -1375,11 +1375,11 @@
           },
           {
             "letter": "C",
-            "text": "list"
+            "text": "[1, 2]"
           },
           {
             "letter": "D",
-            "text": "float"
+            "text": "[2, 4, 6]"
           }
         ],
         "correct": "B",
@@ -1393,11 +1393,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "import random"
+            "text": "from datetime import datetime"
           },
           {
             "letter": "B",
-            "text": "from random import *"
+            "text": "import datetime"
           },
           {
             "letter": "C",
@@ -1405,7 +1405,7 @@
           },
           {
             "letter": "D",
-            "text": "import randint from random"
+            "text": "from datetime import date"
           }
         ],
         "correct": "C",
@@ -1471,11 +1471,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "json.loads()"
+            "text": "map() әр элементті түрлендіреді"
           },
           {
             "letter": "B",
-            "text": "tuple"
+            "text": "filter() шартқа сай элементтерді қалдырады"
           },
           {
             "letter": "C",
@@ -1483,7 +1483,7 @@
           },
           {
             "letter": "D",
-            "text": "from random import randint"
+            "text": "sum() сандық мәндерді қосады"
           }
         ],
         "correct": "C",
@@ -1497,7 +1497,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "IndexError"
+            "text": "json.load() файлдан JSON оқиды"
           },
           {
             "letter": "B",
@@ -1505,11 +1505,11 @@
           },
           {
             "letter": "C",
-            "text": "ValueError"
+            "text": "json.dumps() Python объектісін JSON-жолға айналдырады"
           },
           {
             "letter": "D",
-            "text": "append()"
+            "text": "json.dump() объектіні файлға жазады"
           }
         ],
         "correct": "B",
@@ -1523,11 +1523,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "list"
+            "text": "csv.reader(f)"
           },
           {
             "letter": "B",
-            "text": "try/except"
+            "text": "csv.DictWriter(f, fieldnames=fields)"
           },
           {
             "letter": "C",
@@ -1535,7 +1535,7 @@
           },
           {
             "letter": "D",
-            "text": "tuple"
+            "text": "csv.writer(open(\"file.csv\", \"w\"))"
           }
         ],
         "correct": "C",
@@ -1627,11 +1627,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "COUNT(*)"
+            "text": "SELECT"
           },
           {
             "letter": "B",
-            "text": ":name"
+            "text": "UPDATE"
           },
           {
             "letter": "C",
@@ -1639,7 +1639,7 @@
           },
           {
             "letter": "D",
-            "text": "TRUNCATE TABLE"
+            "text": "DELETE"
           }
         ],
         "correct": "C",
@@ -1653,15 +1653,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "UPDATE"
+            "text": "SELECT"
           },
           {
             "letter": "B",
-            "text": "INNER JOIN"
+            "text": "UPDATE"
           },
           {
             "letter": "C",
-            "text": "PRIMARY KEY"
+            "text": "DELETE"
           },
           {
             "letter": "D",
@@ -1709,15 +1709,15 @@
           },
           {
             "letter": "B",
-            "text": "break"
+            "text": "fetchone() бір жолды қайтарады"
           },
           {
             "letter": "C",
-            "text": "json.loads()"
+            "text": "fetchmany(n) бірнеше жолды қайтарады"
           },
           {
             "letter": "D",
-            "text": "random.randint()"
+            "text": "execute() сұранысты орындайды"
           }
         ],
         "correct": "A",
@@ -1731,7 +1731,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "enumerate()"
+            "text": "UNIQUE"
           },
           {
             "letter": "B",
@@ -1739,11 +1739,11 @@
           },
           {
             "letter": "C",
-            "text": "zip()"
+            "text": "CHECK"
           },
           {
             "letter": "D",
-            "text": "pickle.load()"
+            "text": "DEFAULT"
           }
         ],
         "correct": "B",
@@ -1757,7 +1757,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "clicked"
+            "text": "show()"
           },
           {
             "letter": "B",
@@ -1765,11 +1765,11 @@
           },
           {
             "letter": "C",
-            "text": "repaint()"
+            "text": "update()"
           },
           {
             "letter": "D",
-            "text": "QPlainTextEdit"
+            "text": "setParent()"
           }
         ],
         "correct": "B",
@@ -1809,15 +1809,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "QListWidget"
+            "text": "uic.loadUiType(\"form.ui\")"
           },
           {
             "letter": "B",
-            "text": "QDialog"
+            "text": "QUiLoader().load(\"form.ui\")"
           },
           {
             "letter": "C",
-            "text": "quit()"
+            "text": "uic.compileUi(\"form.ui\", file)"
           },
           {
             "letter": "D",
@@ -1835,11 +1835,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "resize()"
+            "text": "pressed"
           },
           {
             "letter": "B",
-            "text": "QDialog"
+            "text": "released"
           },
           {
             "letter": "C",
@@ -1847,7 +1847,7 @@
           },
           {
             "letter": "D",
-            "text": "QRadioButton"
+            "text": "toggled"
           }
         ],
         "correct": "C",
@@ -1865,15 +1865,15 @@
           },
           {
             "letter": "B",
-            "text": "show()"
+            "text": "move(x, y)"
           },
           {
             "letter": "C",
-            "text": "QMessageBox.warning()"
+            "text": "resize(w, h)"
           },
           {
             "letter": "D",
-            "text": "QGridLayout"
+            "text": "setMinimumSize(w, h)"
           }
         ],
         "correct": "A",
@@ -1913,11 +1913,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QHBoxLayout"
+            "text": "Виджеттерді экранға орналастырады"
           },
           {
             "letter": "B",
-            "text": "QWidget"
+            "text": "Тек терезенің өлшемін басқарады"
           },
           {
             "letter": "C",
@@ -1925,7 +1925,7 @@
           },
           {
             "letter": "D",
-            "text": "close()"
+            "text": "Сигналдар мен слоттарды автоматты байланыстырады"
           }
         ],
         "correct": "C",
@@ -1939,15 +1939,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "deleteLater()"
+            "text": "QListWidget"
           },
           {
             "letter": "B",
-            "text": "QMainWindow"
+            "text": "QRadioButton"
           },
           {
             "letter": "C",
-            "text": "QVBoxLayout"
+            "text": "QSpinBox"
           },
           {
             "letter": "D",
@@ -1965,15 +1965,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "move()"
+            "text": "show()"
           },
           {
             "letter": "B",
-            "text": "QFormLayout"
+            "text": "update()"
           },
           {
             "letter": "C",
-            "text": "close()"
+            "text": "setParent()"
           },
           {
             "letter": "D",
@@ -1991,15 +1991,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "QTextEdit"
+            "text": "QHBoxLayout"
           },
           {
             "letter": "B",
-            "text": "QTableWidget"
+            "text": "QVBoxLayout"
           },
           {
             "letter": "C",
-            "text": "move()"
+            "text": "QFormLayout"
           },
           {
             "letter": "D",
@@ -2017,15 +2017,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "QMessageBox.warning()"
+            "text": "move(x, y)"
           },
           {
             "letter": "B",
-            "text": "setGeometry()"
+            "text": "resize(w, h)"
           },
           {
             "letter": "C",
-            "text": "currentText()"
+            "text": "setMinimumSize(w, h)"
           },
           {
             "letter": "D",
@@ -2043,15 +2043,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "QRadioButton"
+            "text": "show()"
           },
           {
             "letter": "B",
-            "text": "QMainWindow"
+            "text": "update()"
           },
           {
             "letter": "C",
-            "text": "QComboBox"
+            "text": "setParent()"
           },
           {
             "letter": "D",
@@ -2081,7 +2081,7 @@
           },
           {
             "letter": "D",
-            "text": "515"
+            "text": "511"
           }
         ],
         "correct": "B",
@@ -2156,15 +2156,15 @@
           },
           {
             "letter": "B",
-            "text": "ValueError"
+            "text": "bdf"
           },
           {
             "letter": "C",
-            "text": "return"
+            "text": "FDB"
           },
           {
             "letter": "D",
-            "text": "write()"
+            "text": "fdbx"
           }
         ],
         "correct": "A",
@@ -2182,15 +2182,15 @@
           },
           {
             "letter": "B",
-            "text": "TypeError"
+            "text": "pop(index) — берілген индекстегі элементті жояды"
           },
           {
             "letter": "C",
-            "text": "from random import randint"
+            "text": "clear() — тізімнің барлық элементін жояды"
           },
           {
             "letter": "D",
-            "text": "return"
+            "text": "del list[index] — индекстегі элементті жояды"
           }
         ],
         "correct": "A",
@@ -2208,11 +2208,11 @@
           },
           {
             "letter": "B",
-            "text": "15"
+            "text": "13"
           },
           {
             "letter": "C",
-            "text": "13"
+            "text": "10"
           },
           {
             "letter": "D",
@@ -2230,15 +2230,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "O(n log n)"
+            "text": "Дискреттілік"
           },
           {
             "letter": "B",
-            "text": "O(log n)"
+            "text": "Анықтылық"
           },
           {
             "letter": "C",
-            "text": "Дискреттілік"
+            "text": "Жалпылық"
           },
           {
             "letter": "D",
@@ -2256,15 +2256,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "Тіктөртбұрыш"
+            "text": "Дискреттілік"
           },
           {
             "letter": "B",
-            "text": "O(n log n)"
+            "text": "Анықтылық"
           },
           {
             "letter": "C",
-            "text": "O(n)"
+            "text": "Тіктөртбұрыш"
           },
           {
             "letter": "D",
@@ -2282,11 +2282,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "Нәтижелілік"
+            "text": "Дискреттілік"
           },
           {
             "letter": "B",
-            "text": "Жалпылық"
+            "text": "Анықтылық"
           },
           {
             "letter": "C",
@@ -2294,7 +2294,7 @@
           },
           {
             "letter": "D",
-            "text": "O(1)"
+            "text": "Жалпылық"
           }
         ],
         "correct": "C",
@@ -2364,15 +2364,15 @@
           },
           {
             "letter": "B",
-            "text": "O(n²)"
+            "text": "Дискреттілік"
           },
           {
             "letter": "C",
-            "text": "O(n log n)"
+            "text": "Анықтылық"
           },
           {
             "letter": "D",
-            "text": "Массив сұрыпталған болуы керек"
+            "text": "Жалпылық"
           }
         ],
         "correct": "A",
@@ -2394,7 +2394,7 @@
           },
           {
             "letter": "C",
-            "text": "6"
+            "text": "1"
           },
           {
             "letter": "D",
@@ -2416,11 +2416,11 @@
           },
           {
             "letter": "B",
-            "text": "7"
+            "text": "5"
           },
           {
             "letter": "C",
-            "text": "5"
+            "text": "2"
           },
           {
             "letter": "D",
@@ -2438,15 +2438,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "pickle.load()"
+            "text": "read()"
           },
           {
             "letter": "B",
-            "text": "list"
+            "text": "write()"
           },
           {
             "letter": "C",
-            "text": "len()"
+            "text": "seek()"
           },
           {
             "letter": "D",
@@ -2464,7 +2464,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "int"
+            "text": "dc"
           },
           {
             "letter": "B",
@@ -2472,11 +2472,11 @@
           },
           {
             "letter": "C",
-            "text": "O(n)"
+            "text": "CD"
           },
           {
             "letter": "D",
-            "text": "O(log n)"
+            "text": "cdx"
           }
         ],
         "correct": "B",
@@ -2490,11 +2490,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "pickle.load()"
+            "text": "кизруМ"
           },
           {
             "letter": "B",
-            "text": "O(n)"
+            "text": "МУРЗИК"
           },
           {
             "letter": "C",
@@ -2502,7 +2502,7 @@
           },
           {
             "letter": "D",
-            "text": "json.dumps()"
+            "text": "мурзикx"
           }
         ],
         "correct": "C",
@@ -2520,15 +2520,15 @@
           },
           {
             "letter": "B",
-            "text": "json.dumps()"
+            "text": "@staticmethod"
           },
           {
             "letter": "C",
-            "text": "break"
+            "text": "@classmethod"
           },
           {
             "letter": "D",
-            "text": "pass"
+            "text": "def method(cls):"
           }
         ],
         "correct": "A",
@@ -2542,15 +2542,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "bool"
+            "text": "import random"
           },
           {
             "letter": "B",
-            "text": "remove()"
+            "text": "from random import choice"
           },
           {
             "letter": "C",
-            "text": "pickle.dump()"
+            "text": "import datetime"
           },
           {
             "letter": "D",
@@ -2572,15 +2572,15 @@
           },
           {
             "letter": "B",
-            "text": "read()"
+            "text": "None"
           },
           {
             "letter": "C",
-            "text": "json.load()"
+            "text": "True"
           },
           {
             "letter": "D",
-            "text": "int"
+            "text": "False"
           }
         ],
         "correct": "A",
@@ -2598,15 +2598,15 @@
           },
           {
             "letter": "B",
-            "text": "sorted()"
+            "text": "price >= 100 AND price <= 500"
           },
           {
             "letter": "C",
-            "text": "O(log n)"
+            "text": "price IN (100, 500)"
           },
           {
             "letter": "D",
-            "text": "range()"
+            "text": "price > 100 AND price < 500"
           }
         ],
         "correct": "A",
@@ -2646,7 +2646,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "FULL JOIN"
+            "text": "SELECT"
           },
           {
             "letter": "B",
@@ -2658,7 +2658,7 @@
           },
           {
             "letter": "D",
-            "text": "CROSS JOIN"
+            "text": "DELETE"
           }
         ],
         "correct": "C",
@@ -2672,7 +2672,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "HAVING"
+            "text": "SELECT"
           },
           {
             "letter": "B",
@@ -2680,11 +2680,11 @@
           },
           {
             "letter": "C",
-            "text": "TRUNCATE TABLE"
+            "text": "UPDATE"
           },
           {
             "letter": "D",
-            "text": "COUNT(*)"
+            "text": "DELETE"
           }
         ],
         "correct": "B",
@@ -2698,11 +2698,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "UNIQUE"
+            "text": "SELECT"
           },
           {
             "letter": "B",
-            "text": "COUNT(*)"
+            "text": "UPDATE"
           },
           {
             "letter": "C",
@@ -2710,7 +2710,7 @@
           },
           {
             "letter": "D",
-            "text": "FULL JOIN"
+            "text": "DELETE"
           }
         ],
         "correct": "C",
@@ -2724,15 +2724,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "TRUNCATE TABLE"
+            "text": "fetchone() — бір жолды қайтарады"
           },
           {
             "letter": "B",
-            "text": "RIGHT JOIN"
+            "text": "fetchmany(n) — бірнеше жолды қайтарады"
           },
           {
             "letter": "C",
-            "text": "COMMIT"
+            "text": "execute() — SQL сұранысын орындайды"
           },
           {
             "letter": "D",
@@ -2776,15 +2776,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "TypeError"
+            "text": "COMMIT — транзакцияны бекітеді"
           },
           {
             "letter": "B",
-            "text": "dict"
+            "text": "SAVEPOINT — аралық нүкте орнатады"
           },
           {
             "letter": "C",
-            "text": "pass"
+            "text": "BEGIN — транзакцияны бастайды"
           },
           {
             "letter": "D",
@@ -2802,15 +2802,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "setText()"
+            "text": "QMainWindow"
           },
           {
             "letter": "B",
-            "text": "QPushButton"
+            "text": "QDialog"
           },
           {
             "letter": "C",
-            "text": "textChanged"
+            "text": "QFrame"
           },
           {
             "letter": "D",
@@ -2854,15 +2854,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "append()"
+            "text": "read()"
           },
           {
             "letter": "B",
-            "text": "extend()"
+            "text": "write()"
           },
           {
             "letter": "C",
-            "text": "pickle.load()"
+            "text": "seek()"
           },
           {
             "letter": "D",
@@ -2910,15 +2910,15 @@
           },
           {
             "letter": "B",
-            "text": "QFormLayout"
+            "text": "move(x, y)"
           },
           {
             "letter": "C",
-            "text": "QCheckBox"
+            "text": "resize(w, h)"
           },
           {
             "letter": "D",
-            "text": "QTableWidget"
+            "text": "setMinimumSize(w, h)"
           }
         ],
         "correct": "A",
@@ -2932,15 +2932,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "QComboBox"
+            "text": "A және B"
           },
           {
             "letter": "B",
-            "text": "textChanged"
+            "text": "B содан кейін A"
           },
           {
             "letter": "C",
-            "text": "setText()"
+            "text": "Ештеңе шығарылмайды"
           },
           {
             "letter": "D",
@@ -2984,11 +2984,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QDialog"
+            "text": "addWidget()"
           },
           {
             "letter": "B",
-            "text": "QPlainTextEdit"
+            "text": "addLayout()"
           },
           {
             "letter": "C",
@@ -2996,7 +2996,7 @@
           },
           {
             "letter": "D",
-            "text": "QComboBox"
+            "text": "layout()"
           }
         ],
         "correct": "C",
@@ -3010,7 +3010,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "QMainWindow"
+            "text": "QDoubleSpinBox"
           },
           {
             "letter": "B",
@@ -3018,11 +3018,11 @@
           },
           {
             "letter": "C",
-            "text": "setGeometry()"
+            "text": "QSlider"
           },
           {
             "letter": "D",
-            "text": "QMessageBox.warning()"
+            "text": "QDial"
           }
         ],
         "correct": "B",
@@ -3036,11 +3036,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "clicked"
+            "text": "setText()"
           },
           {
             "letter": "B",
-            "text": "resize()"
+            "text": "setIcon()"
           },
           {
             "letter": "C",
@@ -3048,7 +3048,7 @@
           },
           {
             "letter": "D",
-            "text": "QLabel"
+            "text": "setEnabled()"
           }
         ],
         "correct": "C",
@@ -3066,15 +3066,15 @@
           },
           {
             "letter": "B",
-            "text": "QMessageBox.information()"
+            "text": "keyReleaseEvent()"
           },
           {
             "letter": "C",
-            "text": "setText()"
+            "text": "mousePressEvent()"
           },
           {
             "letter": "D",
-            "text": "repaint()"
+            "text": "eventFilter()"
           }
         ],
         "correct": "A",
@@ -3088,7 +3088,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "close()"
+            "text": "Виджетті дереу қайта сызады"
           },
           {
             "letter": "B",
@@ -3096,11 +3096,11 @@
           },
           {
             "letter": "C",
-            "text": "QPushButton"
+            "text": "Виджетті жасырады"
           },
           {
             "letter": "D",
-            "text": "QPlainTextEdit"
+            "text": "Виджеттің өлшемін өзгертеді"
           }
         ],
         "correct": "B",
@@ -3149,15 +3149,15 @@
           },
           {
             "letter": "B",
-            "text": "lambda"
+            "text": "taolf"
           },
           {
             "letter": "C",
-            "text": "return"
+            "text": "FLOAT"
           },
           {
             "letter": "D",
-            "text": "O(n)"
+            "text": "floatx"
           }
         ],
         "correct": "A",
@@ -3171,15 +3171,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "set"
+            "text": "rorrEepyT"
           },
           {
             "letter": "B",
-            "text": "readline()"
+            "text": "TYPEERROR"
           },
           {
             "letter": "C",
-            "text": "continue"
+            "text": "typeerrorx"
           },
           {
             "letter": "D",
@@ -3201,7 +3201,7 @@
           },
           {
             "letter": "B",
-            "text": "3 3"
+            "text": "1 2"
           },
           {
             "letter": "C",
@@ -3209,7 +3209,7 @@
           },
           {
             "letter": "D",
-            "text": "1 2"
+            "text": "3 2"
           }
         ],
         "correct": "C",
@@ -3227,15 +3227,15 @@
           },
           {
             "letter": "B",
-            "text": "O(n)"
+            "text": "{}"
           },
           {
             "letter": "C",
-            "text": "dict"
+            "text": "{1, 2}"
           },
           {
             "letter": "D",
-            "text": "tuple"
+            "text": "{2, 4}"
           }
         ],
         "correct": "A",
@@ -3275,11 +3275,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "Циклдік алгоритм"
+            "text": "Дискреттілік"
           },
           {
             "letter": "B",
-            "text": "Нәтижелілік"
+            "text": "Анықтылық"
           },
           {
             "letter": "C",
@@ -3287,7 +3287,7 @@
           },
           {
             "letter": "D",
-            "text": "O(log n)"
+            "text": "Жалпылық"
           }
         ],
         "correct": "C",
@@ -3327,7 +3327,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "yield"
+            "text": "Итерация"
           },
           {
             "letter": "B",
@@ -3335,11 +3335,11 @@
           },
           {
             "letter": "C",
-            "text": "random.randint()"
+            "text": "Циклдік шақыру"
           },
           {
             "letter": "D",
-            "text": "json.dump()"
+            "text": "Полиморфизм"
           }
         ],
         "correct": "B",
@@ -3405,15 +3405,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "O(n)"
+            "text": "Дискреттілік"
           },
           {
             "letter": "B",
-            "text": "Түсініктілік"
+            "text": "Анықтылық"
           },
           {
             "letter": "C",
-            "text": "Циклдік алгоритм"
+            "text": "Жалпылық"
           },
           {
             "letter": "D",
@@ -3431,11 +3431,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "pop()"
+            "text": "[]"
           },
           {
             "letter": "B",
-            "text": "try/except"
+            "text": "[2, 4, 6]"
           },
           {
             "letter": "C",
@@ -3443,7 +3443,7 @@
           },
           {
             "letter": "D",
-            "text": "O(1)"
+            "text": "pop()"
           }
         ],
         "correct": "C",
@@ -3483,7 +3483,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "append()"
+            "text": "datetime.date.today()"
           },
           {
             "letter": "B",
@@ -3491,11 +3491,11 @@
           },
           {
             "letter": "C",
-            "text": "O(n²)"
+            "text": "datetime.datetime.now()"
           },
           {
             "letter": "D",
-            "text": "with open()"
+            "text": "time.time()"
           }
         ],
         "correct": "B",
@@ -3509,15 +3509,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "6"
-          },
-          {
-            "letter": "B",
             "text": "2"
           },
           {
-            "letter": "C",
+            "letter": "B",
             "text": "1"
+          },
+          {
+            "letter": "C",
+            "text": "4"
           },
           {
             "letter": "D",
@@ -3535,7 +3535,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "append()"
+            "text": "rorrEepyT"
           },
           {
             "letter": "B",
@@ -3543,11 +3543,11 @@
           },
           {
             "letter": "C",
-            "text": "finally"
+            "text": "TYPEERROR"
           },
           {
             "letter": "D",
-            "text": "random.randint()"
+            "text": "typeerrorx"
           }
         ],
         "correct": "B",
@@ -3561,11 +3561,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "import random"
+            "text": "type(obj) is A"
           },
           {
             "letter": "B",
-            "text": "append()"
+            "text": "issubclass(type(obj), A)"
           },
           {
             "letter": "C",
@@ -3573,7 +3573,7 @@
           },
           {
             "letter": "D",
-            "text": "readline()"
+            "text": "type(obj).__name__ == \"A\""
           }
         ],
         "correct": "C",
@@ -3639,7 +3639,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "try/except"
+            "text": "ORDER BY price ASC LIMIT 5"
           },
           {
             "letter": "B",
@@ -3647,11 +3647,11 @@
           },
           {
             "letter": "C",
-            "text": "O(n²)"
+            "text": "ORDER BY price DESC"
           },
           {
             "letter": "D",
-            "text": "remove()"
+            "text": "MAX(price) LIMIT 5"
           }
         ],
         "correct": "B",
@@ -3769,11 +3769,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "FOREIGN KEY"
+            "text": "SELECT"
           },
           {
             "letter": "B",
-            "text": "TRUNCATE TABLE"
+            "text": "UPDATE"
           },
           {
             "letter": "C",
@@ -3781,7 +3781,7 @@
           },
           {
             "letter": "D",
-            "text": "CROSS JOIN"
+            "text": "DELETE"
           }
         ],
         "correct": "C",
@@ -3795,11 +3795,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "UNIQUE"
+            "text": "conn.rollback()"
           },
           {
             "letter": "B",
-            "text": "RIGHT JOIN"
+            "text": "conn.close()"
           },
           {
             "letter": "C",
@@ -3807,7 +3807,7 @@
           },
           {
             "letter": "D",
-            "text": "?"
+            "text": "conn.execute()"
           }
         ],
         "correct": "C",
@@ -3825,15 +3825,15 @@
           },
           {
             "letter": "B",
-            "text": "AVG()"
+            "text": "conn.rollback()"
           },
           {
             "letter": "C",
-            "text": "FOREIGN KEY"
+            "text": "conn.close()"
           },
           {
             "letter": "D",
-            "text": "UPDATE"
+            "text": "conn.execute()"
           }
         ],
         "correct": "A",
@@ -3851,15 +3851,15 @@
           },
           {
             "letter": "B",
-            "text": "QLabel"
+            "text": "addWidget()"
           },
           {
             "letter": "C",
-            "text": "QFormLayout"
+            "text": "setLayout()"
           },
           {
             "letter": "D",
-            "text": "setGeometry()"
+            "text": "takeAt()"
           }
         ],
         "correct": "A",
@@ -3873,11 +3873,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QVBoxLayout"
+            "text": "QTextEdit"
           },
           {
             "letter": "B",
-            "text": "QMainWindow"
+            "text": "QLineEdit"
           },
           {
             "letter": "C",
@@ -3885,7 +3885,7 @@
           },
           {
             "letter": "D",
-            "text": "QHBoxLayout"
+            "text": "QTextBrowser"
           }
         ],
         "correct": "C",
@@ -3899,7 +3899,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "QLabel"
+            "text": "show()"
           },
           {
             "letter": "B",
@@ -3907,11 +3907,11 @@
           },
           {
             "letter": "C",
-            "text": "quit()"
+            "text": "update()"
           },
           {
             "letter": "D",
-            "text": "QVBoxLayout"
+            "text": "setParent()"
           }
         ],
         "correct": "B",
@@ -3925,15 +3925,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "deleteLater()"
+            "text": "Виджеттерді орналастыру тәсілі"
           },
           {
             "letter": "B",
-            "text": "quit()"
+            "text": "Терезелер арасындағы мұрагерлік механизмі"
           },
           {
             "letter": "C",
-            "text": "QMessageBox.information()"
+            "text": "Оқиғаларды кезекпен өңдеу алгоритмі"
           },
           {
             "letter": "D",
@@ -3955,15 +3955,15 @@
           },
           {
             "letter": "B",
-            "text": "update()"
+            "text": "toggled"
           },
           {
             "letter": "C",
-            "text": "QListWidget"
+            "text": "clicked"
           },
           {
             "letter": "D",
-            "text": "close()"
+            "text": "pressed"
           }
         ],
         "correct": "A",
@@ -3981,15 +3981,15 @@
           },
           {
             "letter": "B",
-            "text": "deleteLater()"
-          },
-          {
-            "letter": "C",
             "text": "show()"
           },
           {
+            "letter": "C",
+            "text": "update()"
+          },
+          {
             "letter": "D",
-            "text": "resize()"
+            "text": "setParent()"
           }
         ],
         "correct": "A",
@@ -4003,7 +4003,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "quit()"
+            "text": "QHBoxLayout"
           },
           {
             "letter": "B",
@@ -4011,11 +4011,11 @@
           },
           {
             "letter": "C",
-            "text": "QPlainTextEdit"
+            "text": "QGridLayout"
           },
           {
             "letter": "D",
-            "text": "QListWidget"
+            "text": "QFormLayout"
           }
         ],
         "correct": "B",
@@ -4029,15 +4029,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "quit()"
+            "text": "move(x, y)"
           },
           {
             "letter": "B",
-            "text": "setGeometry()"
+            "text": "resize(w, h)"
           },
           {
             "letter": "C",
-            "text": "update()"
+            "text": "setMinimumSize(w, h)"
           },
           {
             "letter": "D",
@@ -4059,15 +4059,15 @@
           },
           {
             "letter": "B",
-            "text": "resize()"
+            "text": "show()"
           },
           {
             "letter": "C",
-            "text": "QApplication"
+            "text": "update()"
           },
           {
             "letter": "D",
-            "text": "QMessageBox.warning()"
+            "text": "setParent()"
           }
         ],
         "correct": "A",
@@ -4085,15 +4085,15 @@
           },
           {
             "letter": "B",
-            "text": "QMessageBox.warning()"
+            "text": "toHtml()"
           },
           {
             "letter": "C",
-            "text": "show()"
+            "text": "textCursor()"
           },
           {
             "letter": "D",
-            "text": "QMainWindow"
+            "text": "setPlainText()"
           }
         ],
         "correct": "A",
@@ -4107,11 +4107,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QGridLayout"
+            "text": "show()"
           },
           {
             "letter": "B",
-            "text": "QPlainTextEdit"
+            "text": "update()"
           },
           {
             "letter": "C",
@@ -4119,7 +4119,7 @@
           },
           {
             "letter": "D",
-            "text": "QComboBox"
+            "text": "setParent()"
           }
         ],
         "correct": "C",
@@ -4133,15 +4133,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "QHBoxLayout"
+            "text": "Терезе жабылады"
           },
           {
             "letter": "B",
-            "text": "text()"
+            "text": "Виджет жойылады"
           },
           {
             "letter": "C",
-            "text": "QTableWidget"
+            "text": "Виджет экраннан уақытша алынады және объект сақталады"
           },
           {
             "letter": "D",
@@ -4159,11 +4159,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "18"
+            "text": "16"
           },
           {
             "letter": "B",
-            "text": "16"
+            "text": "17"
           },
           {
             "letter": "C",
@@ -4171,7 +4171,7 @@
           },
           {
             "letter": "D",
-            "text": "17"
+            "text": "13"
           }
         ],
         "correct": "C",
@@ -4202,7 +4202,7 @@
           },
           {
             "letter": "D",
-            "text": "15.5"
+            "text": "13.5"
           }
         ],
         "correct": "C",
@@ -4216,15 +4216,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "11"
-          },
-          {
-            "letter": "B",
             "text": "6"
           },
           {
-            "letter": "C",
+            "letter": "B",
             "text": "7"
+          },
+          {
+            "letter": "C",
+            "text": "9"
           },
           {
             "letter": "D",
@@ -4280,7 +4280,7 @@
           },
           {
             "letter": "D",
-            "text": "3"
+            "text": "-2"
           }
         ],
         "correct": "A",
@@ -4320,15 +4320,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "O(n log n)"
+            "text": "Дискреттілік"
           },
           {
             "letter": "B",
-            "text": "O(n)"
+            "text": "Анықтылық"
           },
           {
             "letter": "C",
-            "text": "Циклдік алгоритм"
+            "text": "Жалпылық"
           },
           {
             "letter": "D",
@@ -4372,22 +4372,22 @@
         "options": [
           {
             "letter": "A",
-            "text": "Тіктөртбұрыш"
+            "text": "Ромб — шартты тексеру блогы"
           },
           {
             "letter": "B",
-            "text": "Нұсқа A"
+            "text": "Алтыбұрыш — дайындау блогы"
           },
           {
             "letter": "C",
-            "text": "Ромб"
+            "text": "Тіктөртбұрыш — процесс блогы"
           },
           {
             "letter": "D",
-            "text": "Көпіршікпен сұрыптау"
+            "text": "Параллелограмм — енгізу/шығару блогы"
           }
         ],
-        "correct": null,
+        "correct": "B",
         "status": "needs_review"
       },
       {
@@ -4424,11 +4424,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "4"
+            "text": "Массив элементтері бірегей болуы керек"
           },
           {
             "letter": "B",
-            "text": "3"
+            "text": "Массив кері ретпен сұрыпталуы керек"
           },
           {
             "letter": "C",
@@ -4436,7 +4436,7 @@
           },
           {
             "letter": "D",
-            "text": "0"
+            "text": "Іздеу тек байланысқан тізімде орындалады"
           }
         ],
         "correct": "C",
@@ -4450,7 +4450,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "Тармақталған алгоритм"
+            "text": "Массив элементтері бірегей болуы керек"
           },
           {
             "letter": "B",
@@ -4458,11 +4458,11 @@
           },
           {
             "letter": "C",
-            "text": "Эллипс"
+            "text": "Массив кері ретпен сұрыпталуы керек"
           },
           {
             "letter": "D",
-            "text": "Циклдік алгоритм"
+            "text": "Іздеу тек байланысқан тізімде орындалады"
           }
         ],
         "correct": "B",
@@ -4488,7 +4488,7 @@
           },
           {
             "letter": "D",
-            "text": "11"
+            "text": "7"
           }
         ],
         "correct": "C",
@@ -4502,11 +4502,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "13"
+            "text": "12"
           },
           {
             "letter": "B",
-            "text": "12"
+            "text": "11"
           },
           {
             "letter": "C",
@@ -4514,7 +4514,7 @@
           },
           {
             "letter": "D",
-            "text": "11"
+            "text": "8"
           }
         ],
         "correct": "C",
@@ -4558,15 +4558,15 @@
           },
           {
             "letter": "B",
-            "text": "map()"
+            "text": "\"r\" — мәтіндік оқу режимі"
           },
           {
             "letter": "C",
-            "text": "pass"
+            "text": "\"wb\" — екілік жазу режимі"
           },
           {
             "letter": "D",
-            "text": "int"
+            "text": "\"ab\" — екілік соңына қосу режимі"
           }
         ],
         "correct": "A",
@@ -4584,15 +4584,15 @@
           },
           {
             "letter": "B",
-            "text": "json.dump()"
+            "text": "Parent.method() — self аргументінсіз шақыру"
           },
           {
             "letter": "C",
-            "text": "with open()"
+            "text": "self.method() — ағымдағы әдісті қайта шақыру"
           },
           {
             "letter": "D",
-            "text": "O(log n)"
+            "text": "Child.method(self) — ұрпақ класындағы әдісті шақыру"
           }
         ],
         "correct": "A",
@@ -4606,11 +4606,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "6"
+            "text": "5"
           },
           {
             "letter": "B",
-            "text": "5"
+            "text": "1"
           },
           {
             "letter": "C",
@@ -4618,7 +4618,7 @@
           },
           {
             "letter": "D",
-            "text": "1"
+            "text": "2"
           }
         ],
         "correct": "C",
@@ -4632,15 +4632,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "bool"
+            "text": "pickle.load(obj, f) объектіні файлдан оқиды"
           },
           {
             "letter": "B",
-            "text": "from random import randint"
+            "text": "pickle.dumps(obj) байттарды қайтарады"
           },
           {
             "letter": "C",
-            "text": "random.randint()"
+            "text": "json.dump(obj, f) JSON форматына жазады"
           },
           {
             "letter": "D",
@@ -4658,11 +4658,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "str"
+            "text": "tsil"
           },
           {
             "letter": "B",
-            "text": "insert()"
+            "text": "LIST"
           },
           {
             "letter": "C",
@@ -4670,7 +4670,7 @@
           },
           {
             "letter": "D",
-            "text": "pickle.load()"
+            "text": "listx"
           }
         ],
         "correct": "C",
@@ -4684,11 +4684,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "len()"
+            "text": "conn.rollback()"
           },
           {
             "letter": "B",
-            "text": "O(log n)"
+            "text": "conn.close()"
           },
           {
             "letter": "C",
@@ -4696,7 +4696,7 @@
           },
           {
             "letter": "D",
-            "text": "write()"
+            "text": "conn.execute()"
           }
         ],
         "correct": "C",
@@ -4762,7 +4762,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "WHERE"
+            "text": "Кестедегі жолдарды сұрыптау үшін"
           },
           {
             "letter": "B",
@@ -4770,11 +4770,11 @@
           },
           {
             "letter": "C",
-            "text": "CROSS JOIN"
+            "text": "Басқа кестемен байланысты автоматты құру үшін"
           },
           {
             "letter": "D",
-            "text": "COMMIT"
+            "text": "Бағандағы мәндерді бірдей ету үшін"
           }
         ],
         "correct": "B",
@@ -4792,15 +4792,15 @@
           },
           {
             "letter": "B",
-            "text": "import random"
+            "text": "INSERT орындалады, бірақ қайталанатын мән өткізіледі"
           },
           {
             "letter": "C",
-            "text": "readline()"
+            "text": "Жаңа жол автоматты түрде жаңартылады"
           },
           {
             "letter": "D",
-            "text": "enumerate()"
+            "text": "NULL мәні автоматты түрде жазылады"
           }
         ],
         "correct": "A",
@@ -4814,11 +4814,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "UNIQUE"
+            "text": "SELECT"
           },
           {
             "letter": "B",
-            "text": "DISTINCT"
+            "text": "UPDATE"
           },
           {
             "letter": "C",
@@ -4826,7 +4826,7 @@
           },
           {
             "letter": "D",
-            "text": "GROUP BY"
+            "text": "DELETE"
           }
         ],
         "correct": "C",
@@ -4840,15 +4840,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "COMMIT"
+            "text": "SELECT"
           },
           {
             "letter": "B",
-            "text": "FOREIGN KEY"
+            "text": "UPDATE"
           },
           {
             "letter": "C",
-            "text": "LIKE"
+            "text": "DELETE"
           },
           {
             "letter": "D",
@@ -4866,15 +4866,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "O(n²)"
+            "text": "conn.commit()"
           },
           {
             "letter": "B",
-            "text": "tuple"
+            "text": "conn.close()"
           },
           {
             "letter": "C",
-            "text": "lambda"
+            "text": "cursor.rollback()"
           },
           {
             "letter": "D",
@@ -4892,7 +4892,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "close()"
+            "text": "мелӘ"
           },
           {
             "letter": "B",
@@ -4900,11 +4900,11 @@
           },
           {
             "letter": "C",
-            "text": "setText()"
+            "text": "ӘЛЕМ"
           },
           {
             "letter": "D",
-            "text": "text()"
+            "text": "әлемx"
           }
         ],
         "correct": "B",
@@ -4922,15 +4922,15 @@
           },
           {
             "letter": "B",
-            "text": "QRadioButton"
+            "text": "QWidget"
           },
           {
             "letter": "C",
-            "text": "quit()"
+            "text": "QDialog"
           },
           {
             "letter": "D",
-            "text": "QTextEdit"
+            "text": "QFrame"
           }
         ],
         "correct": "A",
@@ -4944,15 +4944,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "QRadioButton"
+            "text": "move(x, y)"
           },
           {
             "letter": "B",
-            "text": "exec_()"
+            "text": "resize(w, h)"
           },
           {
             "letter": "C",
-            "text": "QHBoxLayout"
+            "text": "setMinimumSize(w, h)"
           },
           {
             "letter": "D",
@@ -4970,7 +4970,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "resize()"
+            "text": "sliderMoved"
           },
           {
             "letter": "B",
@@ -4978,11 +4978,11 @@
           },
           {
             "letter": "C",
-            "text": "QCheckBox"
+            "text": "sliderPressed"
           },
           {
             "letter": "D",
-            "text": "QWidget"
+            "text": "rangeChanged"
           }
         ],
         "correct": "B",
@@ -4996,11 +4996,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QMessageBox.warning()"
+            "text": "setText()"
           },
           {
             "letter": "B",
-            "text": "QFormLayout"
+            "text": "clear()"
           },
           {
             "letter": "C",
@@ -5008,7 +5008,7 @@
           },
           {
             "letter": "D",
-            "text": "QMessageBox.information()"
+            "text": "toPlainText()"
           }
         ],
         "correct": "C",
@@ -5026,15 +5026,15 @@
           },
           {
             "letter": "B",
-            "text": "QTextEdit"
+            "text": "show()"
           },
           {
             "letter": "C",
-            "text": "exec_()"
+            "text": "update()"
           },
           {
             "letter": "D",
-            "text": "clicked"
+            "text": "setParent()"
           }
         ],
         "correct": "A",
@@ -5048,11 +5048,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "sorted()"
+            "text": "read()"
           },
           {
             "letter": "B",
-            "text": "bool"
+            "text": "write()"
           },
           {
             "letter": "C",
@@ -5060,7 +5060,7 @@
           },
           {
             "letter": "D",
-            "text": "json.dumps()"
+            "text": "seek()"
           }
         ],
         "correct": "C",
@@ -5078,15 +5078,15 @@
           },
           {
             "letter": "B",
-            "text": "O(1)"
+            "text": "Тек мәтіндік жол"
           },
           {
             "letter": "C",
-            "text": "continue"
+            "text": "QLineEdit объектісі"
           },
           {
             "letter": "D",
-            "text": "O(n)"
+            "text": "(бүтін сан, растау жалаушасы)"
           }
         ],
         "correct": "A",
@@ -5104,15 +5104,15 @@
           },
           {
             "letter": "B",
-            "text": "text()"
+            "text": "move(x, y)"
           },
           {
             "letter": "C",
-            "text": "QMessageBox.information()"
+            "text": "resize(w, h)"
           },
           {
             "letter": "D",
-            "text": "repaint()"
+            "text": "setMinimumSize(w, h)"
           }
         ],
         "correct": "A",
@@ -5126,7 +5126,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "WHERE"
+            "text": "SELECT"
           },
           {
             "letter": "B",
@@ -5134,11 +5134,11 @@
           },
           {
             "letter": "C",
-            "text": "DELETE"
+            "text": "UPDATE"
           },
           {
             "letter": "D",
-            "text": "BETWEEN"
+            "text": "DELETE"
           }
         ],
         "correct": "B",
@@ -5182,15 +5182,15 @@
           },
           {
             "letter": "B",
-            "text": "QWidget"
+            "text": "Терезені жасырады, бірақ жабу оқиғасын шақырмайды"
           },
           {
             "letter": "C",
-            "text": "QMainWindow"
+            "text": "Қосымшаның барлық терезесін жабады"
           },
           {
             "letter": "D",
-            "text": "QHBoxLayout"
+            "text": "Виджетті жадтан бірден жояды"
           }
         ],
         "correct": "A",
@@ -5235,7 +5235,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "3 3"
+            "text": "2 4"
           },
           {
             "letter": "B",
@@ -5243,11 +5243,11 @@
           },
           {
             "letter": "C",
-            "text": "2 4"
+            "text": "4 4"
           },
           {
             "letter": "D",
-            "text": "4 4"
+            "text": "3 5"
           }
         ],
         "correct": "B",
@@ -5265,15 +5265,15 @@
           },
           {
             "letter": "B",
-            "text": "7"
-          },
-          {
-            "letter": "C",
             "text": "5"
           },
           {
-            "letter": "D",
+            "letter": "C",
             "text": "6"
+          },
+          {
+            "letter": "D",
+            "text": "2"
           }
         ],
         "correct": "A",
@@ -5291,15 +5291,15 @@
           },
           {
             "letter": "B",
-            "text": "list"
+            "text": "olleH"
           },
           {
             "letter": "C",
-            "text": "O(n²)"
+            "text": "HELLO"
           },
           {
             "letter": "D",
-            "text": "from random import randint"
+            "text": "hellox"
           }
         ],
         "correct": "A",
@@ -5313,11 +5313,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "return"
+            "text": "None"
           },
           {
             "letter": "B",
-            "text": "O(n²)"
+            "text": "0"
           },
           {
             "letter": "C",
@@ -5325,7 +5325,7 @@
           },
           {
             "letter": "D",
-            "text": "list"
+            "text": "TypeError"
           }
         ],
         "correct": "C",
@@ -5343,15 +5343,15 @@
           },
           {
             "letter": "B",
-            "text": "sort()"
+            "text": "[]"
           },
           {
             "letter": "C",
-            "text": "O(n)"
+            "text": "[1, 2]"
           },
           {
             "letter": "D",
-            "text": "None"
+            "text": "[2, 4, 6]"
           }
         ],
         "correct": "A",
@@ -5369,15 +5369,15 @@
           },
           {
             "letter": "B",
-            "text": "Сызықтық алгоритм"
+            "text": "Дискреттілік"
           },
           {
             "letter": "C",
-            "text": "Тіктөртбұрыш"
+            "text": "Анықтылық"
           },
           {
             "letter": "D",
-            "text": "O(n log n)"
+            "text": "Жалпылық"
           }
         ],
         "correct": "A",
@@ -5391,15 +5391,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "O(n)"
-          },
-          {
-            "letter": "B",
             "text": "Дискреттілік"
           },
           {
+            "letter": "B",
+            "text": "Анықтылық"
+          },
+          {
             "letter": "C",
-            "text": "O(log n)"
+            "text": "Жалпылық"
           },
           {
             "letter": "D",
@@ -5417,7 +5417,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "Көпіршікпен сұрыптау"
+            "text": "Дискреттілік"
           },
           {
             "letter": "B",
@@ -5425,11 +5425,11 @@
           },
           {
             "letter": "C",
-            "text": "Таңдау арқылы сұрыптау"
+            "text": "Анықтылық"
           },
           {
             "letter": "D",
-            "text": "O(n)"
+            "text": "Жалпылық"
           }
         ],
         "correct": "B",
@@ -5443,7 +5443,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "O(log n)"
+            "text": "Дискреттілік"
           },
           {
             "letter": "B",
@@ -5451,11 +5451,11 @@
           },
           {
             "letter": "C",
-            "text": "Дискреттілік"
+            "text": "Анықтылық"
           },
           {
             "letter": "D",
-            "text": "Массив сұрыпталмаған болуы керек"
+            "text": "Жалпылық"
           }
         ],
         "correct": "B",
@@ -5555,11 +5555,11 @@
           },
           {
             "letter": "C",
-            "text": "27"
+            "text": "26"
           },
           {
             "letter": "D",
-            "text": "26"
+            "text": "23"
           }
         ],
         "correct": "A",
@@ -5573,7 +5573,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "int"
+            "text": "random.choice()"
           },
           {
             "letter": "B",
@@ -5581,11 +5581,11 @@
           },
           {
             "letter": "C",
-            "text": "json.load()"
+            "text": "random.shuffle()"
           },
           {
             "letter": "D",
-            "text": "random.randint()"
+            "text": "random.sample()"
           }
         ],
         "correct": "B",
@@ -5599,7 +5599,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "try/except"
+            "text": "Файлды жабады"
           },
           {
             "letter": "B",
@@ -5607,11 +5607,11 @@
           },
           {
             "letter": "C",
-            "text": "tuple"
+            "text": "Файлдың соңына өтеді"
           },
           {
             "letter": "D",
-            "text": "remove()"
+            "text": "Файлды қайта ашады"
           }
         ],
         "correct": "B",
@@ -5625,7 +5625,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "enumerate()"
+            "text": "{}"
           },
           {
             "letter": "B",
@@ -5633,11 +5633,11 @@
           },
           {
             "letter": "C",
-            "text": "random.randint()"
+            "text": "{1, 2}"
           },
           {
             "letter": "D",
-            "text": "O(1)"
+            "text": "{2, 4}"
           }
         ],
         "correct": "B",
@@ -5651,11 +5651,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "filter()"
+            "text": "Инкапсуляция"
           },
           {
             "letter": "B",
-            "text": "O(log n)"
+            "text": "Полиморфизм"
           },
           {
             "letter": "C",
@@ -5663,7 +5663,7 @@
           },
           {
             "letter": "D",
-            "text": "json.dumps()"
+            "text": "Абстракция"
           }
         ],
         "correct": "C",
@@ -5677,11 +5677,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "54"
+            "text": "49"
           },
           {
             "letter": "B",
-            "text": "49"
+            "text": "53"
           },
           {
             "letter": "C",
@@ -5689,7 +5689,7 @@
           },
           {
             "letter": "D",
-            "text": "53"
+            "text": "50"
           }
         ],
         "correct": "C",
@@ -5703,7 +5703,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "len()"
+            "text": "newline=\"\\n\""
           },
           {
             "letter": "B",
@@ -5711,11 +5711,11 @@
           },
           {
             "letter": "C",
-            "text": "import random"
+            "text": "encoding=\"utf-8\""
           },
           {
             "letter": "D",
-            "text": "range()"
+            "text": "errors=\"ignore\""
           }
         ],
         "correct": "B",
@@ -5781,11 +5781,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "with open()"
+            "text": "name LIKE '%Ас'"
           },
           {
             "letter": "B",
-            "text": "O(1)"
+            "text": "name = 'Ас%'"
           },
           {
             "letter": "C",
@@ -5793,7 +5793,7 @@
           },
           {
             "letter": "D",
-            "text": "map()"
+            "text": "name IN ('Ас%')"
           }
         ],
         "correct": "C",
@@ -5807,7 +5807,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "FULL JOIN"
+            "text": "SELECT"
           },
           {
             "letter": "B",
@@ -5819,7 +5819,7 @@
           },
           {
             "letter": "D",
-            "text": "INSERT"
+            "text": "DELETE"
           }
         ],
         "correct": "B",
@@ -5837,15 +5837,15 @@
           },
           {
             "letter": "B",
-            "text": "COUNT(*)"
+            "text": "SELECT"
           },
           {
             "letter": "C",
-            "text": "WHERE"
+            "text": "UPDATE"
           },
           {
             "letter": "D",
-            "text": "FULL JOIN"
+            "text": "DELETE"
           }
         ],
         "correct": "A",
@@ -5859,7 +5859,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "LIMIT"
+            "text": "SELECT"
           },
           {
             "letter": "B",
@@ -5867,11 +5867,11 @@
           },
           {
             "letter": "C",
-            "text": "COUNT(*)"
+            "text": "UPDATE"
           },
           {
             "letter": "D",
-            "text": "RIGHT JOIN"
+            "text": "DELETE"
           }
         ],
         "correct": "B",
@@ -5885,11 +5885,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "MAX()"
+            "text": "conn.rollback()"
           },
           {
             "letter": "B",
-            "text": "CROSS JOIN"
+            "text": "conn.close()"
           },
           {
             "letter": "C",
@@ -5897,7 +5897,7 @@
           },
           {
             "letter": "D",
-            "text": "IS NULL"
+            "text": "conn.execute()"
           }
         ],
         "correct": "C",
@@ -5911,7 +5911,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "COMMIT"
+            "text": "SELECT"
           },
           {
             "letter": "B",
@@ -5919,11 +5919,11 @@
           },
           {
             "letter": "C",
-            "text": "FOREIGN KEY"
+            "text": "UPDATE"
           },
           {
             "letter": "D",
-            "text": "UPDATE"
+            "text": "DELETE"
           }
         ],
         "correct": "B",
@@ -5941,15 +5941,15 @@
           },
           {
             "letter": "B",
-            "text": "clicked"
+            "text": "close()"
           },
           {
             "letter": "C",
-            "text": "QVBoxLayout"
+            "text": "setVisible(False)"
           },
           {
             "letter": "D",
-            "text": "quit()"
+            "text": "showMinimized()"
           }
         ],
         "correct": "A",
@@ -5963,15 +5963,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "close()"
+            "text": "QPushButton(\"Сақтау\")"
           },
           {
             "letter": "B",
-            "text": "QHBoxLayout"
+            "text": "QLabel(\"Сақтау\", win)"
           },
           {
             "letter": "C",
-            "text": "QWidget"
+            "text": "QAction(\"Сақтау\", win)"
           },
           {
             "letter": "D",
@@ -5989,11 +5989,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "move()"
+            "text": "setText()"
           },
           {
             "letter": "B",
-            "text": "QMainWindow"
+            "text": "clear()"
           },
           {
             "letter": "C",
@@ -6001,7 +6001,7 @@
           },
           {
             "letter": "D",
-            "text": "QHBoxLayout"
+            "text": "toPlainText()"
           }
         ],
         "correct": "C",
@@ -6015,7 +6015,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "QApplication"
+            "text": "move(x, y)"
           },
           {
             "letter": "B",
@@ -6023,11 +6023,11 @@
           },
           {
             "letter": "C",
-            "text": "QComboBox"
+            "text": "resize(w, h)"
           },
           {
             "letter": "D",
-            "text": "QGridLayout"
+            "text": "setMinimumSize(w, h)"
           }
         ],
         "correct": "B",
@@ -6041,7 +6041,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "QMessageBox.warning()"
+            "text": "move(x, y)"
           },
           {
             "letter": "B",
@@ -6049,11 +6049,11 @@
           },
           {
             "letter": "C",
-            "text": "QApplication"
+            "text": "resize(w, h)"
           },
           {
             "letter": "D",
-            "text": "QPushButton"
+            "text": "setMinimumSize(w, h)"
           }
         ],
         "correct": "B",
@@ -6067,11 +6067,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QMainWindow"
+            "text": "setText()"
           },
           {
             "letter": "B",
-            "text": "update()"
+            "text": "setIcon()"
           },
           {
             "letter": "C",
@@ -6079,7 +6079,7 @@
           },
           {
             "letter": "D",
-            "text": "repaint()"
+            "text": "setEnabled()"
           }
         ],
         "correct": "C",
@@ -6093,15 +6093,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "Параллелограмм"
+            "text": "QWidget"
           },
           {
             "letter": "B",
-            "text": "O(log n)"
+            "text": "QMainWindow"
           },
           {
             "letter": "C",
-            "text": "O(n)"
+            "text": "QDialog"
           },
           {
             "letter": "D",
@@ -6119,7 +6119,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "quit()"
+            "text": "show()"
           },
           {
             "letter": "B",
@@ -6127,11 +6127,11 @@
           },
           {
             "letter": "C",
-            "text": "QMainWindow"
+            "text": "update()"
           },
           {
             "letter": "D",
-            "text": "QVBoxLayout"
+            "text": "setParent()"
           }
         ],
         "correct": "B",
@@ -6149,15 +6149,15 @@
           },
           {
             "letter": "B",
-            "text": "QMainWindow"
+            "text": "show()"
           },
           {
             "letter": "C",
-            "text": "QTextEdit"
+            "text": "update()"
           },
           {
             "letter": "D",
-            "text": "QWidget"
+            "text": "setParent()"
           }
         ],
         "correct": "A",
@@ -6175,15 +6175,15 @@
           },
           {
             "letter": "B",
-            "text": "QHBoxLayout"
+            "text": "QDateEdit"
           },
           {
             "letter": "C",
-            "text": "QMessageBox.warning()"
+            "text": "QDateTimeEdit"
           },
           {
             "letter": "D",
-            "text": "update()"
+            "text": "QTimeEdit"
           }
         ],
         "correct": "A",
@@ -6201,15 +6201,15 @@
           },
           {
             "letter": "B",
-            "text": "QDialog"
+            "text": "update()"
           },
           {
             "letter": "C",
-            "text": "currentText()"
+            "text": "show()"
           },
           {
             "letter": "D",
-            "text": "update()"
+            "text": "setParent()"
           }
         ],
         "correct": "A",
@@ -6223,15 +6223,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "move()"
+            "text": "setText()"
           },
           {
             "letter": "B",
-            "text": "QComboBox"
+            "text": "setIcon()"
           },
           {
             "letter": "C",
-            "text": "QDialog"
+            "text": "setEnabled()"
           },
           {
             "letter": "D",
@@ -6280,15 +6280,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "range()"
+            "text": "None"
           },
           {
             "letter": "B",
-            "text": "extend()"
+            "text": "0"
           },
           {
             "letter": "C",
-            "text": "map()"
+            "text": "TypeError"
           },
           {
             "letter": "D",
@@ -6332,11 +6332,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "set"
+            "text": "enoN"
           },
           {
             "letter": "B",
-            "text": "pickle.dump()"
+            "text": "NONE"
           },
           {
             "letter": "C",
@@ -6344,7 +6344,7 @@
           },
           {
             "letter": "D",
-            "text": "ValueError"
+            "text": "nonex"
           }
         ],
         "correct": "C",
@@ -6362,15 +6362,15 @@
           },
           {
             "letter": "B",
-            "text": "O(n)"
+            "text": "None"
           },
           {
             "letter": "C",
-            "text": "pop()"
+            "text": "0"
           },
           {
             "letter": "D",
-            "text": "map()"
+            "text": "TypeError"
           }
         ],
         "correct": "A",
@@ -6440,18 +6440,18 @@
           },
           {
             "letter": "B",
-            "text": "Ромб"
+            "text": "Дискреттілік"
           },
           {
             "letter": "C",
-            "text": "O(1)"
+            "text": "Анықтылық"
           },
           {
             "letter": "D",
-            "text": "Таңдау арқылы сұрыптау"
+            "text": "Жалпылық"
           }
         ],
-        "correct": null,
+        "correct": "A",
         "status": "needs_review"
       },
       {
@@ -6466,15 +6466,15 @@
           },
           {
             "letter": "B",
-            "text": "O(n log n)"
+            "text": "Алдын ала шартты цикл"
           },
           {
             "letter": "C",
-            "text": "Тармақталған алгоритм"
+            "text": "Параметрлі цикл"
           },
           {
             "letter": "D",
-            "text": "Сызықтық алгоритм"
+            "text": "Тармақталған алгоритм"
           }
         ],
         "correct": "A",
@@ -6540,15 +6540,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "O(1)"
+            "text": "Дискреттілік"
           },
           {
             "letter": "B",
-            "text": "Көпіршікпен сұрыптау"
+            "text": "Анықтылық"
           },
           {
             "letter": "C",
-            "text": "O(n)"
+            "text": "Жалпылық"
           },
           {
             "letter": "D",
@@ -6566,15 +6566,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "random.randint()"
+            "text": "(1, 2)"
           },
           {
             "letter": "B",
-            "text": "yield"
+            "text": "(2, 1)"
           },
           {
             "letter": "C",
-            "text": "enumerate()"
+            "text": "()"
           },
           {
             "letter": "D",
@@ -6644,7 +6644,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "None"
+            "text": "\"w\""
           },
           {
             "letter": "B",
@@ -6652,11 +6652,11 @@
           },
           {
             "letter": "C",
-            "text": "bool"
+            "text": "\"a\""
           },
           {
             "letter": "D",
-            "text": "json.dump()"
+            "text": "\"r\""
           }
         ],
         "correct": "B",
@@ -6696,11 +6696,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "int"
+            "text": "__init__()"
           },
           {
             "letter": "B",
-            "text": "pop()"
+            "text": "__str__()"
           },
           {
             "letter": "C",
@@ -6708,7 +6708,7 @@
           },
           {
             "letter": "D",
-            "text": "pass"
+            "text": "__repr__()"
           }
         ],
         "correct": "C",
@@ -6752,15 +6752,15 @@
           },
           {
             "letter": "B",
-            "text": "append()"
+            "text": "csv.reader(f, delimiter=\",\")"
           },
           {
             "letter": "C",
-            "text": "read()"
+            "text": "csv.DictReader(f, delimiter=\";\")"
           },
           {
             "letter": "D",
-            "text": "json.dumps()"
+            "text": "csv.writer(f, delimiter=\";\")"
           }
         ],
         "correct": "A",
@@ -6774,7 +6774,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "UNIQUE"
+            "text": "SELECT"
           },
           {
             "letter": "B",
@@ -6782,11 +6782,11 @@
           },
           {
             "letter": "C",
-            "text": "LEFT JOIN"
+            "text": "UPDATE"
           },
           {
             "letter": "D",
-            "text": "CROSS JOIN"
+            "text": "DELETE"
           }
         ],
         "correct": "B",
@@ -6852,15 +6852,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "import random"
+            "text": "age BETWEEN 18 AND 22"
           },
           {
             "letter": "B",
-            "text": "O(log n)"
+            "text": "age = 18 OR age = 20"
           },
           {
             "letter": "C",
-            "text": "remove()"
+            "text": "age IN (18, 20, 22, 24)"
           },
           {
             "letter": "D",
@@ -6878,11 +6878,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "OFFSET"
+            "text": "SELECT"
           },
           {
             "letter": "B",
-            "text": "SUM()"
+            "text": "UPDATE"
           },
           {
             "letter": "C",
@@ -6890,7 +6890,7 @@
           },
           {
             "letter": "D",
-            "text": "INNER JOIN"
+            "text": "DELETE"
           }
         ],
         "correct": "C",
@@ -6904,11 +6904,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "AVG()"
+            "text": "SELECT"
           },
           {
             "letter": "B",
-            "text": "MAX()"
+            "text": "UPDATE"
           },
           {
             "letter": "C",
@@ -6916,7 +6916,7 @@
           },
           {
             "letter": "D",
-            "text": "FOREIGN KEY"
+            "text": "DELETE"
           }
         ],
         "correct": "C",
@@ -6930,11 +6930,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "json.dumps()"
+            "text": "Кестедегі барлық жолдарды шектеу үшін"
           },
           {
             "letter": "B",
-            "text": "from random import randint"
+            "text": "Бағанға әдепкі мән орнату үшін"
           },
           {
             "letter": "C",
@@ -6942,7 +6942,7 @@
           },
           {
             "letter": "D",
-            "text": "O(n²)"
+            "text": "Сыртқы кілтті автоматты жасау үшін"
           }
         ],
         "correct": "C",
@@ -6956,11 +6956,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "RIGHT JOIN"
+            "text": "SELECT"
           },
           {
             "letter": "B",
-            "text": "SUM()"
+            "text": "UPDATE"
           },
           {
             "letter": "C",
@@ -6968,7 +6968,7 @@
           },
           {
             "letter": "D",
-            "text": "LEFT JOIN"
+            "text": "DELETE"
           }
         ],
         "correct": "C",
@@ -7012,11 +7012,11 @@
           },
           {
             "letter": "B",
-            "text": "QHBoxLayout"
+            "text": "show()"
           },
           {
             "letter": "C",
-            "text": "setGeometry()"
+            "text": "setParent()"
           },
           {
             "letter": "D",
@@ -7038,15 +7038,15 @@
           },
           {
             "letter": "B",
-            "text": "QMainWindow"
+            "text": "show()"
           },
           {
             "letter": "C",
-            "text": "deleteLater()"
+            "text": "update()"
           },
           {
             "letter": "D",
-            "text": "QTextEdit"
+            "text": "setParent()"
           }
         ],
         "correct": "A",
@@ -7064,15 +7064,15 @@
           },
           {
             "letter": "B",
-            "text": "pass"
+            "text": "timer.singleShot(1000, callback)"
           },
           {
             "letter": "C",
-            "text": "zip()"
+            "text": "timer.setInterval(1000)"
           },
           {
             "letter": "D",
-            "text": "with open()"
+            "text": "timer.timeout.connect(callback)"
           }
         ],
         "correct": "A",
@@ -7086,7 +7086,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "exec_()"
+            "text": "show()"
           },
           {
             "letter": "B",
@@ -7094,11 +7094,11 @@
           },
           {
             "letter": "C",
-            "text": "textChanged"
+            "text": "update()"
           },
           {
             "letter": "D",
-            "text": "QTableWidget"
+            "text": "setParent()"
           }
         ],
         "correct": "B",
@@ -7112,7 +7112,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "QPushButton"
+            "text": "layout.removeWidget(widget) циклін пайдалану"
           },
           {
             "letter": "B",
@@ -7120,11 +7120,11 @@
           },
           {
             "letter": "C",
-            "text": "QCheckBox"
+            "text": "layout.setParent(None) шақыру"
           },
           {
             "letter": "D",
-            "text": "QMessageBox.warning()"
+            "text": "layout.clear() шақыру"
           }
         ],
         "correct": "B",
@@ -7138,11 +7138,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "update()"
+            "text": "started"
           },
           {
             "letter": "B",
-            "text": "QHBoxLayout"
+            "text": "finished"
           },
           {
             "letter": "C",
@@ -7150,7 +7150,7 @@
           },
           {
             "letter": "D",
-            "text": "QDialog"
+            "text": "destroyed"
           }
         ],
         "correct": "C",
@@ -7164,11 +7164,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QMainWindow"
+            "text": "update()"
           },
           {
             "letter": "B",
-            "text": "update()"
+            "text": "show()"
           },
           {
             "letter": "C",
@@ -7176,7 +7176,7 @@
           },
           {
             "letter": "D",
-            "text": "QPushButton"
+            "text": "setParent()"
           }
         ],
         "correct": "C",
@@ -7194,15 +7194,15 @@
           },
           {
             "letter": "B",
-            "text": "textChanged"
-          },
-          {
-            "letter": "C",
             "text": "QCheckBox"
           },
           {
+            "letter": "C",
+            "text": "QPushButton"
+          },
+          {
             "letter": "D",
-            "text": "QHBoxLayout"
+            "text": "QComboBox"
           }
         ],
         "correct": "A",
@@ -7216,11 +7216,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QCheckBox"
+            "text": "setText()"
           },
           {
             "letter": "B",
-            "text": "QMainWindow"
+            "text": "clear()"
           },
           {
             "letter": "C",
@@ -7228,7 +7228,7 @@
           },
           {
             "letter": "D",
-            "text": "QListWidget"
+            "text": "toPlainText()"
           }
         ],
         "correct": "C",
@@ -7242,11 +7242,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QRadioButton"
+            "text": "move(x, y)"
           },
           {
             "letter": "B",
-            "text": "QMessageBox.information()"
+            "text": "resize(w, h)"
           },
           {
             "letter": "C",
@@ -7254,7 +7254,7 @@
           },
           {
             "letter": "D",
-            "text": "QMainWindow"
+            "text": "setMinimumSize(w, h)"
           }
         ],
         "correct": "C",
@@ -7272,15 +7272,15 @@
           },
           {
             "letter": "B",
-            "text": "QDialog"
+            "text": "move(x, y)"
           },
           {
             "letter": "C",
-            "text": "QMessageBox.information()"
+            "text": "resize(w, h)"
           },
           {
             "letter": "D",
-            "text": "currentText()"
+            "text": "setMinimumSize(w, h)"
           }
         ],
         "correct": "A",
@@ -7302,11 +7302,11 @@
           },
           {
             "letter": "C",
-            "text": "15"
+            "text": "10"
           },
           {
             "letter": "D",
-            "text": "10"
+            "text": "11"
           }
         ],
         "correct": "B",
@@ -7329,15 +7329,15 @@
           },
           {
             "letter": "B",
-            "text": "json.dumps()"
+            "text": "None"
           },
           {
             "letter": "C",
-            "text": "read()"
+            "text": "0"
           },
           {
             "letter": "D",
-            "text": "zip()"
+            "text": "TypeError"
           }
         ],
         "correct": "A",
@@ -7359,7 +7359,7 @@
           },
           {
             "letter": "C",
-            "text": "True"
+            "text": "None"
           },
           {
             "letter": "D",
@@ -7381,11 +7381,11 @@
           },
           {
             "letter": "B",
-            "text": "4 11"
+            "text": "2 10"
           },
           {
             "letter": "C",
-            "text": "2 10"
+            "text": "4 10"
           },
           {
             "letter": "D",
@@ -7429,7 +7429,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "1027"
+            "text": "1023"
           },
           {
             "letter": "B",
@@ -7437,11 +7437,11 @@
           },
           {
             "letter": "C",
-            "text": "1023"
+            "text": "1025"
           },
           {
             "letter": "D",
-            "text": "1025"
+            "text": "1022"
           }
         ],
         "correct": "B",
@@ -7463,11 +7463,11 @@
           },
           {
             "letter": "C",
-            "text": "0"
+            "text": "4"
           },
           {
             "letter": "D",
-            "text": "4"
+            "text": "1"
           }
         ],
         "correct": "B",
@@ -7481,11 +7481,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "Нәтижелілік"
+            "text": "Блок-схема"
           },
           {
             "letter": "B",
-            "text": "O(1)"
+            "text": "Бағдарламаның машиналық коды"
           },
           {
             "letter": "C",
@@ -7493,7 +7493,7 @@
           },
           {
             "letter": "D",
-            "text": "Түсініктілік"
+            "text": "Трассировка кестесі"
           }
         ],
         "correct": "C",
@@ -7511,15 +7511,15 @@
           },
           {
             "letter": "B",
-            "text": "O(n²)"
+            "text": "Дискреттілік"
           },
           {
             "letter": "C",
-            "text": "Циклдік алгоритм"
+            "text": "Анықтылық"
           },
           {
             "letter": "D",
-            "text": "Көпіршікпен сұрыптау"
+            "text": "Жалпылық"
           }
         ],
         "correct": "A",
@@ -7585,7 +7585,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "O(log n)"
+            "text": "Дискреттілік"
           },
           {
             "letter": "B",
@@ -7593,11 +7593,11 @@
           },
           {
             "letter": "C",
-            "text": "Массив сұрыпталмаған болуы керек"
+            "text": "Анықтылық"
           },
           {
             "letter": "D",
-            "text": "Түсініктілік"
+            "text": "Жалпылық"
           }
         ],
         "correct": "B",
@@ -7611,7 +7611,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "5"
+            "text": "3"
           },
           {
             "letter": "B",
@@ -7619,11 +7619,11 @@
           },
           {
             "letter": "C",
-            "text": "3"
+            "text": "0"
           },
           {
             "letter": "D",
-            "text": "0"
+            "text": "1"
           }
         ],
         "correct": "B",
@@ -7637,11 +7637,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "tuple"
+            "text": "abc"
           },
           {
             "letter": "B",
-            "text": "pass"
+            "text": "CBA"
           },
           {
             "letter": "C",
@@ -7649,7 +7649,7 @@
           },
           {
             "letter": "D",
-            "text": "len()"
+            "text": "cbax"
           }
         ],
         "correct": "C",
@@ -7663,7 +7663,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "from random import randint"
+            "text": "name — файл атауын береді"
           },
           {
             "letter": "B",
@@ -7671,11 +7671,11 @@
           },
           {
             "letter": "C",
-            "text": "import random"
+            "text": "mode — ашылу режимін көрсетеді"
           },
           {
             "letter": "D",
-            "text": "O(1)"
+            "text": "readable() — оқуға болатынын тексереді"
           }
         ],
         "correct": "B",
@@ -7719,15 +7719,15 @@
           },
           {
             "letter": "B",
-            "text": "5"
-          },
-          {
-            "letter": "C",
             "text": "0"
           },
           {
-            "letter": "D",
+            "letter": "C",
             "text": "1"
+          },
+          {
+            "letter": "D",
+            "text": "3"
           }
         ],
         "correct": "A",
@@ -7741,15 +7741,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "O(1)"
+            "text": "Инкапсуляция"
           },
           {
             "letter": "B",
-            "text": "pop()"
+            "text": "Мұрагерлік"
           },
           {
             "letter": "C",
-            "text": "O(n²)"
+            "text": "Абстракция"
           },
           {
             "letter": "D",
@@ -7767,15 +7767,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "set"
+            "text": "json.load() файлдан JSON оқиды"
           },
           {
             "letter": "B",
-            "text": "try/except"
+            "text": "json.dumps() Python объектісін JSON-жолға айналдырады"
           },
           {
             "letter": "C",
-            "text": "with open()"
+            "text": "json.dump() объектіні файлға жазады"
           },
           {
             "letter": "D",
@@ -7793,15 +7793,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "read()"
+            "text": "setyb"
           },
           {
             "letter": "B",
-            "text": "O(1)"
+            "text": "BYTES"
           },
           {
             "letter": "C",
-            "text": "range()"
+            "text": "bytesx"
           },
           {
             "letter": "D",
@@ -7823,15 +7823,15 @@
           },
           {
             "letter": "B",
-            "text": "pickle.dump()"
+            "text": "salary >= (SELECT AVG(salary) FROM employees)"
           },
           {
             "letter": "C",
-            "text": "ValueError"
+            "text": "salary = (SELECT AVG(salary) FROM employees)"
           },
           {
             "letter": "D",
-            "text": "pop()"
+            "text": "salary < (SELECT AVG(salary) FROM employees)"
           }
         ],
         "correct": "A",
@@ -7897,7 +7897,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "pickle.dump()"
+            "text": "LIMIT 20 OFFSET 10"
           },
           {
             "letter": "B",
@@ -7905,11 +7905,11 @@
           },
           {
             "letter": "C",
-            "text": "float"
+            "text": "LIMIT 10 OFFSET 20"
           },
           {
             "letter": "D",
-            "text": "enumerate()"
+            "text": "OFFSET 10 LIMIT 20"
           }
         ],
         "correct": "B",
@@ -7923,15 +7923,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "FULL JOIN"
+            "text": "SELECT"
           },
           {
             "letter": "B",
-            "text": "WHERE"
+            "text": "UPDATE"
           },
           {
             "letter": "C",
-            "text": "%s"
+            "text": "DELETE"
           },
           {
             "letter": "D",
@@ -7949,7 +7949,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "DISTINCT"
+            "text": "SELECT"
           },
           {
             "letter": "B",
@@ -7957,11 +7957,11 @@
           },
           {
             "letter": "C",
-            "text": "RIGHT JOIN"
+            "text": "UPDATE"
           },
           {
             "letter": "D",
-            "text": "IN"
+            "text": "DELETE"
           }
         ],
         "correct": "B",
@@ -7975,7 +7975,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "GROUP BY"
+            "text": "Параметрленген сұраныстарды айналып өту әрекеті"
           },
           {
             "letter": "B",
@@ -7983,11 +7983,11 @@
           },
           {
             "letter": "C",
-            "text": "LEFT JOIN"
+            "text": "Деректер қорын резервтік көшіру тәсілі"
           },
           {
             "letter": "D",
-            "text": "UPDATE"
+            "text": "Кестелерді біріктіру алгоритмі"
           }
         ],
         "correct": "B",
@@ -8001,11 +8001,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "LEFT JOIN"
+            "text": "SELECT"
           },
           {
             "letter": "B",
-            "text": "FOREIGN KEY"
+            "text": "UPDATE"
           },
           {
             "letter": "C",
@@ -8013,7 +8013,7 @@
           },
           {
             "letter": "D",
-            "text": "DROP TABLE"
+            "text": "DELETE"
           }
         ],
         "correct": "C",
@@ -8031,7 +8031,7 @@
           },
           {
             "letter": "B",
-            "text": "currentText()"
+            "text": "QVBoxLayout"
           },
           {
             "letter": "C",
@@ -8039,7 +8039,7 @@
           },
           {
             "letter": "D",
-            "text": "QVBoxLayout"
+            "text": "QHBoxLayout"
           }
         ],
         "correct": "C",
@@ -8053,11 +8053,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "write()"
+            "text": "setEchoMode(QLineEdit.Normal)"
           },
           {
             "letter": "B",
-            "text": "pickle.dump()"
+            "text": "setEchoMode(QLineEdit.NoEcho)"
           },
           {
             "letter": "C",
@@ -8065,7 +8065,7 @@
           },
           {
             "letter": "D",
-            "text": "append()"
+            "text": "setInputMask(\"*\")"
           }
         ],
         "correct": "C",
@@ -8079,11 +8079,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "update()"
+            "text": "move(x, y)"
           },
           {
             "letter": "B",
-            "text": "QTextEdit"
+            "text": "resize(w, h)"
           },
           {
             "letter": "C",
@@ -8091,7 +8091,7 @@
           },
           {
             "letter": "D",
-            "text": "move()"
+            "text": "setMinimumSize(w, h)"
           }
         ],
         "correct": "C",
@@ -8109,15 +8109,15 @@
           },
           {
             "letter": "B",
-            "text": "QComboBox"
+            "text": "setText()"
           },
           {
             "letter": "C",
-            "text": "QPushButton"
+            "text": "setIcon()"
           },
           {
             "letter": "D",
-            "text": "QApplication"
+            "text": "setEnabled()"
           }
         ],
         "correct": "A",
@@ -8131,15 +8131,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "QVBoxLayout"
+            "text": "move(x, y)"
           },
           {
             "letter": "B",
-            "text": "QPushButton"
+            "text": "resize(w, h)"
           },
           {
             "letter": "C",
-            "text": "QGridLayout"
+            "text": "setMinimumSize(w, h)"
           },
           {
             "letter": "D",
@@ -8157,11 +8157,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QRadioButton"
+            "text": "move(x, y)"
           },
           {
             "letter": "B",
-            "text": "quit()"
+            "text": "resize(w, h)"
           },
           {
             "letter": "C",
@@ -8169,7 +8169,7 @@
           },
           {
             "letter": "D",
-            "text": "QLineEdit"
+            "text": "setMinimumSize(w, h)"
           }
         ],
         "correct": "C",
@@ -8187,15 +8187,15 @@
           },
           {
             "letter": "B",
-            "text": "QApplication"
+            "text": "currentTextChanged"
           },
           {
             "letter": "C",
-            "text": "QHBoxLayout"
+            "text": "activated"
           },
           {
             "letter": "D",
-            "text": "text()"
+            "text": "highlighted"
           }
         ],
         "correct": "A",
@@ -8209,15 +8209,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "move()"
+            "text": "setText()"
           },
           {
             "letter": "B",
-            "text": "exec_()"
+            "text": "clear()"
           },
           {
             "letter": "C",
-            "text": "update()"
+            "text": "toPlainText()"
           },
           {
             "letter": "D",
@@ -8235,11 +8235,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QLineEdit"
+            "text": "show()"
           },
           {
             "letter": "B",
-            "text": "setText()"
+            "text": "update()"
           },
           {
             "letter": "C",
@@ -8247,7 +8247,7 @@
           },
           {
             "letter": "D",
-            "text": "quit()"
+            "text": "setParent()"
           }
         ],
         "correct": "C",
@@ -8265,15 +8265,15 @@
           },
           {
             "letter": "B",
-            "text": "QCheckBox"
+            "text": "setText()"
           },
           {
             "letter": "C",
-            "text": "QPushButton"
+            "text": "clear()"
           },
           {
             "letter": "D",
-            "text": "QTableWidget"
+            "text": "toPlainText()"
           }
         ],
         "correct": "A",
@@ -8287,11 +8287,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QCheckBox"
+            "text": "setText()"
           },
           {
             "letter": "B",
-            "text": "QRadioButton"
+            "text": "setIcon()"
           },
           {
             "letter": "C",
@@ -8299,7 +8299,7 @@
           },
           {
             "letter": "D",
-            "text": "QPushButton"
+            "text": "setEnabled()"
           }
         ],
         "correct": "C",
@@ -8313,11 +8313,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QComboBox"
+            "text": "setText()"
           },
           {
             "letter": "B",
-            "text": "quit()"
+            "text": "setIcon()"
           },
           {
             "letter": "C",
@@ -8325,7 +8325,7 @@
           },
           {
             "letter": "D",
-            "text": "QRadioButton"
+            "text": "setEnabled()"
           }
         ],
         "correct": "C",
@@ -8400,7 +8400,7 @@
           },
           {
             "letter": "B",
-            "text": "5"
+            "text": "3"
           },
           {
             "letter": "C",
@@ -8408,7 +8408,7 @@
           },
           {
             "letter": "D",
-            "text": "3"
+            "text": "0"
           }
         ],
         "correct": "C",
@@ -8422,15 +8422,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "pass"
+            "text": "dcbacba"
           },
           {
             "letter": "B",
-            "text": "float"
+            "text": "ABCABCD"
           },
           {
             "letter": "C",
-            "text": "json.dumps()"
+            "text": "abcabcdx"
           },
           {
             "letter": "D",
@@ -8448,7 +8448,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "IndexError"
+            "text": "None"
           },
           {
             "letter": "B",
@@ -8456,11 +8456,11 @@
           },
           {
             "letter": "C",
-            "text": "json.dump()"
+            "text": "0"
           },
           {
             "letter": "D",
-            "text": "bool"
+            "text": "TypeError"
           }
         ],
         "correct": "B",
@@ -8504,15 +8504,15 @@
           },
           {
             "letter": "B",
-            "text": "Сызықтық алгоритм"
+            "text": "Дискреттілік"
           },
           {
             "letter": "C",
-            "text": "O(1)"
+            "text": "Анықтылық"
           },
           {
             "letter": "D",
-            "text": "Параллелограмм"
+            "text": "Жалпылық"
           }
         ],
         "correct": "A",
@@ -8526,15 +8526,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "INNER JOIN"
+            "text": "SELECT"
           },
           {
             "letter": "B",
-            "text": "IN"
+            "text": "UPDATE"
           },
           {
             "letter": "C",
-            "text": "DROP TABLE"
+            "text": "DELETE"
           },
           {
             "letter": "D",
@@ -8630,7 +8630,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "list"
+            "text": "[]"
           },
           {
             "letter": "B",
@@ -8638,11 +8638,11 @@
           },
           {
             "letter": "C",
-            "text": "pass"
+            "text": "[1, 2]"
           },
           {
             "letter": "D",
-            "text": "map()"
+            "text": "[2, 4, 6]"
           }
         ],
         "correct": "B",
@@ -8656,15 +8656,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "import random"
+            "text": "os.mkdir() — каталог құрады"
           },
           {
             "letter": "B",
-            "text": "filter()"
+            "text": "os.remove() — файлды жояды"
           },
           {
             "letter": "C",
-            "text": "break"
+            "text": "os.getcwd() — ағымдағы каталогты қайтарады"
           },
           {
             "letter": "D",
@@ -8682,11 +8682,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "json.loads()"
+            "text": "None"
           },
           {
             "letter": "B",
-            "text": "O(log n)"
+            "text": "0"
           },
           {
             "letter": "C",
@@ -8708,15 +8708,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "bool"
+            "text": "__repr__() — объектінің ресми көрінісін береді"
           },
           {
             "letter": "B",
-            "text": "pass"
+            "text": "__format__() — пішімделген көрінісін береді"
           },
           {
             "letter": "C",
-            "text": "yield"
+            "text": "__bytes__() — байттық көрінісін береді"
           },
           {
             "letter": "D",
@@ -8738,15 +8738,15 @@
           },
           {
             "letter": "B",
-            "text": "1 4"
-          },
-          {
-            "letter": "C",
             "text": "0 5"
           },
           {
+            "letter": "C",
+            "text": "2 5"
+          },
+          {
             "letter": "D",
-            "text": "2 6"
+            "text": "1 6"
           }
         ],
         "correct": "A",
@@ -8764,15 +8764,15 @@
           },
           {
             "letter": "B",
-            "text": "json.load()"
+            "text": "json.dumps(data, indent=4)"
           },
           {
             "letter": "C",
-            "text": "with open()"
+            "text": "json.load(data, f)"
           },
           {
             "letter": "D",
-            "text": "IndexError"
+            "text": "json.loads(data, indent=4)"
           }
         ],
         "correct": "A",
@@ -8812,11 +8812,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "TRUNCATE TABLE"
+            "text": "SELECT"
           },
           {
             "letter": "B",
-            "text": "HAVING"
+            "text": "UPDATE"
           },
           {
             "letter": "C",
@@ -8824,7 +8824,7 @@
           },
           {
             "letter": "D",
-            "text": "GROUP BY"
+            "text": "DELETE"
           }
         ],
         "correct": "C",
@@ -8838,7 +8838,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "pickle.load()"
+            "text": "% — нөл немесе одан көп таңба"
           },
           {
             "letter": "B",
@@ -8846,11 +8846,11 @@
           },
           {
             "letter": "C",
-            "text": "None"
+            "text": "[abc] — жиындағы бір таңба"
           },
           {
             "letter": "D",
-            "text": "enumerate()"
+            "text": "%_ — кез келген жол және бір таңба"
           }
         ],
         "correct": "B",
@@ -8864,15 +8864,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "FOREIGN KEY"
+            "text": "SELECT"
           },
           {
             "letter": "B",
-            "text": "HAVING"
+            "text": "UPDATE"
           },
           {
             "letter": "C",
-            "text": "TRUNCATE TABLE"
+            "text": "DELETE"
           },
           {
             "letter": "D",
@@ -8972,15 +8972,15 @@
           },
           {
             "letter": "B",
-            "text": "QPlainTextEdit"
+            "text": "QSlider"
           },
           {
             "letter": "C",
-            "text": "text()"
+            "text": "QSpinBox"
           },
           {
             "letter": "D",
-            "text": "move()"
+            "text": "QDial"
           }
         ],
         "correct": "A",
@@ -8994,11 +8994,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QTextEdit"
+            "text": "setText()"
           },
           {
             "letter": "B",
-            "text": "QTableWidget"
+            "text": "setIcon()"
           },
           {
             "letter": "C",
@@ -9006,7 +9006,7 @@
           },
           {
             "letter": "D",
-            "text": "QDialog"
+            "text": "setEnabled()"
           }
         ],
         "correct": "C",
@@ -9046,11 +9046,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QRadioButton"
+            "text": "move(x, y)"
           },
           {
             "letter": "B",
-            "text": "QTextEdit"
+            "text": "resize(w, h)"
           },
           {
             "letter": "C",
@@ -9058,7 +9058,7 @@
           },
           {
             "letter": "D",
-            "text": "currentText()"
+            "text": "setMinimumSize(w, h)"
           }
         ],
         "correct": "C",
@@ -9072,15 +9072,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "textChanged"
+            "text": "show()"
           },
           {
             "letter": "B",
-            "text": "exec_()"
+            "text": "update()"
           },
           {
             "letter": "C",
-            "text": "QVBoxLayout"
+            "text": "setParent()"
           },
           {
             "letter": "D",
@@ -9098,7 +9098,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "QTableWidget"
+            "text": "setText()"
           },
           {
             "letter": "B",
@@ -9106,11 +9106,11 @@
           },
           {
             "letter": "C",
-            "text": "setText()"
+            "text": "clear()"
           },
           {
             "letter": "D",
-            "text": "QMessageBox.information()"
+            "text": "toPlainText()"
           }
         ],
         "correct": "B",
@@ -9124,7 +9124,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "repaint()"
+            "text": "show()"
           },
           {
             "letter": "B",
@@ -9132,11 +9132,11 @@
           },
           {
             "letter": "C",
-            "text": "QGridLayout"
+            "text": "update()"
           },
           {
             "letter": "D",
-            "text": "QFormLayout"
+            "text": "setParent()"
           }
         ],
         "correct": "B",
@@ -9150,15 +9150,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "exec_()"
+            "text": "move(x, y)"
           },
           {
             "letter": "B",
-            "text": "QRadioButton"
+            "text": "resize(w, h)"
           },
           {
             "letter": "C",
-            "text": "QListWidget"
+            "text": "setMinimumSize(w, h)"
           },
           {
             "letter": "D",
@@ -9202,15 +9202,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "QVBoxLayout"
+            "text": "move(x, y)"
           },
           {
             "letter": "B",
-            "text": "clicked"
+            "text": "resize(w, h)"
           },
           {
             "letter": "C",
-            "text": "QMainWindow"
+            "text": "setMinimumSize(w, h)"
           },
           {
             "letter": "D",
@@ -9228,7 +9228,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "move()"
+            "text": "show()"
           },
           {
             "letter": "B",
@@ -9236,11 +9236,11 @@
           },
           {
             "letter": "C",
-            "text": "QLabel"
+            "text": "update()"
           },
           {
             "letter": "D",
-            "text": "QDialog"
+            "text": "setParent()"
           }
         ],
         "correct": "B",
@@ -9254,11 +9254,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "QTableWidget"
+            "text": "QMessageBox.information()"
           },
           {
             "letter": "B",
-            "text": "text()"
+            "text": "QMessageBox.warning()"
           },
           {
             "letter": "C",
@@ -9266,7 +9266,7 @@
           },
           {
             "letter": "D",
-            "text": "QLabel"
+            "text": "QMessageBox.critical()"
           }
         ],
         "correct": "C",
@@ -9280,15 +9280,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "QApplication"
+            "text": "addWidget()"
           },
           {
             "letter": "B",
-            "text": "text()"
+            "text": "setLayout()"
           },
           {
             "letter": "C",
-            "text": "resize()"
+            "text": "takeAt()"
           },
           {
             "letter": "D",
@@ -9340,7 +9340,7 @@
           },
           {
             "letter": "C",
-            "text": "4 2"
+            "text": "2 1"
           },
           {
             "letter": "D",
@@ -9358,15 +9358,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "set"
-          },
-          {
-            "letter": "B",
             "text": "list"
           },
           {
+            "letter": "B",
+            "text": "frozenset"
+          },
+          {
             "letter": "C",
-            "text": "dict"
+            "text": "bytearray"
           },
           {
             "letter": "D",
@@ -9388,15 +9388,15 @@
           },
           {
             "letter": "B",
-            "text": "ython"
+            "text": "hty"
           },
           {
             "letter": "C",
-            "text": "th"
+            "text": "YTH"
           },
           {
             "letter": "D",
-            "text": "Pyth"
+            "text": "ythx"
           }
         ],
         "correct": "A",

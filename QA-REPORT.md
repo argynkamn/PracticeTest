@@ -1,20 +1,11 @@
-# QA report — Practice Test KM01 / KM02
+# QA report
 
-## KM02 updates
-- Added a dedicated “Нұсқалармен тапсыру” entry on the KM02 home screen.
-- Added nine fixed variants sourced in document order from the KM02 2026–2027 exam DOCX.
-- Each variant starts a 40-minute timed attempt, with a countdown, saved progress, and exam-style scoring (2.5 points per correct answer).
-- Removed the “Қателермен жұмыс” home-screen tile and the repeat-mistakes action from the result screen.
-- Preserved practice mode and the full question bank.
+- KM01 and KM02 files retained in the project.
+- KM02 fixed format: 9 variants, 40 questions per variant.
+- KM02 option bank: four distinct A–D options per question; distractors revised for domain relevance and plausibility.
+- Two previously unkeyed KM02 items were repaired (source IDs 168 and 247).
+- JavaScript syntax checks passed for `km02.js`, `km01.js`, and `src.js`.
+- Automated test suite: 21/21 tests passed.
+- ZIP integrity verified after packaging.
 
-## Source limitation
-The KM02 source DOCX contains 360 numbered question slots, of which 3 are blank. The application therefore contains 357 actual questions. The nine variants preserve the source's 40-slot boundaries and contain 40, 39, 40, 40, 40, 40, 40, 40, and 38 actual questions respectively. No missing question text was invented.
-
-## Automated checks
-- `node --check src.js` — passed.
-- `node --check result-utils.js` — passed.
-- `node --test` — passed (21 tests).
-- `npm run build` — not run successfully because Vite is not installed in this runtime (`vite: not found`).
-
-## Answer-key note
-Answer keys and generated multiple-choice options retain their existing statuses. This update does not represent an instructor-approved official answer key.
+The KM02 source contains 357 distinct non-empty questions. The 360 question slots include 3 repeats to maintain 40 questions in each of the 9 variants. Revised distractors still require instructor review for official exam use.
