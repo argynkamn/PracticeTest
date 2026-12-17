@@ -1,8 +1,15 @@
-# KM02 answer-option revision
+# KM02 option quality update — v6
 
-- Revised distractors across the 9 fixed KM02 variants so wrong answers are generally drawn from the same subject area and answer type as the question.
-- Replaced obviously unrelated distractors such as `append()`, `pass`, `pickle.load()`, unrelated SQL clauses, and algorithmic complexity labels where they did not fit the question.
-- Kept the existing keyed answer in its original A–D position for each question, except two previously unkeyed items that were repaired: source question 168 now uses the GOST preparation (hexagon) symbol, and source question 247 uses the finiteness/resultability property.
-- Preserved 9 variants × 40 questions. The source bank contains 357 distinct non-empty questions; the 3 remaining slots repeat source questions as in the existing project data.
+- Updated 58 KM02 source-question option sets to remove obvious unrelated fillers and use alternatives from the same topic or API family.
+- Kept the correct answer letter in its existing position and synchronized repeated source questions across all nine variants.
+- KM02 remains 9 variants × 40 questions. No new question stems were added.
+- KM01 files were preserved byte-for-byte from the preceding archive: `km01-variants.json`, `km01-answer-key.json`, `km01.js`, and `km01.html`.
+- Existing practice flow continues to reveal the correct answer and explanation only after the user clicks **Жауапты тексеру**.
 
-Note: distractors were revised for plausibility and domain relevance, but this is not a substitute for an official instructor review of every answer key.
+## Validation
+
+- `npm test`: 21 tests passed.
+- ZIP integrity: verified with `unzip -t`.
+- Vite production build was not run: Vite is not installed in this runtime (`vite: not found`). Run `npm install` before `npm run build` locally.
+
+Note: this update improves the identified weak option sets; it is not an official validation of the answer key against an instructor-provided key.

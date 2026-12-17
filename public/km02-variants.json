@@ -26,7 +26,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 2,
@@ -52,7 +53,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 3,
@@ -78,7 +80,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 4,
@@ -104,7 +107,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 5,
@@ -130,7 +134,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 6,
@@ -156,7 +161,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 7,
@@ -166,11 +172,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "Параллелограмм — енгізу/шығару блогы"
+            "text": "Параллелограмм"
           },
           {
             "letter": "B",
-            "text": "Тіктөртбұрыш — процесс блогы"
+            "text": "Тіктөртбұрыш"
           },
           {
             "letter": "C",
@@ -178,11 +184,12 @@
           },
           {
             "letter": "D",
-            "text": "Эллипс — бастау/аяқтау блогы"
+            "text": "Эллипс"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": "Ромб шартты тексеруді білдіреді; одан шарттың нәтижесіне қарай екі тармақ шығады."
       },
       {
         "number": 8,
@@ -208,7 +215,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 9,
@@ -234,7 +242,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 10,
@@ -260,7 +269,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 11,
@@ -286,7 +296,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 12,
@@ -312,7 +323,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 13,
@@ -338,7 +350,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 14,
@@ -364,7 +377,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 15,
@@ -374,23 +388,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "'w' — файлды жазу үшін ашады"
+            "text": "'w'"
           },
           {
             "letter": "B",
-            "text": "'a' — файл соңына қосып жазады"
+            "text": "'a'"
           },
           {
             "letter": "C",
-            "text": "'x' — жаңа файл құрады"
+            "text": "'x'"
           },
           {
             "letter": "D",
-            "text": "r"
+            "text": "'r'"
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": "'r' режимі бар файлды оқуға ашады. Файл табылмаса, Python FileNotFoundError қатесін шығарады."
       },
       {
         "number": 16,
@@ -416,7 +431,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 17,
@@ -426,23 +442,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "__init__"
+            "text": "__init__()"
           },
           {
             "letter": "B",
-            "text": "__new__() — объектіні құру кезеңін басқарады"
+            "text": "__new__()"
           },
           {
             "letter": "C",
-            "text": "__str__() — объектінің мәтіндік көрінісін береді"
+            "text": "__str__()"
           },
           {
             "letter": "D",
-            "text": "__del__() — объект жойылғанда шақырылады"
+            "text": "__del__()"
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": "__init__() объект жасалғаннан кейін инициализацияны орындайды және self арқылы оның бастапқы атрибуттарын орнатады."
       },
       {
         "number": 18,
@@ -452,23 +469,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "map(f, items) — әр элементті түрлендіреді"
+            "text": "map(f, items)"
           },
           {
             "letter": "B",
-            "text": "Берілген шартқа сай элементтерді сүзеді"
+            "text": "filter(f, items)"
           },
           {
             "letter": "C",
-            "text": "reduce(f, items) — элементтерді бір мәнге жинақтайды"
+            "text": "reduce(f, items)"
           },
           {
             "letter": "D",
-            "text": "sorted(items) — элементтерді сұрыптайды"
+            "text": "sorted(items)"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": "filter() берілген функция шартынан өткен элементтерді ғана таңдап, итератор қайтарады."
       },
       {
         "number": 19,
@@ -494,7 +512,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 20,
@@ -520,7 +539,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 21,
@@ -542,11 +562,12 @@
           },
           {
             "letter": "D",
-            "text": "DROP TABLE — кестенің өзін жояды"
+            "text": "DROP TABLE"
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 22,
@@ -572,7 +593,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 23,
@@ -586,19 +608,20 @@
           },
           {
             "letter": "B",
-            "text": "UNIQUE"
+            "text": "SELECT group, COUNT(*) FROM students WHERE group"
           },
           {
             "letter": "C",
-            "text": "MAX()"
+            "text": "SELECT group, SUM(id) FROM students GROUP BY group"
           },
           {
             "letter": "D",
-            "text": "DELETE"
+            "text": "SELECT group, COUNT(*) FROM students ORDER BY group"
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 24,
@@ -608,23 +631,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
+            "text": "GROUP BY арқылы құрылған топтарды шарт бойынша сүзу үшін"
           },
           {
             "letter": "B",
-            "text": "Топтаудан кейін топтарға шарт қою үшін"
+            "text": "WHERE арқылы жеке жолдарды топтауға дейін сүзу үшін"
           },
           {
             "letter": "C",
-            "text": "UPDATE"
+            "text": "ORDER BY арқылы нәтиже жолдарын реттеу үшін"
           },
           {
             "letter": "D",
-            "text": "DELETE"
+            "text": "DISTINCT арқылы қайталанатын жолдарды алып тастау үшін"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 25,
@@ -634,23 +658,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
+            "text": "? — SQLite параметр белгісі"
           },
           {
             "letter": "B",
-            "text": "UPDATE"
+            "text": ":name — атаулы параметр белгісі"
           },
           {
             "letter": "C",
-            "text": "?"
+            "text": "%s — psycopg2 параметр белгісі"
           },
           {
             "letter": "D",
-            "text": "DELETE"
+            "text": "{ } — Python жол пішімдеу өрнегі"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 26,
@@ -660,11 +685,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "rollback() — транзакцияны кері қайтарады"
+            "text": "rollback()"
           },
           {
             "letter": "B",
-            "text": "close() — байланысты жабады"
+            "text": "close()"
           },
           {
             "letter": "C",
@@ -672,11 +697,12 @@
           },
           {
             "letter": "D",
-            "text": "execute() — сұранысты орындайды"
+            "text": "execute()"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 27,
@@ -690,19 +716,20 @@
           },
           {
             "letter": "B",
-            "text": "fetchall() — қалған барлық жолды қайтарады"
+            "text": "fetchall()"
           },
           {
             "letter": "C",
-            "text": "fetchmany(n) — көрсетілген санды жолды қайтарады"
+            "text": "fetchmany(n)"
           },
           {
             "letter": "D",
-            "text": "execute() — SQL сұранысын орындайды"
+            "text": "execute()"
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 28,
@@ -728,7 +755,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 29,
@@ -754,7 +782,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 30,
@@ -780,7 +809,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 31,
@@ -790,15 +820,15 @@
         "options": [
           {
             "letter": "A",
-            "text": ".py — Python кодының файлы"
+            "text": ".py"
           },
           {
             "letter": "B",
-            "text": ".qss — интерфейс стилінің файлы"
+            "text": ".qss"
           },
           {
             "letter": "C",
-            "text": ".qrc — ресурстар тізімінің файлы"
+            "text": ".qrc"
           },
           {
             "letter": "D",
@@ -806,7 +836,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 32,
@@ -832,7 +863,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 33,
@@ -858,7 +890,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 34,
@@ -884,7 +917,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 35,
@@ -910,7 +944,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 36,
@@ -936,7 +971,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 37,
@@ -962,7 +998,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 38,
@@ -988,7 +1025,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 39,
@@ -1014,7 +1052,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 40,
@@ -1040,7 +1079,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       }
     ]
   },
@@ -1071,7 +1111,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 2,
@@ -1097,7 +1138,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 3,
@@ -1123,7 +1165,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 4,
@@ -1133,11 +1176,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "rstrip() — соңындағы бос орындарды жояды"
+            "text": "rstrip()"
           },
           {
             "letter": "B",
-            "text": "strip() — екі шетіндегі бос орындарды жояды"
+            "text": "strip()"
           },
           {
             "letter": "C",
@@ -1145,11 +1188,12 @@
           },
           {
             "letter": "D",
-            "text": "replace() — көрсетілген бөлікті алмастырады"
+            "text": "replace()"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 5,
@@ -1175,7 +1219,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 6,
@@ -1201,7 +1246,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 7,
@@ -1227,7 +1273,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 8,
@@ -1253,7 +1300,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 9,
@@ -1279,7 +1327,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 10,
@@ -1305,7 +1354,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 11,
@@ -1331,7 +1381,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 12,
@@ -1357,7 +1408,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 13,
@@ -1383,7 +1435,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 14,
@@ -1409,7 +1462,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 15,
@@ -1435,7 +1489,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 16,
@@ -1461,7 +1516,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 17,
@@ -1487,7 +1543,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 18,
@@ -1513,7 +1570,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 19,
@@ -1539,7 +1597,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 20,
@@ -1565,7 +1624,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 21,
@@ -1591,7 +1651,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 22,
@@ -1601,23 +1662,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "COUNT(*)"
-          },
-          {
-            "letter": "B",
-            "text": "LIMIT"
-          },
-          {
-            "letter": "C",
             "text": "SELECT DISTINCT city FROM clients;"
           },
           {
+            "letter": "B",
+            "text": "SELECT city FROM clients GROUP BY city ORDER BY city;"
+          },
+          {
+            "letter": "C",
+            "text": "SELECT city FROM clients ORDER BY city;"
+          },
+          {
             "letter": "D",
-            "text": "?"
+            "text": "SELECT UNIQUE city FROM clients;"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 23,
@@ -1627,23 +1689,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
-          },
-          {
-            "letter": "B",
-            "text": "UPDATE"
-          },
-          {
-            "letter": "C",
             "text": "WHERE"
           },
           {
+            "letter": "B",
+            "text": "FROM"
+          },
+          {
+            "letter": "C",
+            "text": "GROUP BY"
+          },
+          {
             "letter": "D",
-            "text": "DELETE"
+            "text": "SELECT"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 24,
@@ -1653,23 +1716,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
+            "text": "sqlite3.connect()"
           },
           {
             "letter": "B",
-            "text": "UPDATE"
+            "text": "sqlite3.cursor()"
           },
           {
             "letter": "C",
-            "text": "DELETE"
+            "text": "sqlite3.execute()"
           },
           {
             "letter": "D",
-            "text": "sqlite3.connect()"
+            "text": "sqlite3.commit()"
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 25,
@@ -1679,23 +1743,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SUM()"
+            "text": "SQL инъекциясының алдын алып, мәндерді қауіпсіз беру үшін"
           },
           {
             "letter": "B",
-            "text": "NOT NULL"
+            "text": "Сұранысты автоматты түрде сұрыптау үшін"
           },
           {
             "letter": "C",
-            "text": "SQL инъекциясының алдын алу және мәндерді қауіпсіз беру"
+            "text": "Кесте құрылымын автоматты өзгерту үшін"
           },
           {
             "letter": "D",
-            "text": "INSERT"
+            "text": "Деректер қорымен байланысты автоматты жабу үшін"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 26,
@@ -1721,7 +1786,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 27,
@@ -1731,11 +1797,11 @@
         "options": [
           {
             "letter": "A",
-            "text": "UNIQUE"
+            "text": "NOT NULL"
           },
           {
             "letter": "B",
-            "text": "NOT NULL"
+            "text": "UNIQUE"
           },
           {
             "letter": "C",
@@ -1747,7 +1813,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 28,
@@ -1757,23 +1824,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "show()"
-          },
-          {
-            "letter": "B",
             "text": "QMainWindow"
           },
           {
+            "letter": "B",
+            "text": "QWidget"
+          },
+          {
             "letter": "C",
-            "text": "update()"
+            "text": "QDialog"
           },
           {
             "letter": "D",
-            "text": "setParent()"
+            "text": "QFrame"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 29,
@@ -1783,23 +1851,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "show()"
+            "text": "PyQt5.QtWidgets"
           },
           {
             "letter": "B",
-            "text": "resize()"
+            "text": "PyQt5.QtCore"
           },
           {
             "letter": "C",
-            "text": "repaint()"
+            "text": "PyQt5.QtGui"
           },
           {
             "letter": "D",
-            "text": "PyQt5.QtWidgets"
+            "text": "PyQt5.QtNetwork"
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 30,
@@ -1825,7 +1894,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 31,
@@ -1851,7 +1921,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 32,
@@ -1877,7 +1948,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 33,
@@ -1903,7 +1975,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 34,
@@ -1929,7 +2002,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 35,
@@ -1955,7 +2029,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 36,
@@ -1965,23 +2040,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "show()"
+            "text": "currentIndex()"
           },
           {
             "letter": "B",
-            "text": "update()"
+            "text": "currentText()"
           },
           {
             "letter": "C",
-            "text": "setParent()"
+            "text": "itemText(index)"
           },
           {
             "letter": "D",
-            "text": "currentIndex()"
+            "text": "setCurrentIndex(index)"
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 37,
@@ -2007,7 +2083,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 38,
@@ -2033,7 +2110,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 39,
@@ -2043,23 +2121,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "show()"
+            "text": "app.quit()"
           },
           {
             "letter": "B",
-            "text": "update()"
+            "text": "app.exit()"
           },
           {
             "letter": "C",
-            "text": "setParent()"
+            "text": "window.close()"
           },
           {
             "letter": "D",
-            "text": "app.quit()"
+            "text": "sys.exit(app.exec_())"
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 40,
@@ -2085,7 +2164,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       }
     ]
   },
@@ -2116,7 +2196,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 2,
@@ -2142,7 +2223,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 3,
@@ -2168,7 +2250,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 4,
@@ -2182,19 +2265,20 @@
           },
           {
             "letter": "B",
-            "text": "pop(index) — берілген индекстегі элементті жояды"
+            "text": "pop(index)"
           },
           {
             "letter": "C",
-            "text": "clear() — тізімнің барлық элементін жояды"
+            "text": "clear()"
           },
           {
             "letter": "D",
-            "text": "del list[index] — индекстегі элементті жояды"
+            "text": "del list[index]"
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 5,
@@ -2220,7 +2304,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 6,
@@ -2246,7 +2331,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 7,
@@ -2272,7 +2358,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 8,
@@ -2298,7 +2385,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 9,
@@ -2324,7 +2412,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 10,
@@ -2350,7 +2439,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 11,
@@ -2376,7 +2466,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 12,
@@ -2402,7 +2493,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 13,
@@ -2428,7 +2520,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 14,
@@ -2454,7 +2547,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 15,
@@ -2480,7 +2574,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 16,
@@ -2506,7 +2601,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 17,
@@ -2532,7 +2628,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 18,
@@ -2558,7 +2655,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 19,
@@ -2584,7 +2682,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 20,
@@ -2610,7 +2709,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 21,
@@ -2636,7 +2736,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 22,
@@ -2646,23 +2747,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
+            "text": "ORDER BY column DESC"
           },
           {
             "letter": "B",
-            "text": "UPDATE"
+            "text": "ORDER BY column ASC"
           },
           {
             "letter": "C",
-            "text": "ORDER BY ... DESC"
+            "text": "GROUP BY column DESC"
           },
           {
             "letter": "D",
-            "text": "DELETE"
+            "text": "WHERE column DESC"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 23,
@@ -2672,23 +2774,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
-          },
-          {
-            "letter": "B",
             "text": "FOREIGN KEY"
           },
           {
+            "letter": "B",
+            "text": "PRIMARY KEY"
+          },
+          {
             "letter": "C",
-            "text": "UPDATE"
+            "text": "UNIQUE"
           },
           {
             "letter": "D",
-            "text": "DELETE"
+            "text": "CHECK"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 24,
@@ -2698,23 +2801,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
-          },
-          {
-            "letter": "B",
-            "text": "UPDATE"
-          },
-          {
-            "letter": "C",
             "text": "psycopg2"
           },
           {
+            "letter": "B",
+            "text": "sqlite3"
+          },
+          {
+            "letter": "C",
+            "text": "mysql.connector"
+          },
+          {
             "letter": "D",
-            "text": "DELETE"
+            "text": " sqlalchemy"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 25,
@@ -2724,15 +2828,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "fetchone() — бір жолды қайтарады"
+            "text": "fetchone()"
           },
           {
             "letter": "B",
-            "text": "fetchmany(n) — бірнеше жолды қайтарады"
+            "text": "fetchmany(n)"
           },
           {
             "letter": "C",
-            "text": "execute() — SQL сұранысын орындайды"
+            "text": "execute()"
           },
           {
             "letter": "D",
@@ -2740,7 +2844,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 26,
@@ -2754,19 +2859,20 @@
           },
           {
             "letter": "B",
-            "text": "UNIQUE"
+            "text": "cursor.lastrowid"
           },
           {
             "letter": "C",
-            "text": "MIN()"
+            "text": "cursor.description"
           },
           {
             "letter": "D",
-            "text": "LIKE"
+            "text": "connection.total_changes"
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 27,
@@ -2776,15 +2882,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "COMMIT — транзакцияны бекітеді"
+            "text": "COMMIT"
           },
           {
             "letter": "B",
-            "text": "SAVEPOINT — аралық нүкте орнатады"
+            "text": "SAVEPOINT"
           },
           {
             "letter": "C",
-            "text": "BEGIN — транзакцияны бастайды"
+            "text": "BEGIN"
           },
           {
             "letter": "D",
@@ -2792,7 +2898,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 28,
@@ -2818,7 +2925,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 29,
@@ -2844,7 +2952,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 30,
@@ -2870,7 +2979,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 31,
@@ -2896,7 +3006,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 32,
@@ -2922,7 +3033,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 33,
@@ -2948,7 +3060,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 34,
@@ -2974,7 +3087,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 35,
@@ -3000,7 +3114,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 36,
@@ -3026,7 +3141,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 37,
@@ -3052,7 +3168,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 38,
@@ -3078,7 +3195,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 39,
@@ -3104,7 +3222,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 40,
@@ -3130,7 +3249,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       }
     ]
   },
@@ -3161,7 +3281,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 2,
@@ -3187,7 +3308,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 3,
@@ -3213,7 +3335,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 4,
@@ -3239,7 +3362,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 5,
@@ -3265,7 +3389,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 6,
@@ -3291,7 +3416,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 7,
@@ -3317,7 +3443,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 8,
@@ -3343,7 +3470,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 9,
@@ -3369,7 +3497,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 10,
@@ -3395,7 +3524,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 11,
@@ -3421,7 +3551,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 12,
@@ -3447,7 +3578,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 13,
@@ -3473,7 +3605,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 14,
@@ -3499,7 +3632,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 15,
@@ -3525,7 +3659,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 16,
@@ -3551,7 +3686,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 17,
@@ -3577,7 +3713,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 18,
@@ -3603,7 +3740,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 19,
@@ -3629,7 +3767,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 20,
@@ -3655,7 +3794,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 21,
@@ -3681,7 +3821,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 22,
@@ -3707,7 +3848,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 23,
@@ -3717,23 +3859,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "COUNT(*)"
-          },
-          {
-            "letter": "B",
             "text": "Барлық жолдарды жояды"
           },
           {
+            "letter": "B",
+            "text": "Тек бірінші жолды жояды"
+          },
+          {
             "letter": "C",
-            "text": "DELETE"
+            "text": "Кестенің құрылымын жояды"
           },
           {
             "letter": "D",
-            "text": "MIN()"
+            "text": "Сұраныс синтаксис қатесін береді"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 24,
@@ -3743,23 +3886,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
-          },
-          {
-            "letter": "B",
             "text": "%s"
           },
           {
+            "letter": "B",
+            "text": "?"
+          },
+          {
             "letter": "C",
-            "text": "IS NULL"
+            "text": " :name"
           },
           {
             "letter": "D",
-            "text": "DISTINCT"
+            "text": "%(name)s"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 25,
@@ -3769,23 +3913,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
-          },
-          {
-            "letter": "B",
-            "text": "UPDATE"
-          },
-          {
-            "letter": "C",
             "text": "Соңғы енгізілген жолдың rowid мәнін"
           },
           {
+            "letter": "B",
+            "text": "Өзгертілген барлық жолдардың санын"
+          },
+          {
+            "letter": "C",
+            "text": "Сұраныстың орындалу уақытын"
+          },
+          {
             "letter": "D",
-            "text": "DELETE"
+            "text": "Кестедегі жолдардың жалпы санын"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 26,
@@ -3811,7 +3956,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 27,
@@ -3837,7 +3983,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 28,
@@ -3863,7 +4010,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 29,
@@ -3889,7 +4037,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 30,
@@ -3899,23 +4048,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "show()"
+            "text": "label.setPixmap(QPixmap(\"a.png\"))"
           },
           {
             "letter": "B",
-            "text": "QLabel.setPixmap(QPixmap(\"a.png\"))"
+            "text": "label.setText(\"a.png\")"
           },
           {
             "letter": "C",
-            "text": "update()"
+            "text": "label.setIcon(QIcon(\"a.png\"))"
           },
           {
             "letter": "D",
-            "text": "setParent()"
+            "text": "label.setStyleSheet(\"a.png\")"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 31,
@@ -3941,7 +4091,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 32,
@@ -3967,7 +4118,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 33,
@@ -3981,19 +4133,20 @@
           },
           {
             "letter": "B",
-            "text": "show()"
+            "text": "setChecked(True)"
           },
           {
             "letter": "C",
-            "text": "update()"
+            "text": "checkState()"
           },
           {
             "letter": "D",
-            "text": "setParent()"
+            "text": "toggle()"
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 34,
@@ -4019,7 +4172,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 35,
@@ -4045,7 +4199,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 36,
@@ -4059,19 +4214,20 @@
           },
           {
             "letter": "B",
-            "text": "show()"
+            "text": "QMessageBox.Ok"
           },
           {
             "letter": "C",
-            "text": "update()"
+            "text": "QMessageBox.Accepted"
           },
           {
             "letter": "D",
-            "text": "setParent()"
+            "text": "True"
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 37,
@@ -4097,7 +4253,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 38,
@@ -4107,23 +4264,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "show()"
-          },
-          {
-            "letter": "B",
-            "text": "update()"
-          },
-          {
-            "letter": "C",
             "text": "clear()"
           },
           {
+            "letter": "B",
+            "text": "setText(\"\")"
+          },
+          {
+            "letter": "C",
+            "text": "selectAll()"
+          },
+          {
             "letter": "D",
-            "text": "setParent()"
+            "text": "setPlaceholderText(\"\")"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 39,
@@ -4149,7 +4307,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 40,
@@ -4175,7 +4334,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       }
     ]
   },
@@ -4206,7 +4366,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 2,
@@ -4232,7 +4393,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 3,
@@ -4258,7 +4420,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 4,
@@ -4284,7 +4447,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 5,
@@ -4310,7 +4474,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 6,
@@ -4336,7 +4501,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 7,
@@ -4362,7 +4528,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 8,
@@ -4372,23 +4539,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "Ромб — шартты тексеру блогы"
+            "text": "Ромб"
           },
           {
             "letter": "B",
-            "text": "Алтыбұрыш — дайындау блогы"
+            "text": "Алтыбұрыш"
           },
           {
             "letter": "C",
-            "text": "Тіктөртбұрыш — процесс блогы"
+            "text": "Тіктөртбұрыш"
           },
           {
             "letter": "D",
-            "text": "Параллелограмм — енгізу/шығару блогы"
+            "text": "Параллелограмм"
           }
         ],
         "correct": "B",
-        "status": "needs_review"
+        "status": "needs_review",
+        "explanation": ""
       },
       {
         "number": 9,
@@ -4414,7 +4582,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 10,
@@ -4440,7 +4609,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 11,
@@ -4466,7 +4636,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 12,
@@ -4492,7 +4663,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 13,
@@ -4518,7 +4690,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 14,
@@ -4544,7 +4717,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 15,
@@ -4558,19 +4732,20 @@
           },
           {
             "letter": "B",
-            "text": "\"r\" — мәтіндік оқу режимі"
+            "text": "\"r\""
           },
           {
             "letter": "C",
-            "text": "\"wb\" — екілік жазу режимі"
+            "text": "\"wb\""
           },
           {
             "letter": "D",
-            "text": "\"ab\" — екілік соңына қосу режимі"
+            "text": "\"ab\""
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 16,
@@ -4584,19 +4759,20 @@
           },
           {
             "letter": "B",
-            "text": "Parent.method() — self аргументінсіз шақыру"
+            "text": "Parent.method()"
           },
           {
             "letter": "C",
-            "text": "self.method() — ағымдағы әдісті қайта шақыру"
+            "text": "self.method()"
           },
           {
             "letter": "D",
-            "text": "Child.method(self) — ұрпақ класындағы әдісті шақыру"
+            "text": "Child.method(self)"
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 17,
@@ -4622,7 +4798,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 18,
@@ -4648,7 +4825,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 19,
@@ -4674,7 +4852,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 20,
@@ -4700,7 +4879,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 21,
@@ -4726,7 +4906,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 22,
@@ -4752,7 +4933,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 23,
@@ -4778,7 +4960,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 24,
@@ -4804,7 +4987,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 25,
@@ -4814,23 +4998,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
-          },
-          {
-            "letter": "B",
-            "text": "UPDATE"
-          },
-          {
-            "letter": "C",
             "text": "cursor.execute(\"INSERT INTO t (a, b) VALUES (?, ?)\", (a, b))"
           },
           {
+            "letter": "B",
+            "text": "cursor.execute(\"INSERT INTO t VALUES (a, b)\")"
+          },
+          {
+            "letter": "C",
+            "text": "cursor.executemany(\"INSERT INTO t VALUES (?, ?)\", (a, b))"
+          },
+          {
             "letter": "D",
-            "text": "DELETE"
+            "text": "cursor.execute(\"UPDATE t SET a=?, b=?\", (a, b))"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 26,
@@ -4840,23 +5025,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
+            "text": "Екі жолдан тұратын тізім"
           },
           {
             "letter": "B",
-            "text": "UPDATE"
+            "text": "Бірінші жолды ғана"
           },
           {
             "letter": "C",
-            "text": "DELETE"
+            "text": "Барлық бес жолды"
           },
           {
             "letter": "D",
-            "text": "екі жолдан тұратын тізім"
+            "text": "Екі жолдан тұратын кортеж"
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 27,
@@ -4882,7 +5068,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 28,
@@ -4908,7 +5095,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 29,
@@ -4934,7 +5122,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 30,
@@ -4960,7 +5149,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 31,
@@ -4986,7 +5176,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 32,
@@ -5012,7 +5203,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 33,
@@ -5022,23 +5214,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "runtimeerror"
+            "text": "RuntimeError"
           },
           {
             "letter": "B",
-            "text": "show()"
+            "text": "TypeError"
           },
           {
             "letter": "C",
-            "text": "update()"
+            "text": "AttributeError"
           },
           {
             "letter": "D",
-            "text": "setParent()"
+            "text": "ImportError"
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 34,
@@ -5064,7 +5257,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 35,
@@ -5090,7 +5284,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 36,
@@ -5116,7 +5311,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 37,
@@ -5126,23 +5322,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
-          },
-          {
-            "letter": "B",
             "text": "QTableWidget"
           },
           {
+            "letter": "B",
+            "text": "QListWidget"
+          },
+          {
             "letter": "C",
-            "text": "UPDATE"
+            "text": "QTreeWidget"
           },
           {
             "letter": "D",
-            "text": "DELETE"
+            "text": "QTableView"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 38,
@@ -5168,7 +5365,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 39,
@@ -5194,7 +5392,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 40,
@@ -5220,7 +5419,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       }
     ]
   },
@@ -5251,7 +5451,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 2,
@@ -5277,7 +5478,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 3,
@@ -5303,7 +5505,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 4,
@@ -5329,7 +5532,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 5,
@@ -5355,7 +5559,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 6,
@@ -5381,7 +5586,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 7,
@@ -5407,7 +5613,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 8,
@@ -5433,7 +5640,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 9,
@@ -5459,7 +5667,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 10,
@@ -5485,7 +5694,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 11,
@@ -5511,7 +5721,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 12,
@@ -5537,7 +5748,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 13,
@@ -5563,7 +5775,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 14,
@@ -5589,7 +5802,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 15,
@@ -5615,7 +5829,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 16,
@@ -5641,7 +5856,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 17,
@@ -5667,7 +5883,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 18,
@@ -5693,7 +5910,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 19,
@@ -5719,7 +5937,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 20,
@@ -5729,23 +5948,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "WHERE"
-          },
-          {
-            "letter": "B",
             "text": "HAVING COUNT(*) > 20"
           },
           {
+            "letter": "B",
+            "text": "WHERE COUNT(*) > 20"
+          },
+          {
             "letter": "C",
-            "text": "BETWEEN"
+            "text": "GROUP BY COUNT(*) > 20"
           },
           {
             "letter": "D",
-            "text": "?"
+            "text": "ORDER BY COUNT(*) > 20"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 21,
@@ -5771,7 +5991,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 22,
@@ -5797,7 +6018,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 23,
@@ -5807,23 +6029,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
-          },
-          {
-            "letter": "B",
             "text": "Біртұтас логикалық операциялар жиынтығы"
           },
           {
+            "letter": "B",
+            "text": "Бір SQL сұранысының атауы"
+          },
+          {
             "letter": "C",
-            "text": "UPDATE"
+            "text": "Кестелер арасындағы сыртқы кілт"
           },
           {
             "letter": "D",
-            "text": "DELETE"
+            "text": "Деректер қорындағы индекс түрі"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 24,
@@ -5837,19 +6060,20 @@
           },
           {
             "letter": "B",
-            "text": "SELECT"
+            "text": "PostgreSQL"
           },
           {
             "letter": "C",
-            "text": "UPDATE"
+            "text": "MySQL Server"
           },
           {
             "letter": "D",
-            "text": "DELETE"
+            "text": "Oracle Database"
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 25,
@@ -5859,23 +6083,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
-          },
-          {
-            "letter": "B",
             "text": "Сәтті аяқталса commit жасайды, қате болса rollback жасайды"
           },
           {
+            "letter": "B",
+            "text": "Әр сұраныстан кейін байланысты жабады"
+          },
+          {
             "letter": "C",
-            "text": "UPDATE"
+            "text": "Тек SELECT сұраныстарын орындауға мүмкіндік береді"
           },
           {
             "letter": "D",
-            "text": "DELETE"
+            "text": "Транзакцияны автоматты түрде бастамай, барлық өзгерісті болдырмайды"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 26,
@@ -5901,7 +6126,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 27,
@@ -5911,23 +6137,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
-          },
-          {
-            "letter": "B",
             "text": "Бірден көпке"
           },
           {
+            "letter": "B",
+            "text": "Бірден бірге"
+          },
+          {
             "letter": "C",
-            "text": "UPDATE"
+            "text": "Көптен бірге"
           },
           {
             "letter": "D",
-            "text": "DELETE"
+            "text": "Көптен көпке"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 28,
@@ -5953,7 +6180,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 29,
@@ -5979,7 +6207,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 30,
@@ -6005,7 +6234,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 31,
@@ -6031,7 +6261,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 32,
@@ -6057,7 +6288,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 33,
@@ -6083,7 +6315,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 34,
@@ -6109,7 +6342,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 35,
@@ -6119,23 +6353,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "show()"
-          },
-          {
-            "letter": "B",
             "text": "repaint()"
           },
           {
-            "letter": "C",
+            "letter": "B",
             "text": "update()"
           },
           {
+            "letter": "C",
+            "text": "paintEvent()"
+          },
+          {
             "letter": "D",
-            "text": "setParent()"
+            "text": "refresh()"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 36,
@@ -6149,19 +6384,20 @@
           },
           {
             "letter": "B",
-            "text": "show()"
+            "text": "mousePressEvent()"
           },
           {
             "letter": "C",
-            "text": "update()"
+            "text": "mouseReleaseEvent()"
           },
           {
             "letter": "D",
-            "text": "setParent()"
+            "text": "mouseMoveEvent()"
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 37,
@@ -6187,7 +6423,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 38,
@@ -6201,19 +6438,20 @@
           },
           {
             "letter": "B",
-            "text": "update()"
+            "text": "close()"
           },
           {
             "letter": "C",
-            "text": "show()"
+            "text": "hide()"
           },
           {
             "letter": "D",
-            "text": "setParent()"
+            "text": "setParent(None)"
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 39,
@@ -6239,7 +6477,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 40,
@@ -6265,7 +6504,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       }
     ]
   },
@@ -6296,7 +6536,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 2,
@@ -6322,7 +6563,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 3,
@@ -6348,7 +6590,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 4,
@@ -6374,7 +6617,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 5,
@@ -6400,7 +6644,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 6,
@@ -6426,7 +6671,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 7,
@@ -6452,7 +6698,8 @@
           }
         ],
         "correct": "A",
-        "status": "needs_review"
+        "status": "needs_review",
+        "explanation": ""
       },
       {
         "number": 8,
@@ -6478,7 +6725,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 9,
@@ -6504,7 +6752,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 10,
@@ -6530,7 +6779,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 11,
@@ -6556,7 +6806,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 12,
@@ -6582,7 +6833,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 13,
@@ -6608,7 +6860,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 14,
@@ -6634,7 +6887,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 15,
@@ -6660,7 +6914,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 16,
@@ -6686,7 +6941,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 17,
@@ -6712,7 +6968,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 18,
@@ -6738,7 +6995,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 19,
@@ -6764,7 +7022,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 20,
@@ -6774,23 +7033,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
-          },
-          {
-            "letter": "B",
             "text": "SELECT manager_id, SUM(amount) FROM sales GROUP BY manager_id;"
           },
           {
+            "letter": "B",
+            "text": "SELECT manager_id, COUNT(amount) FROM sales GROUP BY manager_id;"
+          },
+          {
             "letter": "C",
-            "text": "UPDATE"
+            "text": "SELECT manager_id, SUM(amount) FROM sales ORDER BY manager_id;"
           },
           {
             "letter": "D",
-            "text": "DELETE"
+            "text": "SELECT manager_id, AVG(amount) FROM sales GROUP BY amount;"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 21,
@@ -6816,7 +7076,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 22,
@@ -6826,23 +7087,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "MIN()"
-          },
-          {
-            "letter": "B",
             "text": "DELETE жолдарды жояды, DROP TABLE кестені жояды"
           },
           {
+            "letter": "B",
+            "text": "DELETE кестені жояды, DROP TABLE жолдарды жояды"
+          },
+          {
             "letter": "C",
-            "text": "?"
+            "text": "DELETE тек құрылымды өзгертеді, DROP TABLE мәндерді өзгертеді"
           },
           {
             "letter": "D",
-            "text": "DROP TABLE"
+            "text": "Екі команда да тек бір жолды жаңартады"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 23,
@@ -6868,7 +7130,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 24,
@@ -6878,23 +7141,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
-          },
-          {
-            "letter": "B",
-            "text": "UPDATE"
-          },
-          {
-            "letter": "C",
             "text": "executemany()"
           },
           {
+            "letter": "B",
+            "text": "execute()"
+          },
+          {
+            "letter": "C",
+            "text": "fetchmany()"
+          },
+          {
             "letter": "D",
-            "text": "DELETE"
+            "text": "executescript()"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 25,
@@ -6904,23 +7168,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
-          },
-          {
-            "letter": "B",
-            "text": "UPDATE"
-          },
-          {
-            "letter": "C",
             "text": "sqlite3.connect('shop.db')"
           },
           {
+            "letter": "B",
+            "text": "sqlite3.cursor('shop.db')"
+          },
+          {
+            "letter": "C",
+            "text": "sqlite3.open('shop.db')"
+          },
+          {
             "letter": "D",
-            "text": "DELETE"
+            "text": "sqlite3.execute('shop.db')"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 26,
@@ -6946,7 +7211,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 27,
@@ -6956,23 +7222,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
-          },
-          {
-            "letter": "B",
-            "text": "UPDATE"
-          },
-          {
-            "letter": "C",
             "text": "DECIMAL"
           },
           {
+            "letter": "B",
+            "text": "FLOAT"
+          },
+          {
+            "letter": "C",
+            "text": "TEXT"
+          },
+          {
             "letter": "D",
-            "text": "DELETE"
+            "text": "BOOLEAN"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 28,
@@ -6998,7 +7265,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 29,
@@ -7008,23 +7276,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "update()"
+            "text": "statusBar().showMessage('Дайын', 3000)"
           },
           {
             "letter": "B",
-            "text": "show()"
+            "text": "statusBar().setText('Дайын', 3000)"
           },
           {
             "letter": "C",
-            "text": "setParent()"
+            "text": "statusBar().show('Дайын', 3000)"
           },
           {
             "letter": "D",
-            "text": "statusBar().showMessage('Дайын', 3000)"
+            "text": "statusBar().setMessage('Дайын', 3000)"
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 30,
@@ -7038,19 +7307,20 @@
           },
           {
             "letter": "B",
-            "text": "show()"
+            "text": "QThread"
           },
           {
             "letter": "C",
-            "text": "update()"
+            "text": "QEventLoop"
           },
           {
             "letter": "D",
-            "text": "setParent()"
+            "text": "QElapsedTimer"
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 31,
@@ -7076,7 +7346,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 32,
@@ -7086,23 +7357,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "show()"
-          },
-          {
-            "letter": "B",
             "text": "mouseMoveEvent()"
           },
           {
+            "letter": "B",
+            "text": "mousePressEvent()"
+          },
+          {
             "letter": "C",
-            "text": "update()"
+            "text": "mouseReleaseEvent()"
           },
           {
             "letter": "D",
-            "text": "setParent()"
+            "text": "mouseDoubleClickEvent()"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 33,
@@ -7128,7 +7400,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 34,
@@ -7154,7 +7427,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 35,
@@ -7164,23 +7438,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "update()"
-          },
-          {
-            "letter": "B",
-            "text": "show()"
-          },
-          {
-            "letter": "C",
             "text": "setStyleSheet('background-color: yellow;')"
           },
           {
+            "letter": "B",
+            "text": "setPalette(QPalette().setColor(QPalette.Window, Qt.yellow))"
+          },
+          {
+            "letter": "C",
+            "text": "setBackgroundRole(QPalette.Highlight)"
+          },
+          {
             "letter": "D",
-            "text": "setParent()"
+            "text": "setStyleSheet('color: yellow;')"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 36,
@@ -7206,7 +7481,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 37,
@@ -7232,7 +7508,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 38,
@@ -7258,7 +7535,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 39,
@@ -7284,7 +7562,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 40,
@@ -7310,7 +7589,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       }
     ]
   },
@@ -7341,7 +7621,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 2,
@@ -7367,7 +7648,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 3,
@@ -7393,7 +7675,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 4,
@@ -7419,7 +7702,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 5,
@@ -7445,7 +7729,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 6,
@@ -7471,7 +7756,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 7,
@@ -7497,7 +7783,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 8,
@@ -7523,7 +7810,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 9,
@@ -7549,7 +7837,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 10,
@@ -7575,7 +7864,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 11,
@@ -7601,7 +7891,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 12,
@@ -7627,7 +7918,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 13,
@@ -7653,7 +7945,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 14,
@@ -7663,7 +7956,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "name — файл атауын береді"
+            "text": "name"
           },
           {
             "letter": "B",
@@ -7671,15 +7964,16 @@
           },
           {
             "letter": "C",
-            "text": "mode — ашылу режимін көрсетеді"
+            "text": "mode"
           },
           {
             "letter": "D",
-            "text": "readable() — оқуға болатынын тексереді"
+            "text": "readable()"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 15,
@@ -7705,7 +7999,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 16,
@@ -7731,7 +8026,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 17,
@@ -7757,7 +8053,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 18,
@@ -7783,7 +8080,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 19,
@@ -7809,7 +8107,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 20,
@@ -7835,7 +8134,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 21,
@@ -7861,7 +8161,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 22,
@@ -7871,23 +8172,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "UNIQUE"
-          },
-          {
-            "letter": "B",
-            "text": "?"
-          },
-          {
-            "letter": "C",
             "text": "Клиент жолы сақталады, тапсырыс бағандары NULL болады"
           },
           {
+            "letter": "B",
+            "text": "Тек тапсырысы бар клиенттер қайтарылады"
+          },
+          {
+            "letter": "C",
+            "text": "Тапсырыс жолы сақталады, клиент бағандары NULL болады"
+          },
+          {
             "letter": "D",
-            "text": "MAX()"
+            "text": "Сәйкес емес екі жақтағы жолдар да міндетті түрде қайтарылады"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 23,
@@ -7913,7 +8215,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 24,
@@ -7923,23 +8226,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
+            "text": "Берілген мәндер жиынына сәйкестігін тексереді"
           },
           {
             "letter": "B",
-            "text": "UPDATE"
+            "text": "Мәннің көрсетілген аралықта екенін тексереді"
           },
           {
             "letter": "C",
-            "text": "DELETE"
+            "text": "Мәтіннің үлгіге сәйкестігін тексереді"
           },
           {
             "letter": "D",
-            "text": "Берілген мәндер жиынына сәйкестігін тексереді"
+            "text": "Ішкі сұраныстың бос еместігін тексереді"
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 25,
@@ -7949,23 +8253,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
+            "text": "psycopg2.connect()"
           },
           {
             "letter": "B",
-            "text": "psycopg2.connect"
+            "text": "sqlite3.connect()"
           },
           {
             "letter": "C",
-            "text": "UPDATE"
+            "text": "psycopg2.cursor()"
           },
           {
             "letter": "D",
-            "text": "DELETE"
+            "text": "psycopg2.execute()"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 26,
@@ -7991,7 +8296,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 27,
@@ -8001,23 +8307,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
-          },
-          {
-            "letter": "B",
-            "text": "UPDATE"
-          },
-          {
-            "letter": "C",
             "text": "Барлық операция орындалады немесе ешқайсысы орындалмайды"
           },
           {
+            "letter": "B",
+            "text": "Транзакциядағы барлық сұраныс бір уақытта орындалады"
+          },
+          {
+            "letter": "C",
+            "text": "Әр сұраныс жеке-жеке автоматты бекітіледі"
+          },
+          {
             "letter": "D",
-            "text": "DELETE"
+            "text": "Қате болса тек соңғы сұраныс кері қайтарылады"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 28,
@@ -8043,7 +8350,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 29,
@@ -8069,7 +8377,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 30,
@@ -8095,7 +8404,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 31,
@@ -8121,7 +8431,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 32,
@@ -8147,7 +8458,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 33,
@@ -8173,7 +8485,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 34,
@@ -8199,7 +8512,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 35,
@@ -8225,7 +8539,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 36,
@@ -8235,23 +8550,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "show()"
-          },
-          {
-            "letter": "B",
-            "text": "update()"
-          },
-          {
-            "letter": "C",
             "text": "clear()"
           },
           {
+            "letter": "B",
+            "text": "takeItem()"
+          },
+          {
+            "letter": "C",
+            "text": "removeItem()"
+          },
+          {
             "letter": "D",
-            "text": "setParent()"
+            "text": "deleteLater()"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 37,
@@ -8277,7 +8593,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 38,
@@ -8303,7 +8620,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 39,
@@ -8329,7 +8647,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 40,
@@ -8355,7 +8674,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       }
     ]
   },
@@ -8386,7 +8706,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 2,
@@ -8412,7 +8733,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 3,
@@ -8438,7 +8760,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 4,
@@ -8464,7 +8787,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 5,
@@ -8490,7 +8814,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 6,
@@ -8516,7 +8841,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 7,
@@ -8526,23 +8852,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
+            "text": "Трассировка кестесі"
           },
           {
             "letter": "B",
-            "text": "UPDATE"
+            "text": "Блок-схема"
           },
           {
             "letter": "C",
-            "text": "DELETE"
+            "text": "Псевдокод"
           },
           {
             "letter": "D",
-            "text": "Трассировка кестесі"
+            "text": "Деректер сөздігі"
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 8,
@@ -8568,7 +8895,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 9,
@@ -8594,7 +8922,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 10,
@@ -8620,7 +8949,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 11,
@@ -8646,7 +8976,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 12,
@@ -8656,15 +8987,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "os.mkdir() — каталог құрады"
+            "text": "os.mkdir()"
           },
           {
             "letter": "B",
-            "text": "os.remove() — файлды жояды"
+            "text": "os.remove()"
           },
           {
             "letter": "C",
-            "text": "os.getcwd() — ағымдағы каталогты қайтарады"
+            "text": "os.getcwd()"
           },
           {
             "letter": "D",
@@ -8672,7 +9003,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 13,
@@ -8698,7 +9030,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 14,
@@ -8708,15 +9041,15 @@
         "options": [
           {
             "letter": "A",
-            "text": "__repr__() — объектінің ресми көрінісін береді"
+            "text": "__repr__()"
           },
           {
             "letter": "B",
-            "text": "__format__() — пішімделген көрінісін береді"
+            "text": "__format__()"
           },
           {
             "letter": "C",
-            "text": "__bytes__() — байттық көрінісін береді"
+            "text": "__bytes__()"
           },
           {
             "letter": "D",
@@ -8724,7 +9057,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 15,
@@ -8750,7 +9084,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 16,
@@ -8776,7 +9111,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 17,
@@ -8802,7 +9138,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 18,
@@ -8812,23 +9149,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
-          },
-          {
-            "letter": "B",
-            "text": "UPDATE"
-          },
-          {
-            "letter": "C",
             "text": "Ең жоғары mark мәні бар студенттердің аттарын"
           },
           {
+            "letter": "B",
+            "text": "Орташа mark мәнінен жоғары студенттердің аттарын"
+          },
+          {
+            "letter": "C",
+            "text": "Ең төмен mark мәні бар студенттердің аттарын"
+          },
+          {
             "letter": "D",
-            "text": "DELETE"
+            "text": "mark мәні қайталанбайтын студенттердің аттарын"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 19,
@@ -8838,7 +9176,7 @@
         "options": [
           {
             "letter": "A",
-            "text": "% — нөл немесе одан көп таңба"
+            "text": "%"
           },
           {
             "letter": "B",
@@ -8846,15 +9184,16 @@
           },
           {
             "letter": "C",
-            "text": "[abc] — жиындағы бір таңба"
+            "text": "[abc]"
           },
           {
             "letter": "D",
-            "text": "%_ — кез келген жол және бір таңба"
+            "text": "%_"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 20,
@@ -8864,23 +9203,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "SELECT"
+            "text": "Екі кестедегі сәйкес және сәйкес емес жолдардың бәрін қайтарады"
           },
           {
             "letter": "B",
-            "text": "UPDATE"
+            "text": "Тек екі кестеде де сәйкес келетін жолдарды қайтарады"
           },
           {
             "letter": "C",
-            "text": "DELETE"
+            "text": "Сол жақ кестедегі барлық жолдарды және оң жақтағы сәйкестерді қайтарады"
           },
           {
             "letter": "D",
-            "text": "Екі кестедегі сәйкес және сәйкес емес жолдардың бәрін қайтарады"
+            "text": "Оң жақ кестедегі барлық жолдарды және сол жақтағы сәйкестерді қайтарады"
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 21,
@@ -8890,23 +9230,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "MIN()"
+            "text": "UNKNOWN"
           },
           {
             "letter": "B",
-            "text": "UNIQUE"
+            "text": "TRUE"
           },
           {
             "letter": "C",
-            "text": "HAVING"
+            "text": "FALSE"
           },
           {
             "letter": "D",
-            "text": "UNKNOWN"
+            "text": "NULL"
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 22,
@@ -8916,23 +9257,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "UNIQUE"
-          },
-          {
-            "letter": "B",
-            "text": "LIKE"
-          },
-          {
-            "letter": "C",
             "text": "Нәтижені ең көбі 3 жолмен шектейді"
           },
           {
+            "letter": "B",
+            "text": "Алғашқы 3 жолды өткізіп жібереді"
+          },
+          {
+            "letter": "C",
+            "text": "Нәтижені дәл 3 жолға толықтырады"
+          },
+          {
             "letter": "D",
-            "text": "AVG()"
+            "text": "Сұранысты 3 рет қайталайды"
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 23,
@@ -8958,7 +9300,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 24,
@@ -8984,7 +9327,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 25,
@@ -9010,7 +9354,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 26,
@@ -9020,23 +9365,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "str"
-          },
-          {
-            "letter": "B",
             "text": "x, y, ені, биіктігі"
           },
           {
+            "letter": "B",
+            "text": "x, y, биіктігі, ені"
+          },
+          {
             "letter": "C",
-            "text": "readline()"
+            "text": "ені, биіктігі, x, y"
           },
           {
             "letter": "D",
-            "text": "return"
+            "text": "сол жақ, жоғарғы жақ, оң жақ, төменгі жақ"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 27,
@@ -9062,7 +9408,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 28,
@@ -9072,23 +9419,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "show()"
+            "text": "setFont(QFont('Arial', 14))"
           },
           {
             "letter": "B",
-            "text": "update()"
+            "text": "setStyleSheet('font: 14 Arial;')"
           },
           {
             "letter": "C",
-            "text": "setParent()"
+            "text": "setTextFont('Arial', 14)"
           },
           {
             "letter": "D",
-            "text": "setFont(QFont('Arial', 14))"
+            "text": "setFont('Arial', 14)"
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 29,
@@ -9114,7 +9462,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 30,
@@ -9124,23 +9473,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "show()"
-          },
-          {
-            "letter": "B",
             "text": "1 B"
           },
           {
+            "letter": "B",
+            "text": "0 A"
+          },
+          {
             "letter": "C",
-            "text": "update()"
+            "text": "2 C"
           },
           {
             "letter": "D",
-            "text": "setParent()"
+            "text": "1 C"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 31,
@@ -9166,7 +9516,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 32,
@@ -9192,7 +9543,8 @@
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 33,
@@ -9218,7 +9570,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 34,
@@ -9228,23 +9581,24 @@
         "options": [
           {
             "letter": "A",
-            "text": "show()"
-          },
-          {
-            "letter": "B",
             "text": "raise_()"
           },
           {
+            "letter": "B",
+            "text": "lower()"
+          },
+          {
             "letter": "C",
-            "text": "update()"
+            "text": "activateWindow()"
           },
           {
             "letter": "D",
-            "text": "setParent()"
+            "text": "setFocus()"
           }
         ],
         "correct": "B",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 35,
@@ -9270,7 +9624,8 @@
           }
         ],
         "correct": "C",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 36,
@@ -9296,7 +9651,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 37,
@@ -9322,7 +9678,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 38,
@@ -9348,7 +9705,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 39,
@@ -9374,7 +9732,8 @@
           }
         ],
         "correct": "D",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       },
       {
         "number": 40,
@@ -9400,7 +9759,8 @@
           }
         ],
         "correct": "A",
-        "status": "verified"
+        "status": "verified",
+        "explanation": ""
       }
     ]
   }
