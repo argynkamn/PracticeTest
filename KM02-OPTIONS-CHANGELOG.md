@@ -13,3 +13,6 @@
 - Vite production build was not run: Vite is not installed in this runtime (`vite: not found`). Run `npm install` before `npm run build` locally.
 
 Note: this update improves the identified weak option sets; it is not an official validation of the answer key against an instructor-provided key.
+
+- 1-нұсқа, 18-сұрақ: жауаптар функция атауларынан функция әрекеттерінің параллель сипаттамаларына ауыстырылды.
+- 1-нұсқа, 25-сұрақ: позициялық параметр туралы сұрақ нақтыланды; `?` дұрыс жауап ретінде белгіленді, `:name` атаулы параметрден ажыратылды.
