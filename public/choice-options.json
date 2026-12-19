@@ -907,7 +907,7 @@
       "itemText(index)",
       "setCurrentIndex(index)"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "scoringStatus": "verified",
     "generated": true
   },

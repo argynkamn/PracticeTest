@@ -1122,9 +1122,9 @@
   {
     "variant": 5,
     "number": 1,
-    "correct": "B",
-    "explanation": "Біріктіру (JOIN) түрі — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "A",
+    "explanation": "Шарт ішкі сұраныстың кемінде бір мәнімен салыстыру орындалса, ақиқат болады",
+    "status": "verified"
   },
   {
     "variant": 5,
@@ -1157,9 +1157,9 @@
   {
     "variant": 5,
     "number": 6,
-    "correct": "E",
-    "explanation": "NULL мәнін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "A",
+    "explanation": "Екі жиында да бар жолдарды",
+    "status": "verified"
   },
   {
     "variant": 5,
@@ -1171,16 +1171,16 @@
   {
     "variant": 5,
     "number": 8,
-    "correct": "C",
-    "explanation": "Әр сұраныста ORDER BY міндетті болуы — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "D",
+    "explanation": "Әр сұраныстағы бағандар саны бірдей болуы",
+    "status": "verified"
   },
   {
     "variant": 5,
     "number": 9,
-    "correct": "B",
-    "explanation": "Тек ішкі сұраныстарда — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "D",
+    "explanation": "Иә",
+    "status": "verified"
   },
   {
     "variant": 5,
@@ -1213,23 +1213,23 @@
   {
     "variant": 5,
     "number": 14,
-    "correct": "D",
-    "explanation": "NULL мәні бар бір жол — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "Бос нәтиже",
+    "status": "verified"
   },
   {
     "variant": 5,
     "number": 15,
-    "correct": "E",
-    "explanation": "Қайталанатындарды қоса алғандағы барлық жолдарды — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "D",
+    "explanation": "Екі жиынның қайталанбайтын жолдарын",
+    "status": "verified"
   },
   {
     "variant": 5,
     "number": 16,
-    "correct": "B",
-    "explanation": "NULL мәндері бар бөлімдерді — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "D",
+    "explanation": "Жалақы қорының жиынтығы 50 000-нан асатын бөлімдерді",
+    "status": "verified"
   },
   {
     "variant": 5,
@@ -1248,9 +1248,9 @@
   {
     "variant": 5,
     "number": 19,
-    "correct": "B",
-    "explanation": "Ең жоғары жалақы алатын қызметкерлер тобын — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "E",
+    "explanation": "Жалақысы орташадан жоғары қызметкерлерді",
+    "status": "verified"
   },
   {
     "variant": 5,
@@ -1262,9 +1262,9 @@
   {
     "variant": 5,
     "number": 21,
-    "correct": "E",
-    "explanation": "Сақтық көшірме жасау құралы — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "Жолдарды іздеуді жылдамдататын деректер құрылымы",
+    "status": "verified"
   },
   {
     "variant": 5,
@@ -1276,9 +1276,9 @@
   {
     "variant": 5,
     "number": 23,
-    "correct": "B",
-    "explanation": "Индекстер VACUUM-ды жылдамдатады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "C",
+    "explanation": "Әр INSERT кезінде кестенің барлық индекстері жаңартылуы керек",
+    "status": "verified"
   },
   {
     "variant": 5,
@@ -1297,30 +1297,30 @@
   {
     "variant": 5,
     "number": 26,
-    "correct": "C",
-    "explanation": "Транзакциялар журналын — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "A",
+    "explanation": "Сұраныстың нақты орындалу уақытын (сұраныс шынымен орындалады)",
+    "status": "verified"
   },
   {
     "variant": 5,
     "number": 27,
-    "correct": "B",
-    "explanation": "VACUUM-ды баяулатады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "E",
+    "explanation": "Артық, қажетсіз деректер алынады",
+    "status": "verified"
   },
   {
     "variant": 5,
     "number": 28,
-    "correct": "B",
-    "explanation": "Тек жолдар (мәтін) үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "Иә",
+    "status": "verified"
   },
   {
     "variant": 5,
     "number": 29,
-    "correct": "E",
-    "explanation": "B-tree индексі қолданылса — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "B",
+    "explanation": "Үлгі % таңбасынан басталса",
+    "status": "verified"
   },
   {
     "variant": 5,
@@ -1332,72 +1332,72 @@
   {
     "variant": 5,
     "number": 31,
-    "correct": "B",
-    "explanation": "VACUUM-ды жылдамдату үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "D",
+    "explanation": "Күрделі сұраныстарды жеңілдету үшін",
+    "status": "verified"
   },
   {
     "variant": 5,
     "number": 32,
-    "correct": "B",
-    "explanation": "Тек INNER JOIN — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "D",
+    "explanation": "Иә",
+    "status": "verified"
   },
   {
     "variant": 5,
     "number": 33,
-    "correct": "E",
-    "explanation": "Индекстерді қажет етпейді — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "Сұраныс нәтижесін физикалық түрде сақтайды",
+    "status": "verified"
   },
   {
     "variant": 5,
     "number": 34,
-    "correct": "B",
-    "explanation": "Индекстер құрады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "E",
+    "explanation": "Сақталған деректерді қайта есептеп, жаңартады",
+    "status": "verified"
   },
   {
     "variant": 5,
     "number": 35,
-    "correct": "D",
-    "explanation": "Тек индекстер болғанда — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "A",
+    "explanation": "Болады, егер көрініс қарапайым (жаңартылатын) болса",
+    "status": "verified"
   },
   {
     "variant": 5,
     "number": 36,
-    "correct": "B",
-    "explanation": "Индекстеуді жылдамдату үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "Құпия бағандарды жасыру үшін",
+    "status": "verified"
   },
   {
     "variant": 5,
     "number": 37,
-    "correct": "C",
-    "explanation": "Тек GRANT арқылы — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "D",
+    "explanation": "Иә",
+    "status": "verified"
   },
   {
     "variant": 5,
     "number": 38,
-    "correct": "E",
-    "explanation": "Индекстер жоқ болса — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "A",
+    "explanation": "Алдын ала есептелген нәтижелерді жылдам оқу қажет болса",
+    "status": "verified"
   },
   {
     "variant": 5,
     "number": 39,
-    "correct": "C",
-    "explanation": "Репликация — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "E",
+    "explanation": "Кестені бөліктерге (секцияларға) бөлу",
+    "status": "verified"
   },
   {
     "variant": 5,
     "number": 40,
-    "correct": "B",
-    "explanation": "VACUUM — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "A",
+    "explanation": "Мәндер ауқымы (диапазон) бойынша SELECT",
+    "status": "verified"
   },
   {
     "variant": 6,
@@ -1409,121 +1409,121 @@
   {
     "variant": 6,
     "number": 2,
-    "correct": "B",
-    "explanation": "Индекстерді сақтайды — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "E",
+    "explanation": "Құрылымы мен бөлу ережелерін сақтайды",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 3,
-    "correct": "E",
-    "explanation": "Индексті қайта құрады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "D",
+    "explanation": "Бөлу тәсілін анықтайды",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 4,
-    "correct": "D",
-    "explanation": "Индекс түрі — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "B",
+    "explanation": "Күндер немесе сандар ауқымы",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 5,
-    "correct": "D",
-    "explanation": "EXPLAIN жұмысын жылдамдатады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "B",
+    "explanation": "Сұраныстарда қай партициялар қолданылатыны соған байланысты",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 6,
-    "correct": "E",
-    "explanation": "Тек бірегей кілттер — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "D",
+    "explanation": "Иә",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 7,
-    "correct": "A",
-    "explanation": "PostgreSQL жаңа партицияны автоматты түрде құрады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "Қате шығады",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 8,
-    "correct": "E",
-    "explanation": "Тек VACUUM кезінде — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "C",
+    "explanation": "Иә",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 9,
-    "correct": "C",
-    "explanation": "Транзакциялар режимі — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "E",
+    "explanation": "Деректер тұтастығын қамтамасыз ететін шектеу",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 10,
-    "correct": "D",
-    "explanation": "Индекстеу — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "E",
+    "explanation": "Мәндердің ережелерге сәйкестігін тексеру",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 11,
-    "correct": "A",
-    "explanation": "PRIMARY KEY NULL мәніне рұқсат береді — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "PRIMARY KEY NULL мәніне жол бермейді",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 12,
-    "correct": "C",
-    "explanation": "UPDATE-ті жылдамдату үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "B",
+    "explanation": "Қауіпсіздікті қамтамасыз ету үшін",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 13,
-    "correct": "C",
-    "explanation": "Индекстерді жаңартады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "D",
+    "explanation": "Құқықтар береді",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 14,
-    "correct": "A",
-    "explanation": "ANALYZE-ді іске қосады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "D",
+    "explanation": "Бұрын берілген құқықтарды қайтарып алады",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 15,
-    "correct": "B",
-    "explanation": "Тек суперпайдаланушы — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "Иә",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 16,
-    "correct": "E",
-    "explanation": "Шифрлауды VIEW-да қолдануға болмайды — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "A",
+    "explanation": "Хештеу қайтымсыз",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 17,
-    "correct": "D",
-    "explanation": "Тек VACUUM арқылы — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "C",
+    "explanation": "Иә, VIEW арқылы",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 18,
-    "correct": "C",
-    "explanation": "VACUUM орындау үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "A",
+    "explanation": "Резервтік көшірме жасау үшін",
+    "status": "verified"
   },
   {
     "variant": 6,
@@ -1542,9 +1542,9 @@
   {
     "variant": 6,
     "number": 21,
-    "correct": "E",
-    "explanation": "Тек индекстермен бірге — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "B",
+    "explanation": "Иә",
+    "status": "verified"
   },
   {
     "variant": 6,
@@ -1570,23 +1570,23 @@
   {
     "variant": 6,
     "number": 25,
-    "correct": "D",
-    "explanation": "Транзакциялар менеджері — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "B",
+    "explanation": "Linux-тағы тапсырмалар жоспарлаушысы",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 26,
-    "correct": "C",
-    "explanation": "Тек графикалық интерфейс арқылы — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "A",
+    "explanation": "Иә, psql арқылы",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 27,
-    "correct": "D",
-    "explanation": "WAL баптау үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "A",
+    "explanation": "SQL тапсырмаларын жоспарлау үшін",
+    "status": "verified"
   },
   {
     "variant": 6,
@@ -1605,30 +1605,30 @@
   {
     "variant": 6,
     "number": 30,
-    "correct": "D",
-    "explanation": "UPDATE-ті жылдамдату үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "E",
+    "explanation": "Баяу сұраныстарды анықтау үшін",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 31,
-    "correct": "C",
-    "explanation": "Кестелерді индекстейді — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "A",
+    "explanation": "Пайдаланылмайтын жолдарды жояды",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 32,
-    "correct": "C",
-    "explanation": "CRON тапсырмаларын жоспарлау — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "D",
+    "explanation": "Кесте статистикасын жаңарту",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 33,
-    "correct": "D",
-    "explanation": "Индекстерді қайта құрады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "A",
+    "explanation": "Сұраныстың орындалу жоспарын",
+    "status": "verified"
   },
   {
     "variant": 6,
@@ -1661,23 +1661,23 @@
   {
     "variant": 6,
     "number": 38,
-    "correct": "C",
-    "explanation": "VACUUM-ды жылдамдатады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "B",
+    "explanation": "Кестелерді байланыстырады және деректер тұтастығын сақтайды",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 39,
-    "correct": "D",
-    "explanation": "Индекстерге қойылатын шектеу — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "A",
+    "explanation": "Бағанды міндетті түрде толтыру",
+    "status": "verified"
   },
   {
     "variant": 6,
     "number": 40,
-    "correct": "C",
-    "explanation": "CRON тапсырмаларын баптау — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "B",
+    "explanation": "Аутентификация мен қатынауды баптау",
+    "status": "verified"
   },
   {
     "variant": 7,
@@ -1689,65 +1689,65 @@
   {
     "variant": 7,
     "number": 2,
-    "correct": "A",
-    "explanation": "Тіркелгі деректерінің сақтық көшірмесі жасалады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "D",
+    "explanation": "Құпиясөз сақтауға қауіпсіз, кері қайтарылмайтын мәнге айналады",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 3,
-    "correct": "D",
-    "explanation": "Индекс түрі — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "A",
+    "explanation": "Пайдаланушы тіркелгісі немесе пайдаланушылар тобы",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 4,
-    "correct": "C",
-    "explanation": "Сақтық көшірме жасау — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "E",
+    "explanation": "Алынған артықшылықтарды басқа рөлдерге беру",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 5,
-    "correct": "E",
-    "explanation": "CRON тапсырмаларын жоспарлайды — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "Қосылған клиенттердің ағымдағы сессиялары туралы мәліметтер",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 6,
-    "correct": "A",
-    "explanation": "Индексті қайта құрады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "B",
+    "explanation": "Материалдандырылған көріністі одан оқуды бұғаттамай жаңартады",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 7,
-    "correct": "D",
-    "explanation": "Жаңа индекстер құру — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "E",
+    "explanation": "Сұрауға қажетті партицияларға ғана жүгіну",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 8,
-    "correct": "D",
-    "explanation": "Индекстер өте үлкен болғанда — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "B",
+    "explanation": "Жолдарды партициялар арасында біркелкі бөлу қажет болғанда",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 9,
-    "correct": "B",
-    "explanation": "EXPLAIN арқылы — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "D",
+    "explanation": "pgAgent журналы (логтары) арқылы",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 10,
-    "correct": "B",
-    "explanation": "Сақтық көшірме жасау барысы — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "A",
+    "explanation": "Ескертулер және ықтимал қауіпті жағдайлар",
+    "status": "verified"
   },
   {
     "variant": 7,
@@ -1759,44 +1759,44 @@
   {
     "variant": 7,
     "number": 12,
-    "correct": "B",
-    "explanation": "Индекстермен жасалған операцияларды журналға жазу — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "E",
+    "explanation": "Белгіленген шектен ұзақ орындалған сұрауларды журналға жазу",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 13,
-    "correct": "B",
-    "explanation": "Индекстер тізімі — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "A",
+    "explanation": "Пайдаланушы кестелеріне жүгіну статистикасы",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 14,
-    "correct": "A",
-    "explanation": "CRON тапсырмаларын жоспарлау үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "PostgreSQL-ді графикалық интерфейс арқылы әкімшілендіру үшін",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 15,
-    "correct": "B",
-    "explanation": "EXPLAIN — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "CRON",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 16,
-    "correct": "A",
-    "explanation": "Индекс түрі — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "B",
+    "explanation": "Өзгерістер деректер файлдарына жазылмас бұрын түсетін алдын ала жазу журналы",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 17,
-    "correct": "E",
-    "explanation": "CRON тапсырмаларын жоспарлау үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "Дерекқорлар кластерінің толық физикалық көшірмесін жасау үшін",
+    "status": "verified"
   },
   {
     "variant": 7,
@@ -1815,9 +1815,9 @@
   {
     "variant": 7,
     "number": 20,
-    "correct": "E",
-    "explanation": "Партиция типі — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "A",
+    "explanation": "Мәні автоматты түрде өсетін бүтін сан",
+    "status": "verified"
   },
   {
     "variant": 7,
@@ -1836,72 +1836,72 @@
   {
     "variant": 7,
     "number": 23,
-    "correct": "C",
-    "explanation": "Сақтық көшірме жасайды — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "A",
+    "explanation": "Кестенің барлық жолдарын жолма-жол қарап шықпай жылдам жояды",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 24,
-    "correct": "E",
-    "explanation": "Сақтық көшірмелерді сақтауға арналған кесте — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "C",
+    "explanation": "Тек ағымдағы сессия шегінде ғана болатын кесте",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 25,
-    "correct": "C",
-    "explanation": "Сақтық көшірме жасау үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "D",
+    "explanation": "Белсенді сессиялардың нені күтіп тұрғанын түсіну және бұғаттауларды анықтау үшін",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 26,
-    "correct": "D",
-    "explanation": "Индекс — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "E",
+    "explanation": "Қосылуға рұқсаты бар пайдаланушы",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 27,
-    "correct": "C",
-    "explanation": "Бұл индекстермен жұмысқа арналған деңгей — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "D",
+    "explanation": "Бұл параллель орындау аномалияларын болдырмайтын ең қатаң деңгей",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 28,
-    "correct": "C",
-    "explanation": "Индекс құрады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "D",
+    "explanation": "Кестеге тұтастық шектеуін қосады",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 29,
-    "correct": "D",
-    "explanation": "Сақтық көшірмелер жасау үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "B",
+    "explanation": "PostgreSQL серверін басқару үшін (іске қосу, тоқтату, қайта іске қосу)",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 30,
-    "correct": "E",
-    "explanation": "Бірегейлік шектеуі — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "B",
+    "explanation": "Берілген ережелер бойынша мәндердің қиылысуына жол бермейтін шектеу",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 31,
-    "correct": "C",
-    "explanation": "Көшірмелеу алдында дискілерді дефрагментациялау — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "E",
+    "explanation": "Hot-backup",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 32,
-    "correct": "B",
-    "explanation": "Серверлік бөлмедегі дұрыс емес жарықтандыру — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "Қосымшадағы қателер",
+    "status": "verified"
   },
   {
     "variant": 7,
@@ -1920,16 +1920,16 @@
   {
     "variant": 7,
     "number": 35,
-    "correct": "E",
-    "explanation": "Snapshot-тан қалпына келтіру әрқашан жылдамырақ — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "B",
+    "explanation": "Snapshot блоктардың белгілі бір уақыт сәтіндегі күйін бекітеді",
+    "status": "verified"
   },
   {
     "variant": 7,
     "number": 36,
-    "correct": "B",
-    "explanation": "Соңғы транзакцияға қатысты — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "E",
+    "explanation": "Соңғы толық көшірмеге қатысты",
+    "status": "verified"
   },
   {
     "variant": 7,
@@ -1955,9 +1955,9 @@
   {
     "variant": 7,
     "number": 40,
-    "correct": "D",
-    "explanation": "Сақтық көшірмелерді бұлтта сақтау — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "B",
+    "explanation": "Апат жағдайында да маңызды сервистердің жұмысын сақтау",
+    "status": "verified"
   },
   {
     "variant": 8,
@@ -1969,9 +1969,9 @@
   {
     "variant": 8,
     "number": 2,
-    "correct": "C",
-    "explanation": "Сақтық көшірмелеудің орындалу кезеңділігін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "A",
+    "explanation": "Нысандар арасындағы байланыстардың түрлері мен сипатын",
+    "status": "verified"
   },
   {
     "variant": 8,
@@ -1983,9 +1983,9 @@
   {
     "variant": 8,
     "number": 4,
-    "correct": "B",
-    "explanation": "UPDATE TABLE — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "E",
+    "explanation": "ALTER TABLE",
+    "status": "verified"
   },
   {
     "variant": 8,
@@ -1997,9 +1997,9 @@
   {
     "variant": 8,
     "number": 6,
-    "correct": "D",
-    "explanation": "Жасына қарамастан барлық студенттердің аттарының толық тізімі — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "B",
+    "explanation": "Жасы 18-ден 20-ға дейін (қоса алғанда) студенттердің аттары",
+    "status": "verified"
   },
   {
     "variant": 8,
@@ -2025,9 +2025,9 @@
   {
     "variant": 8,
     "number": 10,
-    "correct": "B",
-    "explanation": "ALTER INDEX idx_name DELETE; — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "A",
+    "explanation": "DROP INDEX idx_name;",
+    "status": "verified"
   },
   {
     "variant": 8,
@@ -2067,23 +2067,23 @@
   {
     "variant": 8,
     "number": 16,
-    "correct": "A",
-    "explanation": "e-mail бағанында бірегей индексті автоматты түрде құру үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "E",
+    "explanation": "Бірден артық рет кездесетін электрондық пошта мекенжайларын ғана іріктеу үшін",
+    "status": "verified"
   },
   {
     "variant": 8,
     "number": 17,
-    "correct": "A",
-    "explanation": "Жалақысы екінші бөлімнің кем дегенде бір жалақы мәнінен асатын қызметкерлер таңдалады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "Жалақысы екінші бөлім қызметкерлері алатын барлық жалақыдан жоғары қызметкерлер таңдалады",
+    "status": "verified"
   },
   {
     "variant": 8,
     "number": 18,
-    "correct": "A",
-    "explanation": "ДҚБЖ NULL мәндерімен толтырылған бір жол қалыптастырады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "C",
+    "explanation": "Біріктіру нәтижесі бос болады, өйткені комбинациялар құруға жолдар жоқ",
+    "status": "verified"
   },
   {
     "variant": 8,
@@ -2109,16 +2109,16 @@
   {
     "variant": 8,
     "number": 22,
-    "correct": "E",
-    "explanation": "Кестедегі барлық деректерді автоматты түрде шифрлауды қосады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "D",
+    "explanation": "Пайдаланушыға алған привилегияларын басқа пайдаланушыларға немесе рөлдерге беруге рұқсат береді",
+    "status": "verified"
   },
   {
     "variant": 8,
     "number": 23,
-    "correct": "A",
-    "explanation": "Транзакция екі шоттың да сақтық көшірмесін автоматты түрде жасайды — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "B",
+    "explanation": "Ол есептен шығару мен есепке алудың бірге орындалуына немесе екі операцияның да бас тартылуына кепілдік береді",
+    "status": "verified"
   },
   {
     "variant": 8,
@@ -2144,30 +2144,30 @@
   {
     "variant": 8,
     "number": 27,
-    "correct": "B",
-    "explanation": "Жасалатын сақтық көшірме файлының пішімін таңдау үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "E",
+    "explanation": "Қосылу орындалатын PostgreSQL серверінің атауын немесе желілік мекенжайын көрсету үшін",
+    "status": "verified"
   },
   {
     "variant": 8,
     "number": 28,
-    "correct": "E",
-    "explanation": "Сәйкестіктер табылғаннан кейін сақтық көшірме файлы жойылады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "A",
+    "explanation": "Қалпына келтірілетін кейбір нысандар деректер қорында бұрыннан болғандықтан, PostgreSQL қате беруі мүмкін",
+    "status": "verified"
   },
   {
     "variant": 8,
     "number": 29,
-    "correct": "C",
-    "explanation": "Сақтық көшірмелеу кестесін қолданудан толық бас тарту үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "B",
+    "explanation": "Сәтсіз көшірмелеу операцияларын уақтылы анықтап, қателердің себептерін білу үшін",
+    "status": "verified"
   },
   {
     "variant": 8,
     "number": 30,
-    "correct": "E",
-    "explanation": "Құпиясөзді сақтық көшірме файлының атауында беру арқылы — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "C",
+    "explanation": "Қосылымды тиісінше бапталған кезде .pgpass файлы немесе PGPASSWORD орта айнымалысы арқылы",
+    "status": "verified"
   },
   {
     "variant": 8,
@@ -2179,9 +2179,9 @@
   {
     "variant": 8,
     "number": 32,
-    "correct": "E",
-    "explanation": "Деректердің жоғалуы мүмкін емес, өйткені сақтық көшірме күн сайын жасалады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "B",
+    "explanation": "Соңғы сақтық көшірмеден кейін жиналған он екі сағатқа дейінгі өзгерістер",
+    "status": "verified"
   },
   {
     "variant": 8,
@@ -2207,9 +2207,9 @@
   {
     "variant": 8,
     "number": 36,
-    "correct": "A",
-    "explanation": "Сақтық көшірмелеудің орындалу ұзақтығын әдейі арттыру үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "D",
+    "explanation": "Сақтық көшірмелерді жасау процесі пайдаланушылардың жұмысына және жүйенің негізгі операцияларының орындалуына айтарлықтай кедергі келтірмеуі үшін",
+    "status": "verified"
   },
   {
     "variant": 8,
@@ -2256,30 +2256,30 @@
   {
     "variant": 9,
     "number": 3,
-    "correct": "B",
-    "explanation": "Көшірмені жасаудың тым ұзаққа созылуы — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "A",
+    "explanation": "Сол тасымалдағыш зақымданса, деректердің жоғалуы",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 4,
-    "correct": "E",
-    "explanation": "Қалпына келтіруді жылдамдату үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "Тасымалдағыш ұрланғанда деректерді қорғау үшін",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 5,
-    "correct": "A",
-    "explanation": "Негізгі сервердегі RAID-контроллер — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "D",
+    "explanation": "Қашықтағы алаңға немесе бұлтқа қолжетімділік",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 6,
-    "correct": "C",
-    "explanation": "Деректердің лезде репликациялануы — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "A",
+    "explanation": "Ұзақ мерзімді сақтаудың төмен құны",
+    "status": "verified"
   },
   {
     "variant": 9,
@@ -2298,16 +2298,16 @@
   {
     "variant": 9,
     "number": 9,
-    "correct": "E",
-    "explanation": "Сақтық көшірмелер өлшемін азайту — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "D",
+    "explanation": "Бүкіл алаң істен шыққанда тұрақтылық",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 10,
-    "correct": "D",
-    "explanation": "Транзакцияларды журналдауды өшіру — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "Алдын ала дайындалған резервтік инфрақұрылым",
+    "status": "verified"
   },
   {
     "variant": 9,
@@ -2319,16 +2319,16 @@
   {
     "variant": 9,
     "number": 12,
-    "correct": "A",
-    "explanation": "Деректер қорымен бір дискіде сақталады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "D",
+    "explanation": "Негізгі алаңнан тыс жерде сақталады",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 13,
-    "correct": "C",
-    "explanation": "Сақтық көшірмелеу қызметін қайта іске қосу — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "E",
+    "explanation": "Ескі көшірмелерді жоспарлы түрде ауыстыру және жою",
+    "status": "verified"
   },
   {
     "variant": 9,
@@ -2347,9 +2347,9 @@
   {
     "variant": 9,
     "number": 16,
-    "correct": "A",
-    "explanation": "RPO есептеуінсіз жұмыс істеу үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "E",
+    "explanation": "Істен шығудың әртүрлі түрлерінен қорғану үшін",
+    "status": "verified"
   },
   {
     "variant": 9,
@@ -2361,16 +2361,16 @@
   {
     "variant": 9,
     "number": 18,
-    "correct": "A",
-    "explanation": "Тек деректер қоры жұмыс істеп тұрғанда орындалады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "Деректер қоры толық тоқтатылғанда орындалады",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 19,
-    "correct": "E",
-    "explanation": "Көшірмелерді жасау уақытын қысқарту үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "D",
+    "explanation": "Негізгі жүйе істен шыққанда оларды жоғалтпау үшін",
+    "status": "verified"
   },
   {
     "variant": 9,
@@ -2382,58 +2382,58 @@
   {
     "variant": 9,
     "number": 21,
-    "correct": "E",
-    "explanation": "Көшірмелерді шифрлауды өшіру — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "C",
+    "explanation": "Өзгермейтін көшірмелер (immutable backup)",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 22,
-    "correct": "A",
-    "explanation": "Әкімшінің есте сақтауы бойынша қалпына келтіру — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "E",
+    "explanation": "Қалпына келтіру қадамдарының толық құжаттамасы",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 23,
-    "correct": "D",
-    "explanation": "Көшірмелерді шифрлауға болмайтындай ету үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "B",
+    "explanation": "Қалпына келтіру кезінде үйлесімділікке кепілдік беру үшін",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 24,
-    "correct": "C",
-    "explanation": "Көшірмелердің бірнеше буынының болуы — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "A",
+    "explanation": "Тек бір көшірмені сақтау",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 25,
-    "correct": "C",
-    "explanation": "Көшірмелеу RAID құралдарымен орындалады — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "D",
+    "explanation": "Бір толық бэкап, кейін тек инкременттер",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 26,
-    "correct": "C",
-    "explanation": "Сақтық көшірмелерді шифрлау үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "B",
+    "explanation": "Қайталанатын деректер блоктарын болдырмау үшін",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 27,
-    "correct": "E",
-    "explanation": "Тек графикалық интерфейс арқылы жұмыс істеу — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "D",
+    "explanation": "Көшірмелеу процестерін автоматтандыру",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 28,
-    "correct": "A",
-    "explanation": "Транзакция журналдарын тазалау үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "E",
+    "explanation": "Деректерді тасымалдау алдында уақытша сақтау үшін",
+    "status": "verified"
   },
   {
     "variant": 9,
@@ -2445,16 +2445,16 @@
   {
     "variant": 9,
     "number": 30,
-    "correct": "D",
-    "explanation": "RAID жұмысын жылдамдату үшін — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "C",
+    "explanation": "Ертерек күйге қайтып оралу мүмкіндігі үшін",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 31,
-    "correct": "C",
-    "explanation": "Қалпына келтіруді тұрақты тестілеу — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. C жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "E",
+    "explanation": "Сақтық көшірме метадеректерінің зақымдануы",
+    "status": "verified"
   },
   {
     "variant": 9,
@@ -2466,9 +2466,9 @@
   {
     "variant": 9,
     "number": 33,
-    "correct": "D",
-    "explanation": "Қалпына келтіру тестілерінен бас тарту — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "A",
+    "explanation": "Жаңа көшірмелерді жылдам тасымалдағыштарда сақтау (көпдеңгейлі сақтау, tiered storage)",
+    "status": "verified"
   },
   {
     "variant": 9,
@@ -2480,30 +2480,30 @@
   {
     "variant": 9,
     "number": 35,
-    "correct": "E",
-    "explanation": "Көшірмелеу кезінде серверді өшіру — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. E жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "B",
+    "explanation": "Файлдық жүйенің снимоктарын пайдалану",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 36,
-    "correct": "B",
-    "explanation": "RAID-ты міндетті түрде пайдалану — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. B жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "A",
+    "explanation": "Үлкен көлемде масштабталу және сенімділік",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 37,
-    "correct": "D",
-    "explanation": "Нұсқаулықсыз қалпына келтіру — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. D жауабы осы себеппен ұсынылады",
-    "status": "model_suggested"
+    "correct": "C",
+    "explanation": "Нақты құжаттаманың болуы",
+    "status": "verified"
   },
   {
     "variant": 9,
     "number": 38,
-    "correct": "A",
-    "explanation": "CRC бақылау сомаларын тексеру — бұл нұсқа сұрақтағы негізгі ұғымға сәйкес келеді. A жауабы осы себеппен ұсынылады",
-    "status": "review"
+    "correct": "E",
+    "explanation": "Файлдық жүйенің қателері",
+    "status": "verified"
   },
   {
     "variant": 9,

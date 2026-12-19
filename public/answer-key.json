@@ -827,7 +827,7 @@
   {
     "id": 76,
     "accepted": [
-      "setCurrentIndex(index)"
+      "currentIndex()"
     ],
     "explanation": {
       "kk": "currentIndex() ағымдағы таңдалған элементтің нөлден басталатын индексін қайтарады.",
